@@ -1,0 +1,3 @@
+# Fichiers Packet Tracer : binaires, jamais convertis (fins de ligne, différences).
+*.pka binary
+*.pkt binary

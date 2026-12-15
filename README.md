@@ -18,7 +18,9 @@ Les fichiers sont enregistrés avec **Packet Tracer 9.0.1** : une version plus a
 ### Routage statique
 
 Cours : [Comprendre le routage statique](https://sudo.servebeer.com/blog/reseaux/routage-statique/). Des routeurs
-Cisco 2911, reliés par des câbles croisés, en quatre schémas de difficulté croissante.
+Cisco 2911, reliés par des câbles croisés, en quatre schémas de difficulté croissante. Tout se fait en ligne de
+commande : l'onglet *Config* des appareils est verrouillé ; les routeurs se configurent dans leur onglet *CLI*, et les
+PC gardent leur invite de commandes pour tester.
 
 | Fichier | Schéma | Au départ | Vérifié par *Check Results* |
 | :------ | :----- | :-------- | :-------------------------- |
@@ -52,7 +54,9 @@ The files are saved with **Packet Tracer 9.0.1**: older versions refuse to open 
 ### Static routing
 
 Lesson, in French: [Comprendre le routage statique](https://sudo.servebeer.com/blog/reseaux/routage-statique/).
-Cisco 2911 routers, connected with crossover cables, in four diagrams of increasing difficulty.
+Cisco 2911 routers, connected with crossover cables, in four diagrams of increasing difficulty. Everything is done from
+the command line: the devices' *Config* tab is locked; the routers are configured in their *CLI* tab, and the PCs keep
+their command prompt for testing.
 
 | File | Diagram | Starting point | Checked by *Check Results* |
 | :--- | :------ | :------------- | :------------------------- |

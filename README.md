@@ -65,6 +65,17 @@ Deux TP : faire apprendre ses routes à un réseau de trois routeurs par OSPF, d
 | [`02-ospf-default-route.pka`](ospf/02-ospf-default-route.pka) | deux routeurs d'entreprise et un routeur de fournisseur d'accès, interfaces adressées | OSPF sur les deux routeurs, route statique par défaut, `default-information originate` ; pings entre les LAN et vers le serveur | [`02-ospf-default-route-solution.pkt`](ospf/02-ospf-default-route-solution.pkt) · [`02-ospf-default-route-solution.md`](ospf/02-ospf-default-route-solution.md) |
 <!-- /tp:ospf:fr -->
 
+<!-- tp:dhcp:fr -->
+### DHCP
+
+Deux TP : faire d'un routeur le serveur DHCP de son réseau local, puis faire relayer les demandes DHCP par un routeur vers un serveur situé dans un autre réseau. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-dhcp-server-on-a-router.pka`](dhcp/01-dhcp-server-on-a-router.pka) | un routeur adressé, deux PC réglés en DHCP, un serveur | adresses exclues, pool (réseau, passerelle, serveur DNS) ; pings des PC, adressés par DHCP, vers le serveur | [`01-dhcp-server-on-a-router-solution.pkt`](dhcp/01-dhcp-server-on-a-router-solution.pkt) · [`01-dhcp-server-on-a-router-solution.md`](dhcp/01-dhcp-server-on-a-router-solution.md) |
+| [`02-dhcp-relay.pka`](dhcp/02-dhcp-relay.pka) | deux routeurs adressés et routés, deux PC réglés en DHCP derrière R1 | pool sur R2, `ip helper-address` sur R1 ; pings des PC, adressés par le relais, vers le serveur | [`02-dhcp-relay-solution.pkt`](dhcp/02-dhcp-relay-solution.pkt) · [`02-dhcp-relay-solution.md`](dhcp/02-dhcp-relay-solution.md) |
+<!-- /tp:dhcp:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -127,3 +138,14 @@ Two labs: make a three-router network learn its routes with single-area OSPF, th
 | [`01-single-area-ospf.pka`](ospf/01-single-area-ospf.pka) | three routers in a line, interfaces addressed, no routing | router IDs, `network` commands (wildcard mask, area 0), passive interfaces; pings between the three LANs | [`01-single-area-ospf-solution.pkt`](ospf/01-single-area-ospf-solution.pkt) · [`01-single-area-ospf-solution.md`](ospf/01-single-area-ospf-solution.md) |
 | [`02-ospf-default-route.pka`](ospf/02-ospf-default-route.pka) | two company routers and a service provider router, interfaces addressed | OSPF on both routers, default static route, `default-information originate`; pings between the LANs and to the server | [`02-ospf-default-route-solution.pkt`](ospf/02-ospf-default-route-solution.pkt) · [`02-ospf-default-route-solution.md`](ospf/02-ospf-default-route-solution.md) |
 <!-- /tp:ospf:en -->
+
+<!-- tp:dhcp:en -->
+### DHCP
+
+Two labs: make a router the DHCP server of its local network, then have a router relay DHCP requests to a server located in another network. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-dhcp-server-on-a-router.pka`](dhcp/01-dhcp-server-on-a-router.pka) | an addressed router, two PCs set to DHCP, a server | excluded addresses, pool (network, default gateway, DNS server); pings from the PCs, addressed by DHCP, to the server | [`01-dhcp-server-on-a-router-solution.pkt`](dhcp/01-dhcp-server-on-a-router-solution.pkt) · [`01-dhcp-server-on-a-router-solution.md`](dhcp/01-dhcp-server-on-a-router-solution.md) |
+| [`02-dhcp-relay.pka`](dhcp/02-dhcp-relay.pka) | two addressed and routed routers, two PCs set to DHCP behind R1 | pool on R2, `ip helper-address` on R1; pings from the PCs, addressed through the relay, to the server | [`02-dhcp-relay-solution.pkt`](dhcp/02-dhcp-relay-solution.pkt) · [`02-dhcp-relay-solution.md`](dhcp/02-dhcp-relay-solution.md) |
+<!-- /tp:dhcp:en -->

@@ -1,17 +1,17 @@
-# Configurer un routeur Cisco : solution · Basic Cisco router configuration: solution
+# Configurer un routeur Cisco · Basic Cisco router configuration
 
 **À lire après avoir cherché · Read after trying.**
 
-Les commandes à taper sur R1, depuis PC-ADMIN (*Desktop* → *Terminal*, réglages proposés, *OK*), et le corrigé
-[`configurer-routeur-corrige.pkt`](configurer-routeur-corrige.pkt) : R1 configuré, à ouvrir dans Packet Tracer 9.0.1.
-Le bloc se colle tel quel dans le terminal.
+- Activité · Activity : [`configurer-routeur-depart.pka`](configurer-routeur-depart.pka)
+- Corrigé · Solution file : [`configurer-routeur-corrige.pkt`](configurer-routeur-corrige.pkt), R1 configuré · R1 configured
+- Cours, en français · Lesson, in French : [Configurer un routeur Cisco](https://sudo.servebeer.com/blog/reseaux/configuration-de-base-routeur/)
 
-The commands to type on R1, from PC-ADMIN (*Desktop* → *Terminal*, default settings, *OK*), and the solution file
-[`configurer-routeur-corrige.pkt`](configurer-routeur-corrige.pkt): R1 configured, to open in Packet Tracer 9.0.1.
-The block can be pasted as is into the terminal.
+Les commandes à taper sur R1, depuis PC-ADMIN (*Desktop* → *Terminal*, réglages proposés, *OK*) ; le bloc se colle tel
+quel dans le terminal. · The commands to type on R1, from PC-ADMIN (*Desktop* → *Terminal*, default settings, *OK*); the
+block can be pasted as is into the terminal.
 
-- Au premier démarrage, répondre `no` à l'assistant de configuration (« Would you like to enter the initial
-  configuration dialog? »). · On first boot, answer `no` to the initial configuration dialog.
+- Un routeur vierge propose d'abord l'assistant de configuration (« Would you like to enter the initial configuration
+  dialog? ») : répondre `no`. · A blank router first offers the initial configuration dialog: answer `no`.
 - Remplacer `mot_de_passe_enable` et `mot_de_passe_admin` par deux mots de passe solides, différents, d'au moins dix
   caractères. · Replace `mot_de_passe_enable` and `mot_de_passe_admin` with two strong, different passwords of at least
   ten characters.
@@ -20,10 +20,8 @@ The block can be pasted as is into the terminal.
   2048-bit key in one go; `crypto key generate rsa` alone asks for the size, to which you answer `2048`.
 - `copy running-config startup-config` demande le nom du fichier de destination : Entrée. · `copy running-config
   startup-config` asks for the destination filename: press Enter.
-- Explications : le cours, en français. · Explanations: the lesson, in French:
-  [Configurer un routeur Cisco](https://sudo.servebeer.com/blog/reseaux/configuration-de-base-routeur/).
 
-R1
+## R1
 
 ```
 enable
@@ -58,11 +56,11 @@ end
 copy running-config startup-config
 ```
 
-Vérifier · Check
+## Vérifier · Check
 
-- sur R1 · on R1 : `show running-config`, `show ip interface brief`, `show ip ssh` ;
-- sur PC1 (*Desktop* → *Command Prompt*) · on PC1 : `ssh -l admin 192.168.1.1` (accepté · accepted),
-  `telnet 192.168.1.1` (refusé · refused).
+- Sur R1 · On R1: `show running-config`, `show ip interface brief`, `show ip ssh`
+- Sur PC1 (*Desktop* → *Command Prompt*) · On PC1: `ssh -l admin 192.168.1.1` (accepté · accepted),
+  `telnet 192.168.1.1` (refusé · refused)
 
 ---
 

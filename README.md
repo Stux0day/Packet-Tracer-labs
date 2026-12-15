@@ -14,7 +14,7 @@ l'onglet *Assessment Items*, avec un indice, et l'onglet *Connectivity Tests* do
 vérification. Les articles du site, en français, en donnent les explications et les commandes.
 
 Chaque exercice a aussi son corrigé, à ouvrir après avoir cherché : la maquette configurée (`…-solution.pkt`) et les
-commandes à taper, routeur par routeur (`…-solution.md`).
+commandes à taper, appareil par appareil (`…-solution.md`).
 
 Les fichiers sont enregistrés avec **Packet Tracer 9.0.1** : une version plus ancienne refuse de les ouvrir.
 
@@ -54,6 +54,17 @@ Trois TP de difficulté croissante : séparer des postes en VLAN sur un commutat
 | [`03-inter-vlan-routing.pka`](vlans/03-inter-vlan-routing.pka) | VLAN en place sur le commutateur, routeur vierge | trunk du commutateur, sous-interfaces 802.1Q du routeur ; ping d'un VLAN à l'autre | [`03-inter-vlan-routing-solution.pkt`](vlans/03-inter-vlan-routing-solution.pkt) · [`03-inter-vlan-routing-solution.md`](vlans/03-inter-vlan-routing-solution.md) |
 <!-- /tp:vlans:fr -->
 
+<!-- tp:ospf:fr -->
+### OSPF
+
+Deux TP : faire apprendre ses routes à un réseau de trois routeurs par OSPF, dans une seule zone, puis annoncer par OSPF la route par défaut d'un routeur de sortie vers Internet. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-single-area-ospf.pka`](ospf/01-single-area-ospf.pka) | trois routeurs en ligne, interfaces adressées, sans routage | ID de routeur, commandes `network` (masque générique, zone 0), interfaces passives ; pings entre les trois LAN | [`01-single-area-ospf-solution.pkt`](ospf/01-single-area-ospf-solution.pkt) · [`01-single-area-ospf-solution.md`](ospf/01-single-area-ospf-solution.md) |
+| [`02-ospf-default-route.pka`](ospf/02-ospf-default-route.pka) | deux routeurs d'entreprise et un routeur de fournisseur d'accès, interfaces adressées | OSPF sur les deux routeurs, route statique par défaut, `default-information originate` ; pings entre les LAN et vers le serveur | [`02-ospf-default-route-solution.pkt`](ospf/02-ospf-default-route-solution.pkt) · [`02-ospf-default-route-solution.md`](ospf/02-ospf-default-route-solution.md) |
+<!-- /tp:ospf:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -66,7 +77,7 @@ the first attempt, while the devices learn their neighbors' MAC addresses: just 
 articles, in French, give the explanations and the commands.
 
 Each exercise also has its solution, to open after trying: the configured topology (`…-solution.pkt`) and the commands
-to type, router by router (`…-solution.md`).
+to type, device by device (`…-solution.md`).
 
 The files are saved with **Packet Tracer 9.0.1**: older versions refuse to open them.
 
@@ -105,3 +116,14 @@ Three labs of increasing difficulty: split hosts into VLANs on one switch, exten
 | [`02-trunk-between-two-switches.pka`](vlans/02-trunk-between-two-switches.pka) | two blank switches, two PCs on each | VLANs, access ports and trunk (native VLAN 99, allowed VLANs) on both switches; pings from one switch to the other in each VLAN | [`02-trunk-between-two-switches-solution.pkt`](vlans/02-trunk-between-two-switches-solution.pkt) · [`02-trunk-between-two-switches-solution.md`](vlans/02-trunk-between-two-switches-solution.md) |
 | [`03-inter-vlan-routing.pka`](vlans/03-inter-vlan-routing.pka) | VLANs in place on the switch, blank router | the switch's trunk, the router's 802.1Q subinterfaces; ping from one VLAN to the other | [`03-inter-vlan-routing-solution.pkt`](vlans/03-inter-vlan-routing-solution.pkt) · [`03-inter-vlan-routing-solution.md`](vlans/03-inter-vlan-routing-solution.md) |
 <!-- /tp:vlans:en -->
+
+<!-- tp:ospf:en -->
+### OSPF
+
+Two labs: make a three-router network learn its routes with single-area OSPF, then use OSPF to advertise the default route of an edge router to the Internet. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-single-area-ospf.pka`](ospf/01-single-area-ospf.pka) | three routers in a line, interfaces addressed, no routing | router IDs, `network` commands (wildcard mask, area 0), passive interfaces; pings between the three LANs | [`01-single-area-ospf-solution.pkt`](ospf/01-single-area-ospf-solution.pkt) · [`01-single-area-ospf-solution.md`](ospf/01-single-area-ospf-solution.md) |
+| [`02-ospf-default-route.pka`](ospf/02-ospf-default-route.pka) | two company routers and a service provider router, interfaces addressed | OSPF on both routers, default static route, `default-information originate`; pings between the LANs and to the server | [`02-ospf-default-route-solution.pkt`](ospf/02-ospf-default-route-solution.pkt) · [`02-ospf-default-route-solution.md`](ospf/02-ospf-default-route-solution.md) |
+<!-- /tp:ospf:en -->

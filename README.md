@@ -1,15 +1,24 @@
 # Packet-Tracer-labs
 
-Maquettes et activités Cisco Packet Tracer des articles réseau de
-[slashroot.sh](https://sudo.servebeer.com/blog/reseaux/). Chaque fichier accompagne un article, qui en donne
-l'énoncé, les commandes et les explications.
+[Français](#français) · [English](#english)
+
+## Français
+
+Maquettes et activités Cisco Packet Tracer de [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), par
+GARIN Théophile.
+
+Chaque activité (`.pka`) se suffit à elle-même : elle s'ouvre sur une fenêtre de consignes, en français et en anglais,
+avec le tableau d'adressage. Son bouton *Check Results* évalue le travail : une ligne fausse ou absente s'affiche dans
+l'onglet *Assessment Items*, avec un indice, et l'onglet *Connectivity Tests* donne le résultat des pings. Un ping peut
+échouer au premier essai, le temps que les appareils découvrent les adresses MAC de leurs voisins : on relance alors la
+vérification. Les articles du site, en français, en donnent les explications et les commandes.
 
 Les fichiers sont enregistrés avec **Packet Tracer 9.0.1** : une version plus ancienne refuse de les ouvrir.
 
-## Routage statique
+### Routage statique
 
-Article : [Comprendre le routage statique](https://sudo.servebeer.com/blog/reseaux/routage-statique/). Des
-routeurs Cisco 2911, reliés par des câbles croisés, en quatre schémas de difficulté croissante.
+Cours : [Comprendre le routage statique](https://sudo.servebeer.com/blog/reseaux/routage-statique/). Des routeurs
+Cisco 2911, reliés par des câbles croisés, en quatre schémas de difficulté croissante.
 
 | Fichier | Schéma | Au départ | Vérifié par *Check Results* |
 | :------ | :----- | :-------- | :-------------------------- |
@@ -18,16 +27,45 @@ routeurs Cisco 2911, reliés par des câbles croisés, en quatre schémas de dif
 | [`routage-schema3-depart.pka`](routage-statique/routage-schema3-depart.pka) | 3 · deux sites, un lien de secours et Internet | appareils câblés, PC adressés, routeurs vierges | noms, adresses et routes des quatre routeurs, route résumée, route vers Null0 et routes flottantes comprises ; pings entre les PC et vers le FAI |
 | [`routage-schema4-exercice.pka`](routage-statique/routage-schema4-exercice.pka) | 4 · exercice, quatre routeurs en anneau | maquette montée, interfaces configurées | les routes dont la solution est unique ; six pings, entre les PC et vers le FAI |
 
-Ce sont des activités : elles s'ouvrent sur une fenêtre de consignes, dont le bouton *Check Results* évalue le
-travail. Une ligne fausse ou absente s'affiche dans l'onglet *Assessment Items*, avec un indice. Un ping peut
-échouer au premier essai, le temps que les appareils découvrent les adresses MAC de leurs voisins : on relance
-alors la vérification.
+### Configuration de base d'un routeur
 
-## Configuration de base d'un routeur
-
-Article : [Configurer un routeur Cisco](https://sudo.servebeer.com/blog/reseaux/configuration-de-base-routeur/).
+Cours : [Configurer un routeur Cisco](https://sudo.servebeer.com/blog/reseaux/configuration-de-base-routeur/).
 
 | Fichier | Contenu |
 | :------ | :------ |
-| [`configurer-routeur-depart.pkt`](configuration-de-base-routeur/configurer-routeur-depart.pkt) | maquette montée : appareils câblés, PC1 adressé, routeur vierge |
-| [`configurer-routeur-corrige.pkt`](configuration-de-base-routeur/configurer-routeur-corrige.pkt) | R1 configuré comme à la fin de l'article, avec les mots de passe des exemples (`mot_de_passe_admin` pour le compte `admin`, `mot_de_passe_enable` pour `enable`) |
+| [`configurer-routeur-depart.pka`](configuration-de-base-routeur/configurer-routeur-depart.pka) | activité : appareils câblés, PC1 adressé, routeur vierge ; *Check Results* contrôle la configuration de R1 (nom, règles des mots de passe, console, interface, SSH et taille de sa clé, lignes VTY, enregistrement de la configuration), hors mots de passe, bannière et description, et lance un ping de PC1 vers R1 |
+| [`configurer-routeur-corrige.pkt`](configuration-de-base-routeur/configurer-routeur-corrige.pkt) | corrigé : R1 configuré, avec les mots de passe des exemples (`mot_de_passe_admin` pour le compte `admin`, `mot_de_passe_enable` pour `enable`), rappelés dans une note sur le schéma |
+
+## English
+
+Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
+GARIN Théophile.
+
+Each activity (`.pka`) is self-contained: it opens on an instructions window, in French and English, with the
+addressing table. Its *Check Results* button grades the work: a wrong or missing line shows up in the
+*Assessment Items* tab, with a hint, and the *Connectivity Tests* tab gives the result of the pings. A ping may fail on
+the first attempt, while the devices learn their neighbors' MAC addresses: just run the check again. The site's
+articles, in French, give the explanations and the commands.
+
+The files are saved with **Packet Tracer 9.0.1**: older versions refuse to open them.
+
+### Static routing
+
+Lesson, in French: [Comprendre le routage statique](https://sudo.servebeer.com/blog/reseaux/routage-statique/).
+Cisco 2911 routers, connected with crossover cables, in four diagrams of increasing difficulty.
+
+| File | Diagram | Starting point | Checked by *Check Results* |
+| :--- | :------ | :------------- | :------------------------- |
+| [`routage-schema1-depart.pka`](routage-statique/routage-schema1-depart.pka) | 1 · two routers | devices cabled, PCs addressed, routers blank | names, interface addresses and routes of R1 and R2; ping from PC1 to PC2 |
+| [`routage-schema2-depart.pka`](routage-statique/routage-schema2-depart.pka) | 2 · three routers in a line | diagram 1 completed, R3 and PC3 connected, PC3 addressed | R1's default route, R2's third interface and route, R3's configuration; pings between the three PCs |
+| [`routage-schema3-depart.pka`](routage-statique/routage-schema3-depart.pka) | 3 · two sites, a backup link and the Internet | devices cabled, PCs addressed, routers blank | names, addresses and routes of the four routers, including the summary route, the route to Null0 and the floating routes; pings between the PCs and to the ISP (FAI) |
+| [`routage-schema4-exercice.pka`](routage-statique/routage-schema4-exercice.pka) | 4 · exercise, four routers in a ring | topology built, interfaces configured | the routes that have a single right answer; six pings, between the PCs and to the ISP (FAI) |
+
+### Basic router configuration
+
+Lesson, in French: [Configurer un routeur Cisco](https://sudo.servebeer.com/blog/reseaux/configuration-de-base-routeur/).
+
+| File | Content |
+| :--- | :------ |
+| [`configurer-routeur-depart.pka`](configuration-de-base-routeur/configurer-routeur-depart.pka) | activity: devices cabled, PC1 addressed, router blank; *Check Results* checks R1's configuration (name, password rules, console, interface, SSH and its key size, VTY lines, saved configuration), except the passwords, banner and description, and runs a ping from PC1 to R1 |
+| [`configurer-routeur-corrige.pkt`](configuration-de-base-routeur/configurer-routeur-corrige.pkt) | solution: R1 configured, with the example passwords (`mot_de_passe_admin` for the `admin` account, `mot_de_passe_enable` for `enable`), recalled in a note on the diagram |

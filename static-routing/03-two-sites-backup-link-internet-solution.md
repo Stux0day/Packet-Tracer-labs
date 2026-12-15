@@ -2,8 +2,8 @@
 
 **À lire après avoir cherché · Read after trying.**
 
-- Activité · Activity : [`routage-schema3-depart.pka`](routage-schema3-depart.pka)
-- Corrigé · Solution file : [`routage-schema3-corrige.pkt`](routage-schema3-corrige.pkt), la maquette configurée · the configured topology
+- Activité · Activity : [`03-two-sites-backup-link-internet.pka`](03-two-sites-backup-link-internet.pka)
+- Corrigé · Solution file : [`03-two-sites-backup-link-internet-solution.pkt`](03-two-sites-backup-link-internet-solution.pkt), la maquette configurée · the configured topology
 - Cours, en français · Lesson, in French : [Comprendre le routage statique](https://sudo.servebeer.com/blog/reseaux/routage-statique/)
 
 Les commandes à taper sur chaque routeur, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans

@@ -2,8 +2,8 @@
 
 **À lire après avoir cherché · Read after trying.**
 
-- Activité · Activity : [`routage-schema2-depart.pka`](routage-schema2-depart.pka)
-- Corrigé · Solution file : [`routage-schema2-corrige.pkt`](routage-schema2-corrige.pkt), la maquette configurée · the configured topology
+- Activité · Activity : [`02-three-routers-in-a-line.pka`](02-three-routers-in-a-line.pka)
+- Corrigé · Solution file : [`02-three-routers-in-a-line-solution.pkt`](02-three-routers-in-a-line-solution.pkt), la maquette configurée · the configured topology
 - Cours, en français · Lesson, in French : [Comprendre le routage statique](https://sudo.servebeer.com/blog/reseaux/routage-statique/)
 
 Les commandes à taper sur chaque routeur, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans

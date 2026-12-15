@@ -2,8 +2,8 @@
 
 **À lire après avoir cherché · Read after trying.**
 
-- Activité · Activity : [`configurer-routeur-depart.pka`](configurer-routeur-depart.pka)
-- Corrigé · Solution file : [`configurer-routeur-corrige.pkt`](configurer-routeur-corrige.pkt), R1 configuré · R1 configured
+- Activité · Activity : [`basic-router-configuration.pka`](basic-router-configuration.pka)
+- Corrigé · Solution file : [`basic-router-configuration-solution.pkt`](basic-router-configuration-solution.pkt), R1 configuré · R1 configured
 - Cours, en français · Lesson, in French : [Configurer un routeur Cisco](https://sudo.servebeer.com/blog/reseaux/configuration-de-base-routeur/)
 
 Les commandes à taper sur R1, depuis PC-ADMIN (*Desktop* → *Terminal*, réglages proposés, *OK*) ; le bloc se colle tel

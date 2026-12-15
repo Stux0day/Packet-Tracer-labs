@@ -2,8 +2,8 @@
 
 **À lire après avoir cherché · Read after trying.**
 
-- Activité · Activity : [`routage-schema4-exercice.pka`](routage-schema4-exercice.pka)
-- Corrigé · Solution file : [`routage-schema4-corrige.pkt`](routage-schema4-corrige.pkt), la maquette configurée · the configured topology
+- Activité · Activity : [`04-four-router-ring-exercise.pka`](04-four-router-ring-exercise.pka)
+- Corrigé · Solution file : [`04-four-router-ring-exercise-solution.pkt`](04-four-router-ring-exercise-solution.pkt), la maquette configurée · the configured topology
 - Cours, en français · Lesson, in French : [Comprendre le routage statique](https://sudo.servebeer.com/blog/reseaux/routage-statique/)
 
 Les commandes à taper sur chaque routeur, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans

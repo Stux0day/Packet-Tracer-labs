@@ -45,13 +45,14 @@ Cours : [Configurer un routeur Cisco](https://sudo.servebeer.com/blog/reseaux/co
 <!-- tp:vlans:fr -->
 ### VLAN
 
-Trois TP de difficulté croissante : séparer des postes en VLAN sur un commutateur, étendre les VLAN d'un commutateur à l'autre par un trunk, puis router entre les VLAN avec un routeur (« router-on-a-stick »). Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+Quatre TP de difficulté croissante : séparer des postes en VLAN sur un commutateur, étendre les VLAN d'un commutateur à l'autre par un trunk, router entre les VLAN avec un routeur (« router-on-a-stick »), puis avec un commutateur de niveau 3 et ses SVI. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
 | Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
 | :--- | :--- | :--- | :--- |
 | [`01-vlans-on-one-switch.pka`](vlans/01-vlans-on-one-switch.pka) | un commutateur vierge, quatre PC dans le même réseau | nom, VLAN 10 et 20 nommés, ports d'accès ; pings : réussis dans un VLAN, en échec d'un VLAN à l'autre | [`01-vlans-on-one-switch-solution.pkt`](vlans/01-vlans-on-one-switch-solution.pkt) · [`01-vlans-on-one-switch-solution.md`](vlans/01-vlans-on-one-switch-solution.md) |
 | [`02-trunk-between-two-switches.pka`](vlans/02-trunk-between-two-switches.pka) | deux commutateurs vierges, deux PC sur chacun | VLAN, ports d'accès et trunk (VLAN natif 99, VLAN autorisés) des deux commutateurs ; pings d'un commutateur à l'autre dans chaque VLAN | [`02-trunk-between-two-switches-solution.pkt`](vlans/02-trunk-between-two-switches-solution.pkt) · [`02-trunk-between-two-switches-solution.md`](vlans/02-trunk-between-two-switches-solution.md) |
 | [`03-inter-vlan-routing.pka`](vlans/03-inter-vlan-routing.pka) | VLAN en place sur le commutateur, routeur vierge | trunk du commutateur, sous-interfaces 802.1Q du routeur ; ping d'un VLAN à l'autre | [`03-inter-vlan-routing-solution.pkt`](vlans/03-inter-vlan-routing-solution.pkt) · [`03-inter-vlan-routing-solution.md`](vlans/03-inter-vlan-routing-solution.md) |
+| [`04-layer3-switch-routing.pka`](vlans/04-layer3-switch-routing.pka) | un commutateur de niveau 3, VLAN en place, sans routage | `ip routing`, une SVI adressée par VLAN ; pings entre les trois VLAN | [`04-layer3-switch-routing-solution.pkt`](vlans/04-layer3-switch-routing-solution.pkt) · [`04-layer3-switch-routing-solution.md`](vlans/04-layer3-switch-routing-solution.md) |
 <!-- /tp:vlans:fr -->
 
 <!-- tp:ospf:fr -->
@@ -224,13 +225,14 @@ Lesson, in French: [Configurer un routeur Cisco](https://sudo.servebeer.com/blog
 <!-- tp:vlans:en -->
 ### VLANs
 
-Three labs of increasing difficulty: split hosts into VLANs on one switch, extend the VLANs from one switch to another over a trunk, then route between the VLANs with a router (router-on-a-stick). No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+Four labs of increasing difficulty: split hosts into VLANs on one switch, extend the VLANs from one switch to another over a trunk, route between the VLANs with a router (router-on-a-stick), then with a layer 3 switch and its SVIs. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
 | File | Starting point | Checked by *Check Results* | Solution |
 | :--- | :--- | :--- | :--- |
 | [`01-vlans-on-one-switch.pka`](vlans/01-vlans-on-one-switch.pka) | a blank switch, four PCs in the same network | name, VLANs 10 and 20 with their names, access ports; pings: successful within a VLAN, failing between VLANs | [`01-vlans-on-one-switch-solution.pkt`](vlans/01-vlans-on-one-switch-solution.pkt) · [`01-vlans-on-one-switch-solution.md`](vlans/01-vlans-on-one-switch-solution.md) |
 | [`02-trunk-between-two-switches.pka`](vlans/02-trunk-between-two-switches.pka) | two blank switches, two PCs on each | VLANs, access ports and trunk (native VLAN 99, allowed VLANs) on both switches; pings from one switch to the other in each VLAN | [`02-trunk-between-two-switches-solution.pkt`](vlans/02-trunk-between-two-switches-solution.pkt) · [`02-trunk-between-two-switches-solution.md`](vlans/02-trunk-between-two-switches-solution.md) |
 | [`03-inter-vlan-routing.pka`](vlans/03-inter-vlan-routing.pka) | VLANs in place on the switch, blank router | the switch's trunk, the router's 802.1Q subinterfaces; ping from one VLAN to the other | [`03-inter-vlan-routing-solution.pkt`](vlans/03-inter-vlan-routing-solution.pkt) · [`03-inter-vlan-routing-solution.md`](vlans/03-inter-vlan-routing-solution.md) |
+| [`04-layer3-switch-routing.pka`](vlans/04-layer3-switch-routing.pka) | a layer 3 switch, VLANs in place, no routing | `ip routing`, one addressed SVI per VLAN; pings between the three VLANs | [`04-layer3-switch-routing-solution.pkt`](vlans/04-layer3-switch-routing-solution.pkt) · [`04-layer3-switch-routing-solution.md`](vlans/04-layer3-switch-routing-solution.md) |
 <!-- /tp:vlans:en -->
 
 <!-- tp:ospf:en -->

@@ -138,6 +138,16 @@ Un TP : regrouper par LACP les deux câbles qui relient deux commutateurs en un 
 | [`01-lacp-etherchannel-trunk.pka`](etherchannel/01-lacp-etherchannel-trunk.pka) | deux commutateurs reliés par deux câbles, VLAN 10 et 20 et ports d'accès en place, liens entre commutateurs non configurés | groupe 1 en LACP (`channel-group 1 mode active`) sur les deux liens, trunk sur `Port-channel1`, des deux côtés ; pings d'un commutateur à l'autre dans chaque VLAN | [`01-lacp-etherchannel-trunk-solution.pkt`](etherchannel/01-lacp-etherchannel-trunk-solution.pkt) · [`01-lacp-etherchannel-trunk-solution.md`](etherchannel/01-lacp-etherchannel-trunk-solution.md) |
 <!-- /tp:etherchannel:fr -->
 
+<!-- tp:stp:fr -->
+### STP
+
+Un TP : sur trois commutateurs reliés en triangle, choisir le pont racine du spanning tree et sa racine de secours plutôt que de laisser décider les adresses MAC, puis protéger les ports des postes par PortFast et BPDU guard. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-root-bridge-and-portfast.pka`](stp/01-root-bridge-and-portfast.pka) | trois commutateurs nommés, en triangle, un PC sur chacun des deux commutateurs d'accès ; priorités STP par défaut, racine au hasard | priorités du VLAN 1 (racine 4096, secours 8192), `spanning-tree portfast` et `bpduguard enable` sur les ports des PC ; ping entre les PC | [`01-root-bridge-and-portfast-solution.pkt`](stp/01-root-bridge-and-portfast-solution.pkt) · [`01-root-bridge-and-portfast-solution.md`](stp/01-root-bridge-and-portfast-solution.md) |
+<!-- /tp:stp:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -273,3 +283,13 @@ One lab: bundle the two cables between two switches into a single logical link w
 | :--- | :--- | :--- | :--- |
 | [`01-lacp-etherchannel-trunk.pka`](etherchannel/01-lacp-etherchannel-trunk.pka) | two switches connected by two cables, VLANs 10 and 20 and access ports in place, links between the switches not configured | group 1 with LACP (`channel-group 1 mode active`) on both links, trunk on `Port-channel1`, on both switches; pings from one switch to the other in each VLAN | [`01-lacp-etherchannel-trunk-solution.pkt`](etherchannel/01-lacp-etherchannel-trunk-solution.pkt) · [`01-lacp-etherchannel-trunk-solution.md`](etherchannel/01-lacp-etherchannel-trunk-solution.md) |
 <!-- /tp:etherchannel:en -->
+
+<!-- tp:stp:en -->
+### STP
+
+One lab: on three switches connected in a triangle, choose the spanning tree root bridge and its backup root rather than letting the MAC addresses decide, then protect the host ports with PortFast and BPDU guard. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-root-bridge-and-portfast.pka`](stp/01-root-bridge-and-portfast.pka) | three named switches in a triangle, a PC on each of the two access switches; default STP priorities, root left to chance | VLAN 1 priorities (root 4096, backup 8192), `spanning-tree portfast` and `bpduguard enable` on the PC ports; ping between the PCs | [`01-root-bridge-and-portfast-solution.pkt`](stp/01-root-bridge-and-portfast-solution.pkt) · [`01-root-bridge-and-portfast-solution.md`](stp/01-root-bridge-and-portfast-solution.md) |
+<!-- /tp:stp:en -->

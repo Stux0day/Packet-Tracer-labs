@@ -148,6 +148,16 @@ Un TP : sur trois commutateurs reliés en triangle, choisir le pont racine du sp
 | [`01-root-bridge-and-portfast.pka`](stp/01-root-bridge-and-portfast.pka) | trois commutateurs nommés, en triangle, un PC sur chacun des deux commutateurs d'accès ; priorités STP par défaut, racine au hasard | priorités du VLAN 1 (racine 4096, secours 8192), `spanning-tree portfast` et `bpduguard enable` sur les ports des PC ; ping entre les PC | [`01-root-bridge-and-portfast-solution.pkt`](stp/01-root-bridge-and-portfast-solution.pkt) · [`01-root-bridge-and-portfast-solution.md`](stp/01-root-bridge-and-portfast-solution.md) |
 <!-- /tp:stp:fr -->
 
+<!-- tp:port-security:fr -->
+### Sécurité des ports
+
+Un TP : protéger les ports d'utilisateurs d'un commutateur par la sécurité des ports, qui n'y admet plus que deux adresses MAC, retenues dans la configuration (sticky), et rejette en les signalant les trames des adresses en trop (restrict). Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-port-security-sticky.pka`](port-security/01-port-security-sticky.pka) | un commutateur, deux PC et un serveur dans un même réseau, adressés ; ports du commutateur laissés par défaut | sur les ports des deux PC : `switchport mode access`, `switchport port-security`, `maximum 2`, `mac-address sticky`, `violation restrict` ; pings vers le serveur | [`01-port-security-sticky-solution.pkt`](port-security/01-port-security-sticky-solution.pkt) · [`01-port-security-sticky-solution.md`](port-security/01-port-security-sticky-solution.md) |
+<!-- /tp:port-security:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -293,3 +303,13 @@ One lab: on three switches connected in a triangle, choose the spanning tree roo
 | :--- | :--- | :--- | :--- |
 | [`01-root-bridge-and-portfast.pka`](stp/01-root-bridge-and-portfast.pka) | three named switches in a triangle, a PC on each of the two access switches; default STP priorities, root left to chance | VLAN 1 priorities (root 4096, backup 8192), `spanning-tree portfast` and `bpduguard enable` on the PC ports; ping between the PCs | [`01-root-bridge-and-portfast-solution.pkt`](stp/01-root-bridge-and-portfast-solution.pkt) · [`01-root-bridge-and-portfast-solution.md`](stp/01-root-bridge-and-portfast-solution.md) |
 <!-- /tp:stp:en -->
+
+<!-- tp:port-security:en -->
+### Port security
+
+One lab: protect a switch's user ports with port security, which then allows only two MAC addresses on each, kept in the configuration (sticky), and drops and reports the frames from extra addresses (restrict). No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-port-security-sticky.pka`](port-security/01-port-security-sticky.pka) | a switch, two PCs and a server on one network, addressed; the switch's ports left at their defaults | on both PC ports: `switchport mode access`, `switchport port-security`, `maximum 2`, `mac-address sticky`, `violation restrict`; pings to the server | [`01-port-security-sticky-solution.pkt`](port-security/01-port-security-sticky-solution.pkt) · [`01-port-security-sticky-solution.md`](port-security/01-port-security-sticky-solution.md) |
+<!-- /tp:port-security:en -->

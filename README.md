@@ -98,6 +98,26 @@ Deux TP de listes de contrôle d'accès sur un routeur qui relie administrateurs
 | [`02-extended-acl.pka`](acl/02-extended-acl.pka) | la même maquette, deux serveurs sur le réseau des serveurs | liste étendue 100 (web et ping vers un serveur, refus du reste du réseau, `permit ip any any`), en entrée côté invités ; pings autorisés et refusés | [`02-extended-acl-solution.pkt`](acl/02-extended-acl-solution.pkt) · [`02-extended-acl-solution.md`](acl/02-extended-acl-solution.md) |
 <!-- /tp:acl:fr -->
 
+<!-- tp:rip:fr -->
+### RIP
+
+Un TP : faire apprendre ses routes à un réseau de trois routeurs par RIP version 2, le plus simple des protocoles de routage à vecteur de distance. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-ripv2.pka`](rip/01-ripv2.pka) | trois routeurs en ligne, interfaces adressées, sans routage | `version 2`, `no auto-summary`, commandes `network` par réseau de classe, interfaces passives ; pings entre les trois LAN | [`01-ripv2-solution.pkt`](rip/01-ripv2-solution.pkt) · [`01-ripv2-solution.md`](rip/01-ripv2-solution.md) |
+<!-- /tp:rip:fr -->
+
+<!-- tp:eigrp:fr -->
+### EIGRP
+
+Un TP : faire apprendre ses routes par EIGRP à trois routeurs reliés en triangle, où chaque réseau est joignable par deux chemins. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-eigrp-triangle.pka`](eigrp/01-eigrp-triangle.pka) | trois routeurs en triangle, interfaces adressées, sans routage | système autonome 10, ID de routeur, commandes `network` avec masque générique, interfaces passives ; pings entre les trois LAN | [`01-eigrp-triangle-solution.pkt`](eigrp/01-eigrp-triangle-solution.pkt) · [`01-eigrp-triangle-solution.md`](eigrp/01-eigrp-triangle-solution.md) |
+<!-- /tp:eigrp:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -193,3 +213,23 @@ Two access control list labs on a router connecting administrators, guests and s
 | [`01-standard-acl.pka`](acl/01-standard-acl.pka) | a router, three addressed networks (administrators, guests, servers) | standard list 10 (deny, then `permit any`), applied outbound towards the servers; permitted and denied pings | [`01-standard-acl-solution.pkt`](acl/01-standard-acl-solution.pkt) · [`01-standard-acl-solution.md`](acl/01-standard-acl-solution.md) |
 | [`02-extended-acl.pka`](acl/02-extended-acl.pka) | the same topology, two servers on the server network | extended list 100 (web and ping to one server, the rest of the network denied, `permit ip any any`), inbound on the guest side; permitted and denied pings | [`02-extended-acl-solution.pkt`](acl/02-extended-acl-solution.pkt) · [`02-extended-acl-solution.md`](acl/02-extended-acl-solution.md) |
 <!-- /tp:acl:en -->
+
+<!-- tp:rip:en -->
+### RIP
+
+One lab: make a three-router network learn its routes with RIP version 2, the simplest distance-vector routing protocol. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-ripv2.pka`](rip/01-ripv2.pka) | three routers in a line, interfaces addressed, no routing | `version 2`, `no auto-summary`, classful `network` commands, passive interfaces; pings between the three LANs | [`01-ripv2-solution.pkt`](rip/01-ripv2-solution.pkt) · [`01-ripv2-solution.md`](rip/01-ripv2-solution.md) |
+<!-- /tp:rip:en -->
+
+<!-- tp:eigrp:en -->
+### EIGRP
+
+One lab: make three routers connected in a triangle, where each network can be reached over two paths, learn their routes with EIGRP. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-eigrp-triangle.pka`](eigrp/01-eigrp-triangle.pka) | three routers in a triangle, interfaces addressed, no routing | autonomous system 10, router IDs, `network` commands with wildcard masks, passive interfaces; pings between the three LANs | [`01-eigrp-triangle-solution.pkt`](eigrp/01-eigrp-triangle-solution.pkt) · [`01-eigrp-triangle-solution.md`](eigrp/01-eigrp-triangle-solution.md) |
+<!-- /tp:eigrp:en -->

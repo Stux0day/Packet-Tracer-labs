@@ -184,6 +184,16 @@ Un TP : relier par un tunnel GRE les réseaux privés de deux sites, à travers 
 | [`01-gre-tunnel.pka`](gre/01-gre-tunnel.pka) | deux routeurs de site et un routeur de fournisseur d'accès qui ignore les réseaux privés ; interfaces adressées, routes par défaut | interface `Tunnel0` des deux routeurs (adresse, `tunnel source`, `tunnel destination`), route statique vers le LAN distant par le tunnel ; pings entre les deux LAN | [`01-gre-tunnel-solution.pkt`](gre/01-gre-tunnel-solution.pkt) · [`01-gre-tunnel-solution.md`](gre/01-gre-tunnel-solution.md) |
 <!-- /tp:gre:fr -->
 
+<!-- tp:vtp:fr -->
+### VTP
+
+Un TP : créer les VLAN une seule fois, sur un commutateur serveur VTP, et les faire propager à deux commutateurs clients par les trunks. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-vtp-server-and-clients.pka`](vtp/01-vtp-server-and-clients.pka) | trois commutateurs en étoile, trunks et ports des PC en place, VLAN absents du commutateur central | domaine, mot de passe et mode VTP, VLAN créés sur le serveur et reçus par les clients ; pings dans chaque VLAN, à travers le serveur | [`01-vtp-server-and-clients-solution.pkt`](vtp/01-vtp-server-and-clients-solution.pkt) · [`01-vtp-server-and-clients-solution.md`](vtp/01-vtp-server-and-clients-solution.md) |
+<!-- /tp:vtp:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -365,3 +375,13 @@ One lab: connect the private networks of two sites with a GRE tunnel, across a s
 | :--- | :--- | :--- | :--- |
 | [`01-gre-tunnel.pka`](gre/01-gre-tunnel.pka) | two site routers and a service provider router that does not know the private networks; interfaces addressed, default routes | `Tunnel0` interface on both routers (address, `tunnel source`, `tunnel destination`), static route to the remote LAN through the tunnel; pings between the two LANs | [`01-gre-tunnel-solution.pkt`](gre/01-gre-tunnel-solution.pkt) · [`01-gre-tunnel-solution.md`](gre/01-gre-tunnel-solution.md) |
 <!-- /tp:gre:en -->
+
+<!-- tp:vtp:en -->
+### VTP
+
+One lab: create the VLANs only once, on a VTP server switch, and have them propagated to two client switches over the trunks. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-vtp-server-and-clients.pka`](vtp/01-vtp-server-and-clients.pka) | three switches in a star, trunks and PC ports in place, VLANs missing from the central switch | VTP domain, password and mode, VLANs created on the server and received by the clients; pings within each VLAN, across the server | [`01-vtp-server-and-clients-solution.pkt`](vtp/01-vtp-server-and-clients-solution.pkt) · [`01-vtp-server-and-clients-solution.md`](vtp/01-vtp-server-and-clients-solution.md) |
+<!-- /tp:vtp:en -->

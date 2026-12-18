@@ -91,12 +91,13 @@ Trois TP de traduction d'adresses sur un routeur de sortie vers Internet : tout 
 <!-- tp:acl:fr -->
 ### ACL
 
-Deux TP de listes de contrôle d'accès sur un routeur qui relie administrateurs, invités et serveurs : une liste standard, qui filtre sur la source, placée près de la destination, puis une liste étendue, qui filtre sur le protocole, la source, la destination et le port, placée près de la source. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+Trois TP de listes de contrôle d'accès sur un routeur qui relie administrateurs, invités et serveurs : une liste standard, qui filtre sur la source, placée près de la destination ; une liste étendue, qui filtre sur le protocole, la source, la destination et le port, placée près de la source ; enfin des listes nommées, dont l'une réserve aux administrateurs l'accès à distance au routeur. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
 | Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
 | :--- | :--- | :--- | :--- |
 | [`01-standard-acl.pka`](acl/01-standard-acl.pka) | un routeur, trois réseaux adressés (administrateurs, invités, serveurs) | liste standard 10 (refus, puis `permit any`), appliquée en sortie vers les serveurs ; pings autorisés et refusés | [`01-standard-acl-solution.pkt`](acl/01-standard-acl-solution.pkt) · [`01-standard-acl-solution.md`](acl/01-standard-acl-solution.md) |
 | [`02-extended-acl.pka`](acl/02-extended-acl.pka) | la même maquette, deux serveurs sur le réseau des serveurs | liste étendue 100 (web et ping vers un serveur, refus du reste du réseau, `permit ip any any`), en entrée côté invités ; pings autorisés et refusés | [`02-extended-acl-solution.pkt`](acl/02-extended-acl-solution.pkt) · [`02-extended-acl-solution.md`](acl/02-extended-acl-solution.md) |
+| [`03-named-acls-and-vty.pka`](acl/03-named-acls-and-vty.pka) | la même maquette ; Telnet déjà ouvert sur R1 (mot de passe des lignes vty, `enable secret`) | liste étendue nommée GUEST-FILTER (refus vers un serveur, `permit ip any any`), en entrée côté invités ; liste standard nommée VTY-ADMIN sur les lignes vty (`access-class`) ; pings autorisés et refusés | [`03-named-acls-and-vty-solution.pkt`](acl/03-named-acls-and-vty-solution.pkt) · [`03-named-acls-and-vty-solution.md`](acl/03-named-acls-and-vty-solution.md) |
 <!-- /tp:acl:fr -->
 
 <!-- tp:rip:fr -->
@@ -269,12 +270,13 @@ Three network address translation labs on an edge router to the Internet: a whol
 <!-- tp:acl:en -->
 ### ACLs
 
-Two access control list labs on a router connecting administrators, guests and servers: a standard list, which filters on the source, placed near the destination, then an extended list, which filters on protocol, source, destination and port, placed near the source. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+Three access control list labs on a router connecting administrators, guests and servers: a standard list, which filters on the source, placed near the destination; an extended list, which filters on protocol, source, destination and port, placed near the source; and finally named lists, one of which reserves remote access to the router for the administrators. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
 | File | Starting point | Checked by *Check Results* | Solution |
 | :--- | :--- | :--- | :--- |
 | [`01-standard-acl.pka`](acl/01-standard-acl.pka) | a router, three addressed networks (administrators, guests, servers) | standard list 10 (deny, then `permit any`), applied outbound towards the servers; permitted and denied pings | [`01-standard-acl-solution.pkt`](acl/01-standard-acl-solution.pkt) · [`01-standard-acl-solution.md`](acl/01-standard-acl-solution.md) |
 | [`02-extended-acl.pka`](acl/02-extended-acl.pka) | the same topology, two servers on the server network | extended list 100 (web and ping to one server, the rest of the network denied, `permit ip any any`), inbound on the guest side; permitted and denied pings | [`02-extended-acl-solution.pkt`](acl/02-extended-acl-solution.pkt) · [`02-extended-acl-solution.md`](acl/02-extended-acl-solution.md) |
+| [`03-named-acls-and-vty.pka`](acl/03-named-acls-and-vty.pka) | the same topology; Telnet already open on R1 (vty line password, `enable secret`) | named extended list GUEST-FILTER (one server denied, `permit ip any any`), inbound on the guest side; named standard list VTY-ADMIN on the vty lines (`access-class`); permitted and denied pings | [`03-named-acls-and-vty-solution.pkt`](acl/03-named-acls-and-vty-solution.pkt) · [`03-named-acls-and-vty-solution.md`](acl/03-named-acls-and-vty-solution.md) |
 <!-- /tp:acl:en -->
 
 <!-- tp:rip:en -->

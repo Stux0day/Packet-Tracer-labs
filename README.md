@@ -170,6 +170,16 @@ Deux TP en IPv6 seulement : adresser un routeur (adresses globales et link-local
 | [`02-ospfv3-three-routers.pka`](ipv6/02-ospfv3-three-routers.pka) | trois routeurs en ligne, adressés en IPv6, sans routage dynamique | processus OSPFv3 et ID de routeur, interfaces passives, `ipv6 ospf 1 area 0` sur chaque interface ; pas de ping (Packet Tracer n'évalue pas l'IPv6) : à tester à la main | [`02-ospfv3-three-routers-solution.pkt`](ipv6/02-ospfv3-three-routers-solution.pkt) · [`02-ospfv3-three-routers-solution.md`](ipv6/02-ospfv3-three-routers-solution.md) |
 <!-- /tp:ipv6:fr -->
 
+<!-- tp:gre:fr -->
+### GRE
+
+Un TP : relier par un tunnel GRE les réseaux privés de deux sites, à travers un fournisseur d'accès qui ne connaît que leurs adresses publiques. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-gre-tunnel.pka`](gre/01-gre-tunnel.pka) | deux routeurs de site et un routeur de fournisseur d'accès qui ignore les réseaux privés ; interfaces adressées, routes par défaut | interface `Tunnel0` des deux routeurs (adresse, `tunnel source`, `tunnel destination`), route statique vers le LAN distant par le tunnel ; pings entre les deux LAN | [`01-gre-tunnel-solution.pkt`](gre/01-gre-tunnel-solution.pkt) · [`01-gre-tunnel-solution.md`](gre/01-gre-tunnel-solution.md) |
+<!-- /tp:gre:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -337,3 +347,13 @@ Two IPv6-only labs: address a router (global and link-local addresses) and turn 
 | [`01-ipv6-router-two-lans.pka`](ipv6/01-ipv6-router-two-lans.pka) | a blank router, two PCs with IPv6 addresses only | `ipv6 unicast-routing`, global and link-local addresses, enabled interfaces; no ping (Packet Tracer cannot assess IPv6): test by hand | [`01-ipv6-router-two-lans-solution.pkt`](ipv6/01-ipv6-router-two-lans-solution.pkt) · [`01-ipv6-router-two-lans-solution.md`](ipv6/01-ipv6-router-two-lans-solution.md) |
 | [`02-ospfv3-three-routers.pka`](ipv6/02-ospfv3-three-routers.pka) | three routers in a line, addressed in IPv6, no dynamic routing | OSPFv3 process and router ID, passive interfaces, `ipv6 ospf 1 area 0` on each interface; no ping (Packet Tracer cannot assess IPv6): test by hand | [`02-ospfv3-three-routers-solution.pkt`](ipv6/02-ospfv3-three-routers-solution.pkt) · [`02-ospfv3-three-routers-solution.md`](ipv6/02-ospfv3-three-routers-solution.md) |
 <!-- /tp:ipv6:en -->
+
+<!-- tp:gre:en -->
+### GRE
+
+One lab: connect the private networks of two sites with a GRE tunnel, across a service provider that only knows their public addresses. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-gre-tunnel.pka`](gre/01-gre-tunnel.pka) | two site routers and a service provider router that does not know the private networks; interfaces addressed, default routes | `Tunnel0` interface on both routers (address, `tunnel source`, `tunnel destination`), static route to the remote LAN through the tunnel; pings between the two LANs | [`01-gre-tunnel-solution.pkt`](gre/01-gre-tunnel-solution.pkt) · [`01-gre-tunnel-solution.md`](gre/01-gre-tunnel-solution.md) |
+<!-- /tp:gre:en -->

@@ -158,6 +158,17 @@ Un TP : protéger les ports d'utilisateurs d'un commutateur par la sécurité de
 | [`01-port-security-sticky.pka`](port-security/01-port-security-sticky.pka) | un commutateur, deux PC et un serveur dans un même réseau, adressés ; ports du commutateur laissés par défaut | sur les ports des deux PC : `switchport mode access`, `switchport port-security`, `maximum 2`, `mac-address sticky`, `violation restrict` ; pings vers le serveur | [`01-port-security-sticky-solution.pkt`](port-security/01-port-security-sticky-solution.pkt) · [`01-port-security-sticky-solution.md`](port-security/01-port-security-sticky-solution.md) |
 <!-- /tp:port-security:fr -->
 
+<!-- tp:ipv6:fr -->
+### IPv6
+
+Deux TP en IPv6 seulement : adresser un routeur (adresses globales et link-local) et activer le routage IPv6 entre deux LAN, puis faire apprendre leurs routes à trois routeurs par OSPFv3. Packet Tracer ne sachant pas évaluer un ping IPv6 dans une activité, Check Results n'y vérifie que la configuration ; les consignes font tester les pings à la main. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-ipv6-router-two-lans.pka`](ipv6/01-ipv6-router-two-lans.pka) | un routeur vierge, deux PC adressés en IPv6 seulement | `ipv6 unicast-routing`, adresses globales et link-local, interfaces allumées ; pas de ping (Packet Tracer n'évalue pas l'IPv6) : à tester à la main | [`01-ipv6-router-two-lans-solution.pkt`](ipv6/01-ipv6-router-two-lans-solution.pkt) · [`01-ipv6-router-two-lans-solution.md`](ipv6/01-ipv6-router-two-lans-solution.md) |
+| [`02-ospfv3-three-routers.pka`](ipv6/02-ospfv3-three-routers.pka) | trois routeurs en ligne, adressés en IPv6, sans routage dynamique | processus OSPFv3 et ID de routeur, interfaces passives, `ipv6 ospf 1 area 0` sur chaque interface ; pas de ping (Packet Tracer n'évalue pas l'IPv6) : à tester à la main | [`02-ospfv3-three-routers-solution.pkt`](ipv6/02-ospfv3-three-routers-solution.pkt) · [`02-ospfv3-three-routers-solution.md`](ipv6/02-ospfv3-three-routers-solution.md) |
+<!-- /tp:ipv6:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -313,3 +324,14 @@ One lab: protect a switch's user ports with port security, which then allows onl
 | :--- | :--- | :--- | :--- |
 | [`01-port-security-sticky.pka`](port-security/01-port-security-sticky.pka) | a switch, two PCs and a server on one network, addressed; the switch's ports left at their defaults | on both PC ports: `switchport mode access`, `switchport port-security`, `maximum 2`, `mac-address sticky`, `violation restrict`; pings to the server | [`01-port-security-sticky-solution.pkt`](port-security/01-port-security-sticky-solution.pkt) · [`01-port-security-sticky-solution.md`](port-security/01-port-security-sticky-solution.md) |
 <!-- /tp:port-security:en -->
+
+<!-- tp:ipv6:en -->
+### IPv6
+
+Two IPv6-only labs: address a router (global and link-local addresses) and turn on IPv6 routing between two LANs, then make three routers learn their routes with OSPFv3. As Packet Tracer cannot assess an IPv6 ping in an activity, Check Results only checks the configuration there; the instructions have the pings tested by hand. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-ipv6-router-two-lans.pka`](ipv6/01-ipv6-router-two-lans.pka) | a blank router, two PCs with IPv6 addresses only | `ipv6 unicast-routing`, global and link-local addresses, enabled interfaces; no ping (Packet Tracer cannot assess IPv6): test by hand | [`01-ipv6-router-two-lans-solution.pkt`](ipv6/01-ipv6-router-two-lans-solution.pkt) · [`01-ipv6-router-two-lans-solution.md`](ipv6/01-ipv6-router-two-lans-solution.md) |
+| [`02-ospfv3-three-routers.pka`](ipv6/02-ospfv3-three-routers.pka) | three routers in a line, addressed in IPv6, no dynamic routing | OSPFv3 process and router ID, passive interfaces, `ipv6 ospf 1 area 0` on each interface; no ping (Packet Tracer cannot assess IPv6): test by hand | [`02-ospfv3-three-routers-solution.pkt`](ipv6/02-ospfv3-three-routers-solution.pkt) · [`02-ospfv3-three-routers-solution.md`](ipv6/02-ospfv3-three-routers-solution.md) |
+<!-- /tp:ipv6:en -->

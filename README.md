@@ -76,6 +76,17 @@ Deux TP : faire d'un routeur le serveur DHCP de son réseau local, puis faire re
 | [`02-dhcp-relay.pka`](dhcp/02-dhcp-relay.pka) | deux routeurs adressés et routés, deux PC réglés en DHCP derrière R1 | pool sur R2, `ip helper-address` sur R1 ; pings des PC, adressés par le relais, vers le serveur | [`02-dhcp-relay-solution.pkt`](dhcp/02-dhcp-relay-solution.pkt) · [`02-dhcp-relay-solution.md`](dhcp/02-dhcp-relay-solution.md) |
 <!-- /tp:dhcp:fr -->
 
+<!-- tp:nat:fr -->
+### NAT
+
+Deux TP de traduction d'adresses sur un routeur de sortie vers Internet : tout un LAN derrière une seule adresse publique (PAT), puis un serveur publié à une adresse publique fixe (NAT statique), à côté du PAT pour les autres postes. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-pat-overload.pka`](nat/01-pat-overload.pka) | un routeur d'entreprise et un routeur de fournisseur d'accès, interfaces adressées, route par défaut | liste d'accès, `ip nat inside` / `outside`, règle `overload` ; pings du LAN vers Internet (réussis) et d'Internet vers le LAN (en échec) | [`01-pat-overload-solution.pkt`](nat/01-pat-overload-solution.pkt) · [`01-pat-overload-solution.md`](nat/01-pat-overload-solution.md) |
+| [`02-static-nat-and-pat.pka`](nat/02-static-nat-and-pat.pka) | un serveur web et un poste en adresses privées, un client sur Internet ; interfaces adressées | traduction statique du serveur, PAT pour le LAN ; pings vers Internet (réussis) et vers une adresse privée (en échec) | [`02-static-nat-and-pat-solution.pkt`](nat/02-static-nat-and-pat-solution.pkt) · [`02-static-nat-and-pat-solution.md`](nat/02-static-nat-and-pat-solution.md) |
+<!-- /tp:nat:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -149,3 +160,14 @@ Two labs: make a router the DHCP server of its local network, then have a router
 | [`01-dhcp-server-on-a-router.pka`](dhcp/01-dhcp-server-on-a-router.pka) | an addressed router, two PCs set to DHCP, a server | excluded addresses, pool (network, default gateway, DNS server); pings from the PCs, addressed by DHCP, to the server | [`01-dhcp-server-on-a-router-solution.pkt`](dhcp/01-dhcp-server-on-a-router-solution.pkt) · [`01-dhcp-server-on-a-router-solution.md`](dhcp/01-dhcp-server-on-a-router-solution.md) |
 | [`02-dhcp-relay.pka`](dhcp/02-dhcp-relay.pka) | two addressed and routed routers, two PCs set to DHCP behind R1 | pool on R2, `ip helper-address` on R1; pings from the PCs, addressed through the relay, to the server | [`02-dhcp-relay-solution.pkt`](dhcp/02-dhcp-relay-solution.pkt) · [`02-dhcp-relay-solution.md`](dhcp/02-dhcp-relay-solution.md) |
 <!-- /tp:dhcp:en -->
+
+<!-- tp:nat:en -->
+### NAT
+
+Two network address translation labs on an edge router to the Internet: a whole LAN behind a single public address (PAT), then a server published at a fixed public address (static NAT), alongside PAT for the other hosts. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-pat-overload.pka`](nat/01-pat-overload.pka) | a company router and a service provider router, interfaces addressed, default route | access list, `ip nat inside` / `outside`, `overload` rule; pings from the LAN to the Internet (successful) and from the Internet to the LAN (failing) | [`01-pat-overload-solution.pkt`](nat/01-pat-overload-solution.pkt) · [`01-pat-overload-solution.md`](nat/01-pat-overload-solution.md) |
+| [`02-static-nat-and-pat.pka`](nat/02-static-nat-and-pat.pka) | a web server and a host in private addresses, a client on the Internet; interfaces addressed | the server's static translation, PAT for the LAN; pings to the Internet (successful) and to a private address (failing) | [`02-static-nat-and-pat-solution.pkt`](nat/02-static-nat-and-pat-solution.pkt) · [`02-static-nat-and-pat-solution.md`](nat/02-static-nat-and-pat-solution.md) |
+<!-- /tp:nat:en -->

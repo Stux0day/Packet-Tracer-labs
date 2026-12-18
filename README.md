@@ -128,6 +128,16 @@ Un TP de redondance du premier saut : avec HSRP, deux routeurs partagent l'adres
 | [`01-hsrp-two-routers.pka`](hsrp/01-hsrp-two-routers.pka) | deux routeurs sur le LAN, un troisième vers un serveur ; interfaces adressées, routes statiques, passerelle des PC pas encore attribuée | groupe HSRP 1 : adresse virtuelle sur R1 et R2, priorité 110 et `preempt` sur R1 ; pings des PC vers le serveur | [`01-hsrp-two-routers-solution.pkt`](hsrp/01-hsrp-two-routers-solution.pkt) · [`01-hsrp-two-routers-solution.md`](hsrp/01-hsrp-two-routers-solution.md) |
 <!-- /tp:hsrp:fr -->
 
+<!-- tp:etherchannel:fr -->
+### EtherChannel
+
+Un TP : regrouper par LACP les deux câbles qui relient deux commutateurs en un seul lien logique, configuré en trunk, que STP ne bloque plus et qui a la bande passante des deux. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-lacp-etherchannel-trunk.pka`](etherchannel/01-lacp-etherchannel-trunk.pka) | deux commutateurs reliés par deux câbles, VLAN 10 et 20 et ports d'accès en place, liens entre commutateurs non configurés | groupe 1 en LACP (`channel-group 1 mode active`) sur les deux liens, trunk sur `Port-channel1`, des deux côtés ; pings d'un commutateur à l'autre dans chaque VLAN | [`01-lacp-etherchannel-trunk-solution.pkt`](etherchannel/01-lacp-etherchannel-trunk-solution.pkt) · [`01-lacp-etherchannel-trunk-solution.md`](etherchannel/01-lacp-etherchannel-trunk-solution.md) |
+<!-- /tp:etherchannel:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -253,3 +263,13 @@ One first-hop redundancy lab: with HSRP, two routers share the PCs' gateway addr
 | :--- | :--- | :--- | :--- |
 | [`01-hsrp-two-routers.pka`](hsrp/01-hsrp-two-routers.pka) | two routers on the LAN, a third one towards a server; interfaces addressed, static routes, the PCs' gateway not assigned yet | HSRP group 1: virtual address on R1 and R2, priority 110 and `preempt` on R1; pings from the PCs to the server | [`01-hsrp-two-routers-solution.pkt`](hsrp/01-hsrp-two-routers-solution.pkt) · [`01-hsrp-two-routers-solution.md`](hsrp/01-hsrp-two-routers-solution.md) |
 <!-- /tp:hsrp:en -->
+
+<!-- tp:etherchannel:en -->
+### EtherChannel
+
+One lab: bundle the two cables between two switches into a single logical link with LACP, configured as a trunk, which STP no longer blocks and which has the bandwidth of both. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-lacp-etherchannel-trunk.pka`](etherchannel/01-lacp-etherchannel-trunk.pka) | two switches connected by two cables, VLANs 10 and 20 and access ports in place, links between the switches not configured | group 1 with LACP (`channel-group 1 mode active`) on both links, trunk on `Port-channel1`, on both switches; pings from one switch to the other in each VLAN | [`01-lacp-etherchannel-trunk-solution.pkt`](etherchannel/01-lacp-etherchannel-trunk-solution.pkt) · [`01-lacp-etherchannel-trunk-solution.md`](etherchannel/01-lacp-etherchannel-trunk-solution.md) |
+<!-- /tp:etherchannel:en -->

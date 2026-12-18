@@ -87,6 +87,17 @@ Deux TP de traduction d'adresses sur un routeur de sortie vers Internet : tout u
 | [`02-static-nat-and-pat.pka`](nat/02-static-nat-and-pat.pka) | un serveur web et un poste en adresses privées, un client sur Internet ; interfaces adressées | traduction statique du serveur, PAT pour le LAN ; pings vers Internet (réussis) et vers une adresse privée (en échec) | [`02-static-nat-and-pat-solution.pkt`](nat/02-static-nat-and-pat-solution.pkt) · [`02-static-nat-and-pat-solution.md`](nat/02-static-nat-and-pat-solution.md) |
 <!-- /tp:nat:fr -->
 
+<!-- tp:acl:fr -->
+### ACL
+
+Deux TP de listes de contrôle d'accès sur un routeur qui relie administrateurs, invités et serveurs : une liste standard, qui filtre sur la source, placée près de la destination, puis une liste étendue, qui filtre sur le protocole, la source, la destination et le port, placée près de la source. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-standard-acl.pka`](acl/01-standard-acl.pka) | un routeur, trois réseaux adressés (administrateurs, invités, serveurs) | liste standard 10 (refus, puis `permit any`), appliquée en sortie vers les serveurs ; pings autorisés et refusés | [`01-standard-acl-solution.pkt`](acl/01-standard-acl-solution.pkt) · [`01-standard-acl-solution.md`](acl/01-standard-acl-solution.md) |
+| [`02-extended-acl.pka`](acl/02-extended-acl.pka) | la même maquette, deux serveurs sur le réseau des serveurs | liste étendue 100 (web et ping vers un serveur, refus du reste du réseau, `permit ip any any`), en entrée côté invités ; pings autorisés et refusés | [`02-extended-acl-solution.pkt`](acl/02-extended-acl-solution.pkt) · [`02-extended-acl-solution.md`](acl/02-extended-acl-solution.md) |
+<!-- /tp:acl:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -171,3 +182,14 @@ Two network address translation labs on an edge router to the Internet: a whole 
 | [`01-pat-overload.pka`](nat/01-pat-overload.pka) | a company router and a service provider router, interfaces addressed, default route | access list, `ip nat inside` / `outside`, `overload` rule; pings from the LAN to the Internet (successful) and from the Internet to the LAN (failing) | [`01-pat-overload-solution.pkt`](nat/01-pat-overload-solution.pkt) · [`01-pat-overload-solution.md`](nat/01-pat-overload-solution.md) |
 | [`02-static-nat-and-pat.pka`](nat/02-static-nat-and-pat.pka) | a web server and a host in private addresses, a client on the Internet; interfaces addressed | the server's static translation, PAT for the LAN; pings to the Internet (successful) and to a private address (failing) | [`02-static-nat-and-pat-solution.pkt`](nat/02-static-nat-and-pat-solution.pkt) · [`02-static-nat-and-pat-solution.md`](nat/02-static-nat-and-pat-solution.md) |
 <!-- /tp:nat:en -->
+
+<!-- tp:acl:en -->
+### ACLs
+
+Two access control list labs on a router connecting administrators, guests and servers: a standard list, which filters on the source, placed near the destination, then an extended list, which filters on protocol, source, destination and port, placed near the source. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-standard-acl.pka`](acl/01-standard-acl.pka) | a router, three addressed networks (administrators, guests, servers) | standard list 10 (deny, then `permit any`), applied outbound towards the servers; permitted and denied pings | [`01-standard-acl-solution.pkt`](acl/01-standard-acl-solution.pkt) · [`01-standard-acl-solution.md`](acl/01-standard-acl-solution.md) |
+| [`02-extended-acl.pka`](acl/02-extended-acl.pka) | the same topology, two servers on the server network | extended list 100 (web and ping to one server, the rest of the network denied, `permit ip any any`), inbound on the guest side; permitted and denied pings | [`02-extended-acl-solution.pkt`](acl/02-extended-acl-solution.pkt) · [`02-extended-acl-solution.md`](acl/02-extended-acl-solution.md) |
+<!-- /tp:acl:en -->

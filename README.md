@@ -118,6 +118,16 @@ Un TP : faire apprendre ses routes par EIGRP à trois routeurs reliés en triang
 | [`01-eigrp-triangle.pka`](eigrp/01-eigrp-triangle.pka) | trois routeurs en triangle, interfaces adressées, sans routage | système autonome 10, ID de routeur, commandes `network` avec masque générique, interfaces passives ; pings entre les trois LAN | [`01-eigrp-triangle-solution.pkt`](eigrp/01-eigrp-triangle-solution.pkt) · [`01-eigrp-triangle-solution.md`](eigrp/01-eigrp-triangle-solution.md) |
 <!-- /tp:eigrp:fr -->
 
+<!-- tp:hsrp:fr -->
+### HSRP
+
+Un TP de redondance du premier saut : avec HSRP, deux routeurs partagent l'adresse de passerelle des PC, l'un actif, l'autre en attente, prêt à prendre le relais. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-hsrp-two-routers.pka`](hsrp/01-hsrp-two-routers.pka) | deux routeurs sur le LAN, un troisième vers un serveur ; interfaces adressées, routes statiques, passerelle des PC pas encore attribuée | groupe HSRP 1 : adresse virtuelle sur R1 et R2, priorité 110 et `preempt` sur R1 ; pings des PC vers le serveur | [`01-hsrp-two-routers-solution.pkt`](hsrp/01-hsrp-two-routers-solution.pkt) · [`01-hsrp-two-routers-solution.md`](hsrp/01-hsrp-two-routers-solution.md) |
+<!-- /tp:hsrp:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -233,3 +243,13 @@ One lab: make three routers connected in a triangle, where each network can be r
 | :--- | :--- | :--- | :--- |
 | [`01-eigrp-triangle.pka`](eigrp/01-eigrp-triangle.pka) | three routers in a triangle, interfaces addressed, no routing | autonomous system 10, router IDs, `network` commands with wildcard masks, passive interfaces; pings between the three LANs | [`01-eigrp-triangle-solution.pkt`](eigrp/01-eigrp-triangle-solution.pkt) · [`01-eigrp-triangle-solution.md`](eigrp/01-eigrp-triangle-solution.md) |
 <!-- /tp:eigrp:en -->
+
+<!-- tp:hsrp:en -->
+### HSRP
+
+One first-hop redundancy lab: with HSRP, two routers share the PCs' gateway address, one active, the other on standby, ready to take over. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-hsrp-two-routers.pka`](hsrp/01-hsrp-two-routers.pka) | two routers on the LAN, a third one towards a server; interfaces addressed, static routes, the PCs' gateway not assigned yet | HSRP group 1: virtual address on R1 and R2, priority 110 and `preempt` on R1; pings from the PCs to the server | [`01-hsrp-two-routers-solution.pkt`](hsrp/01-hsrp-two-routers-solution.pkt) · [`01-hsrp-two-routers-solution.md`](hsrp/01-hsrp-two-routers-solution.md) |
+<!-- /tp:hsrp:en -->

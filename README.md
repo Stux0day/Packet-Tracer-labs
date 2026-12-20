@@ -225,6 +225,16 @@ Un TP : donner à un commutateur une adresse de gestion, joignable d'un autre r�
 | [`01-management-svi-and-ssh.pka`](switch-management/01-management-svi-and-ssh.pka) | un commutateur sans adresse, un routeur et deux PC adressés, dont celui de l'administrateur dans un autre réseau | adresse de gestion (SVI du VLAN 1) et passerelle du commutateur, mots de passe chiffrés, compte local, clé RSA, SSH version 2, lignes vty en SSH seulement ; pings vers le commutateur, du même réseau et d'un autre | [`01-management-svi-and-ssh-solution.pkt`](switch-management/01-management-svi-and-ssh-solution.pkt) · [`01-management-svi-and-ssh-solution.md`](switch-management/01-management-svi-and-ssh-solution.md) |
 <!-- /tp:switch-management:fr -->
 
+<!-- tp:dhcpv6:fr -->
+### DHCPv6
+
+Un TP en IPv6 : compléter les annonces d'un routeur par DHCPv6, sans état sur un LAN (serveur DNS et nom de domaine seulement), avec état sur l'autre (adresses comprises). Packet Tracer ne sachant pas évaluer un ping IPv6 dans une activité, Check Results vérifie la configuration du routeur et le serveur DNS reçu par chaque PC ; les consignes font tester les pings à la main. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-stateless-and-stateful-dhcpv6.pka`](dhcpv6/01-stateless-and-stateful-dhcpv6.pka) | un routeur qui route l'IPv6 entre deux LAN, quatre PC en configuration automatique, sans serveur DNS | pools DHCPv6 sans état et avec état (préfixe, serveur DNS, nom de domaine), indicateurs O et M et service DHCPv6 sur les interfaces, serveur DNS reçu par chaque PC ; pas de ping (Packet Tracer n'évalue pas l'IPv6) : à tester à la main | [`01-stateless-and-stateful-dhcpv6-solution.pkt`](dhcpv6/01-stateless-and-stateful-dhcpv6-solution.pkt) · [`01-stateless-and-stateful-dhcpv6-solution.md`](dhcpv6/01-stateless-and-stateful-dhcpv6-solution.md) |
+<!-- /tp:dhcpv6:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -447,3 +457,13 @@ One lab: give a switch a management address, reachable from another network, the
 | :--- | :--- | :--- | :--- |
 | [`01-management-svi-and-ssh.pka`](switch-management/01-management-svi-and-ssh.pka) | a switch with no address, an addressed router and two addressed PCs, the administrator's in another network | the switch's management address (VLAN 1 SVI) and default gateway, encrypted passwords, local account, RSA key, SSH version 2, vty lines in SSH only; pings to the switch, from the same network and from another | [`01-management-svi-and-ssh-solution.pkt`](switch-management/01-management-svi-and-ssh-solution.pkt) · [`01-management-svi-and-ssh-solution.md`](switch-management/01-management-svi-and-ssh-solution.md) |
 <!-- /tp:switch-management:en -->
+
+<!-- tp:dhcpv6:en -->
+### DHCPv6
+
+One IPv6 lab: complement a router's advertisements with DHCPv6, stateless on one LAN (DNS server and domain name only), stateful on the other (addresses included). As Packet Tracer cannot assess an IPv6 ping in an activity, Check Results checks the router's configuration and the DNS server received by each PC; the instructions have the pings tested by hand. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-stateless-and-stateful-dhcpv6.pka`](dhcpv6/01-stateless-and-stateful-dhcpv6.pka) | a router routing IPv6 between two LANs, four PCs set to automatic configuration, with no DNS server | stateless and stateful DHCPv6 pools (prefix, DNS server, domain name), O and M flags and DHCPv6 service on the interfaces, DNS server received by each PC; no ping (Packet Tracer cannot assess IPv6): test by hand | [`01-stateless-and-stateful-dhcpv6-solution.pkt`](dhcpv6/01-stateless-and-stateful-dhcpv6-solution.pkt) · [`01-stateless-and-stateful-dhcpv6-solution.md`](dhcpv6/01-stateless-and-stateful-dhcpv6-solution.md) |
+<!-- /tp:dhcpv6:en -->

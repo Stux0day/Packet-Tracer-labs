@@ -194,6 +194,16 @@ Un TP : créer les VLAN une seule fois, sur un commutateur serveur VTP, et les f
 | [`01-vtp-server-and-clients.pka`](vtp/01-vtp-server-and-clients.pka) | trois commutateurs en étoile, trunks et ports des PC en place, VLAN absents du commutateur central | domaine, mot de passe et mode VTP, VLAN créés sur le serveur et reçus par les clients ; pings dans chaque VLAN, à travers le serveur | [`01-vtp-server-and-clients-solution.pkt`](vtp/01-vtp-server-and-clients-solution.pkt) · [`01-vtp-server-and-clients-solution.md`](vtp/01-vtp-server-and-clients-solution.md) |
 <!-- /tp:vtp:fr -->
 
+<!-- tp:ntp-syslog:fr -->
+### NTP et syslog
+
+Un TP de services réseau : mettre un routeur et un commutateur à l'heure d'un serveur NTP, dater leurs messages et les centraliser sur un serveur syslog. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-ntp-and-syslog.pka`](ntp-syslog/01-ntp-and-syslog.pka) | un routeur, un commutateur adressé, un serveur NTP et syslog | serveur NTP, fuseau horaire, horodatage, serveur syslog, sur le routeur et le commutateur ; pings vers le serveur et le commutateur | [`01-ntp-and-syslog-solution.pkt`](ntp-syslog/01-ntp-and-syslog-solution.pkt) · [`01-ntp-and-syslog-solution.md`](ntp-syslog/01-ntp-and-syslog-solution.md) |
+<!-- /tp:ntp-syslog:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -385,3 +395,13 @@ One lab: create the VLANs only once, on a VTP server switch, and have them propa
 | :--- | :--- | :--- | :--- |
 | [`01-vtp-server-and-clients.pka`](vtp/01-vtp-server-and-clients.pka) | three switches in a star, trunks and PC ports in place, VLANs missing from the central switch | VTP domain, password and mode, VLANs created on the server and received by the clients; pings within each VLAN, across the server | [`01-vtp-server-and-clients-solution.pkt`](vtp/01-vtp-server-and-clients-solution.pkt) · [`01-vtp-server-and-clients-solution.md`](vtp/01-vtp-server-and-clients-solution.md) |
 <!-- /tp:vtp:en -->
+
+<!-- tp:ntp-syslog:en -->
+### NTP and syslog
+
+One network services lab: set a router and a switch to the time of an NTP server, timestamp their messages and gather them on a syslog server. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-ntp-and-syslog.pka`](ntp-syslog/01-ntp-and-syslog.pka) | a router, an addressed switch, an NTP and syslog server | NTP server, time zone, timestamps, syslog server, on the router and the switch; pings to the server and the switch | [`01-ntp-and-syslog-solution.pkt`](ntp-syslog/01-ntp-and-syslog-solution.pkt) · [`01-ntp-and-syslog-solution.md`](ntp-syslog/01-ntp-and-syslog-solution.md) |
+<!-- /tp:ntp-syslog:en -->

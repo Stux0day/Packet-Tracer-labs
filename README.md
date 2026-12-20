@@ -204,6 +204,16 @@ Un TP de services réseau : mettre un routeur et un commutateur à l'heure d'un 
 | [`01-ntp-and-syslog.pka`](ntp-syslog/01-ntp-and-syslog.pka) | un routeur, un commutateur adressé, un serveur NTP et syslog | serveur NTP, fuseau horaire, horodatage, serveur syslog, sur le routeur et le commutateur ; pings vers le serveur et le commutateur | [`01-ntp-and-syslog-solution.pkt`](ntp-syslog/01-ntp-and-syslog-solution.pkt) · [`01-ntp-and-syslog-solution.md`](ntp-syslog/01-ntp-and-syslog-solution.md) |
 <!-- /tp:ntp-syslog:fr -->
 
+<!-- tp:bgp:fr -->
+### BGP
+
+Un TP : relier par eBGP trois systèmes autonomes en ligne, comme le font les opérateurs d'Internet ; celui du milieu fait transiter les routes des deux autres. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-ebgp-three-as.pka`](bgp/01-ebgp-three-as.pka) | trois routeurs en ligne, chacun dans son système autonome, interfaces adressées, sans routage | processus BGP de chaque AS (`router bgp`), ID de routeur, voisins eBGP (`neighbor … remote-as`), annonce du LAN (`network … mask`) ; pings entre les trois LAN | [`01-ebgp-three-as-solution.pkt`](bgp/01-ebgp-three-as-solution.pkt) · [`01-ebgp-three-as-solution.md`](bgp/01-ebgp-three-as-solution.md) |
+<!-- /tp:bgp:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -405,3 +415,13 @@ One network services lab: set a router and a switch to the time of an NTP server
 | :--- | :--- | :--- | :--- |
 | [`01-ntp-and-syslog.pka`](ntp-syslog/01-ntp-and-syslog.pka) | a router, an addressed switch, an NTP and syslog server | NTP server, time zone, timestamps, syslog server, on the router and the switch; pings to the server and the switch | [`01-ntp-and-syslog-solution.pkt`](ntp-syslog/01-ntp-and-syslog-solution.pkt) · [`01-ntp-and-syslog-solution.md`](ntp-syslog/01-ntp-and-syslog-solution.md) |
 <!-- /tp:ntp-syslog:en -->
+
+<!-- tp:bgp:en -->
+### BGP
+
+One lab: connect three autonomous systems in a line with eBGP, as Internet operators do; the middle one carries the routes of the other two. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-ebgp-three-as.pka`](bgp/01-ebgp-three-as.pka) | three routers in a line, each in its own autonomous system, interfaces addressed, no routing | each AS's BGP process (`router bgp`), router IDs, eBGP neighbors (`neighbor … remote-as`), LAN advertisement (`network … mask`); pings between the three LANs | [`01-ebgp-three-as-solution.pkt`](bgp/01-ebgp-three-as-solution.pkt) · [`01-ebgp-three-as-solution.md`](bgp/01-ebgp-three-as-solution.md) |
+<!-- /tp:bgp:en -->

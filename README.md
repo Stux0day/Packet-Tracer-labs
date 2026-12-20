@@ -215,6 +215,16 @@ Un TP : relier par eBGP trois systèmes autonomes en ligne, comme le font les op
 | [`01-ebgp-three-as.pka`](bgp/01-ebgp-three-as.pka) | trois routeurs en ligne, chacun dans son système autonome, interfaces adressées, sans routage | processus BGP de chaque AS (`router bgp`), ID de routeur, voisins eBGP (`neighbor … remote-as`), annonce du LAN (`network … mask`) ; pings entre les trois LAN | [`01-ebgp-three-as-solution.pkt`](bgp/01-ebgp-three-as-solution.pkt) · [`01-ebgp-three-as-solution.md`](bgp/01-ebgp-three-as-solution.md) |
 <!-- /tp:bgp:fr -->
 
+<!-- tp:switch-management:fr -->
+### Gestion d'un commutateur
+
+Un TP : donner à un commutateur une adresse de gestion, joignable d'un autre réseau, puis ne l'ouvrir à l'administration à distance que par SSH, avec un compte local. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-management-svi-and-ssh.pka`](switch-management/01-management-svi-and-ssh.pka) | un commutateur sans adresse, un routeur et deux PC adressés, dont celui de l'administrateur dans un autre réseau | adresse de gestion (SVI du VLAN 1) et passerelle du commutateur, mots de passe chiffrés, compte local, clé RSA, SSH version 2, lignes vty en SSH seulement ; pings vers le commutateur, du même réseau et d'un autre | [`01-management-svi-and-ssh-solution.pkt`](switch-management/01-management-svi-and-ssh-solution.pkt) · [`01-management-svi-and-ssh-solution.md`](switch-management/01-management-svi-and-ssh-solution.md) |
+<!-- /tp:switch-management:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -427,3 +437,13 @@ One lab: connect three autonomous systems in a line with eBGP, as Internet opera
 | :--- | :--- | :--- | :--- |
 | [`01-ebgp-three-as.pka`](bgp/01-ebgp-three-as.pka) | three routers in a line, each in its own autonomous system, interfaces addressed, no routing | each AS's BGP process (`router bgp`), router IDs, eBGP neighbors (`neighbor … remote-as`), LAN advertisement (`network … mask`); pings between the three LANs | [`01-ebgp-three-as-solution.pkt`](bgp/01-ebgp-three-as-solution.pkt) · [`01-ebgp-three-as-solution.md`](bgp/01-ebgp-three-as-solution.md) |
 <!-- /tp:bgp:en -->
+
+<!-- tp:switch-management:en -->
+### Switch management
+
+One lab: give a switch a management address, reachable from another network, then open it to remote administration over SSH only, with a local account. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-management-svi-and-ssh.pka`](switch-management/01-management-svi-and-ssh.pka) | a switch with no address, an addressed router and two addressed PCs, the administrator's in another network | the switch's management address (VLAN 1 SVI) and default gateway, encrypted passwords, local account, RSA key, SSH version 2, vty lines in SSH only; pings to the switch, from the same network and from another | [`01-management-svi-and-ssh-solution.pkt`](switch-management/01-management-svi-and-ssh-solution.pkt) · [`01-management-svi-and-ssh-solution.md`](switch-management/01-management-svi-and-ssh-solution.md) |
+<!-- /tp:switch-management:en -->

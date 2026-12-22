@@ -235,6 +235,16 @@ Un TP en IPv6 : compléter les annonces d'un routeur par DHCPv6, sans état sur 
 | [`01-stateless-and-stateful-dhcpv6.pka`](dhcpv6/01-stateless-and-stateful-dhcpv6.pka) | un routeur qui route l'IPv6 entre deux LAN, quatre PC en configuration automatique, sans serveur DNS | pools DHCPv6 sans état et avec état (préfixe, serveur DNS, nom de domaine), indicateurs O et M et service DHCPv6 sur les interfaces, serveur DNS reçu par chaque PC ; pas de ping (Packet Tracer n'évalue pas l'IPv6) : à tester à la main | [`01-stateless-and-stateful-dhcpv6-solution.pkt`](dhcpv6/01-stateless-and-stateful-dhcpv6-solution.pkt) · [`01-stateless-and-stateful-dhcpv6-solution.md`](dhcpv6/01-stateless-and-stateful-dhcpv6-solution.md) |
 <!-- /tp:dhcpv6:fr -->
 
+<!-- tp:dhcp-snooping:fr -->
+### DHCP snooping
+
+Un TP : un serveur DHCP pirate donne aux postes une fausse passerelle ; le commutateur apprend à n'accepter de réponses DHCP que du port du vrai serveur. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-rogue-dhcp-server.pka`](dhcp-snooping/01-rogue-dhcp-server.pka) | un routeur serveur DHCP, deux PC en DHCP, et un serveur DHCP pirate branché sur le même commutateur, qui annonce une fausse passerelle | DHCP snooping activé sur le VLAN 1, port de confiance vers le routeur, option 82 retirée, limite de débit sur les ports des PC ; pings des PC vers un serveur d'un autre réseau, qui exigent la bonne passerelle | [`01-rogue-dhcp-server-solution.pkt`](dhcp-snooping/01-rogue-dhcp-server-solution.pkt) · [`01-rogue-dhcp-server-solution.md`](dhcp-snooping/01-rogue-dhcp-server-solution.md) |
+<!-- /tp:dhcp-snooping:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -467,3 +477,13 @@ One IPv6 lab: complement a router's advertisements with DHCPv6, stateless on one
 | :--- | :--- | :--- | :--- |
 | [`01-stateless-and-stateful-dhcpv6.pka`](dhcpv6/01-stateless-and-stateful-dhcpv6.pka) | a router routing IPv6 between two LANs, four PCs set to automatic configuration, with no DNS server | stateless and stateful DHCPv6 pools (prefix, DNS server, domain name), O and M flags and DHCPv6 service on the interfaces, DNS server received by each PC; no ping (Packet Tracer cannot assess IPv6): test by hand | [`01-stateless-and-stateful-dhcpv6-solution.pkt`](dhcpv6/01-stateless-and-stateful-dhcpv6-solution.pkt) · [`01-stateless-and-stateful-dhcpv6-solution.md`](dhcpv6/01-stateless-and-stateful-dhcpv6-solution.md) |
 <!-- /tp:dhcpv6:en -->
+
+<!-- tp:dhcp-snooping:en -->
+### DHCP snooping
+
+One lab: a rogue DHCP server hands out a false default gateway; the switch learns to accept DHCP replies only from the port of the real server. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-rogue-dhcp-server.pka`](dhcp-snooping/01-rogue-dhcp-server.pka) | a router acting as DHCP server, two DHCP PCs, and a rogue DHCP server plugged into the same switch, announcing a false default gateway | DHCP snooping on VLAN 1, trusted port towards the router, option 82 removed, rate limit on the PC ports; pings from the PCs to a server in another network, which require the right default gateway | [`01-rogue-dhcp-server-solution.pkt`](dhcp-snooping/01-rogue-dhcp-server-solution.pkt) · [`01-rogue-dhcp-server-solution.md`](dhcp-snooping/01-rogue-dhcp-server-solution.md) |
+<!-- /tp:dhcp-snooping:en -->

@@ -275,6 +275,16 @@ Un TP : relier les réseaux privés de deux sites par un tunnel chiffré, à tra
 | [`01-site-to-site-vpn.pka`](ipsec-vpn/01-site-to-site-vpn.pka) | deux sites derrière un fournisseur d'accès, adresses et routes par défaut configurées, licence de sécurité active ; les réseaux privés ne se joignent pas | politique IKE, clé partagée, transform set, ACL et crypto map des deux routeurs ; pings entre les sites, dans les deux sens, impossibles sans le tunnel | [`01-site-to-site-vpn-solution.pkt`](ipsec-vpn/01-site-to-site-vpn-solution.pkt) · [`01-site-to-site-vpn-solution.md`](ipsec-vpn/01-site-to-site-vpn-solution.md) |
 <!-- /tp:ipsec-vpn:fr -->
 
+<!-- tp:aaa:fr -->
+### AAA et RADIUS
+
+Un TP : faire vérifier les connexions à un routeur par un serveur RADIUS central, avec un compte local de secours pour le jour où ce serveur ne répond plus. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-radius-login-with-local-fallback.pka`](aaa/01-radius-login-with-local-fallback.pka) | un routeur administrable par SSH mais sans compte, le poste de l'administrateur et un serveur RADIUS déjà réglé | compte local de secours, `aaa new-model`, serveur RADIUS (adresse, port, clé), liste de méthodes `group radius local` ; pings vers le routeur et le serveur | [`01-radius-login-with-local-fallback-solution.pkt`](aaa/01-radius-login-with-local-fallback-solution.pkt) · [`01-radius-login-with-local-fallback-solution.md`](aaa/01-radius-login-with-local-fallback-solution.md) |
+<!-- /tp:aaa:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -547,3 +557,13 @@ One lab: connect the private networks of two sites with an encrypted tunnel, acr
 | :--- | :--- | :--- | :--- |
 | [`01-site-to-site-vpn.pka`](ipsec-vpn/01-site-to-site-vpn.pka) | two sites behind a provider, addresses and default routes configured, security license active; the private networks cannot reach each other | IKE policy, pre-shared key, transform set, ACL and crypto map of both routers; pings between the sites, both ways, impossible without the tunnel | [`01-site-to-site-vpn-solution.pkt`](ipsec-vpn/01-site-to-site-vpn-solution.pkt) · [`01-site-to-site-vpn-solution.md`](ipsec-vpn/01-site-to-site-vpn-solution.md) |
 <!-- /tp:ipsec-vpn:en -->
+
+<!-- tp:aaa:en -->
+### AAA and RADIUS
+
+One lab: have logins to a router checked by a central RADIUS server, with a local fallback account for the day this server stops answering. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-radius-login-with-local-fallback.pka`](aaa/01-radius-login-with-local-fallback.pka) | a router manageable over SSH but with no account, the administrator's PC and a RADIUS server already set up | local fallback account, `aaa new-model`, RADIUS server (address, port, key), `group radius local` method list; pings to the router and the server | [`01-radius-login-with-local-fallback-solution.pkt`](aaa/01-radius-login-with-local-fallback-solution.pkt) · [`01-radius-login-with-local-fallback-solution.md`](aaa/01-radius-login-with-local-fallback-solution.md) |
+<!-- /tp:aaa:en -->

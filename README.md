@@ -255,6 +255,16 @@ Un TP : relier deux sites par un lien principal et un lien de secours, avec des 
 | [`01-backup-link.pka`](floating-static-route/01-backup-link.pka) | deux routeurs reliés par deux liens, interfaces et PC configurés, aucune route | route principale et route flottante (distance 10) de chaque routeur ; pings entre les PC, dans les deux sens | [`01-backup-link-solution.pkt`](floating-static-route/01-backup-link-solution.pkt) · [`01-backup-link-solution.md`](floating-static-route/01-backup-link-solution.md) |
 <!-- /tp:floating-static-route:fr -->
 
+<!-- tp:ppp:fr -->
+### PPP et CHAP
+
+Un TP : ouvrir une liaison série entre deux routeurs, encapsulée en PPP, dont chaque extrémité prouve son identité à l'autre par CHAP. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-ppp-with-chap.pka`](ppp/01-ppp-with-chap.pka) | deux routeurs reliés par un câble série, réseaux locaux, PC et routes statiques configurés, liaison série vierge | adresse, horloge, encapsulation PPP, authentification CHAP et compte du voisin de chaque côté de la liaison ; ping d'un site à l'autre | [`01-ppp-with-chap-solution.pkt`](ppp/01-ppp-with-chap-solution.pkt) · [`01-ppp-with-chap-solution.md`](ppp/01-ppp-with-chap-solution.md) |
+<!-- /tp:ppp:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -507,3 +517,13 @@ One lab: connect two sites over a main link and a backup link, with static route
 | :--- | :--- | :--- | :--- |
 | [`01-backup-link.pka`](floating-static-route/01-backup-link.pka) | two routers connected by two links, interfaces and PCs configured, no route | each router's main route and floating route (distance 10); pings between the PCs, both ways | [`01-backup-link-solution.pkt`](floating-static-route/01-backup-link-solution.pkt) · [`01-backup-link-solution.md`](floating-static-route/01-backup-link-solution.md) |
 <!-- /tp:floating-static-route:en -->
+
+<!-- tp:ppp:en -->
+### PPP and CHAP
+
+One lab: open a serial link between two routers, encapsulated in PPP, where each end proves its identity to the other with CHAP. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-ppp-with-chap.pka`](ppp/01-ppp-with-chap.pka) | two routers connected by a serial cable, local networks, PCs and static routes configured, blank serial link | address, clock rate, PPP encapsulation, CHAP authentication and neighbor's account on each side of the link; ping from one site to the other | [`01-ppp-with-chap-solution.pkt`](ppp/01-ppp-with-chap-solution.pkt) · [`01-ppp-with-chap-solution.md`](ppp/01-ppp-with-chap-solution.md) |
+<!-- /tp:ppp:en -->

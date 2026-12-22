@@ -215,11 +215,12 @@ Un TP de services réseau : mettre un routeur et un commutateur à l'heure d'un 
 <!-- tp:bgp:fr -->
 ### BGP
 
-Un TP : relier par eBGP trois systèmes autonomes en ligne, comme le font les opérateurs d'Internet ; celui du milieu fait transiter les routes des deux autres. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+Deux TP : relier par eBGP trois systèmes autonomes en ligne, comme le font les opérateurs d'Internet, celui du milieu faisant transiter les routes des deux autres ; puis relier une entreprise à deux fournisseurs, pour qu'elle reste joignable si l'un tombe. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
 | Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
 | :--- | :--- | :--- | :--- |
 | [`01-ebgp-three-as.pka`](bgp/01-ebgp-three-as.pka) | trois routeurs en ligne, chacun dans son système autonome, interfaces adressées, sans routage | processus BGP de chaque AS (`router bgp`), ID de routeur, voisins eBGP (`neighbor … remote-as`), annonce du LAN (`network … mask`) ; pings entre les trois LAN | [`01-ebgp-three-as-solution.pkt`](bgp/01-ebgp-three-as-solution.pkt) · [`01-ebgp-three-as-solution.md`](bgp/01-ebgp-three-as-solution.md) |
+| [`02-dual-homed-company.pka`](bgp/02-dual-homed-company.pka) | une entreprise et ses deux fournisseurs, BGP en place chez eux, OSPF à l'intérieur ; le routeur de bordure n'annonce rien | deux sessions eBGP, annonce du réseau de l'entreprise, route par défaut et route flottante annoncées dans OSPF ; pings entre l'entreprise et Internet | [`02-dual-homed-company-solution.pkt`](bgp/02-dual-homed-company-solution.pkt) · [`02-dual-homed-company-solution.md`](bgp/02-dual-homed-company-solution.md) |
 <!-- /tp:bgp:fr -->
 
 <!-- tp:switch-management:fr -->
@@ -571,11 +572,12 @@ One network services lab: set a router and a switch to the time of an NTP server
 <!-- tp:bgp:en -->
 ### BGP
 
-One lab: connect three autonomous systems in a line with eBGP, as Internet operators do; the middle one carries the routes of the other two. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+Two labs: connect three autonomous systems in a line with eBGP, as Internet operators do, the middle one carrying the routes of the other two; then connect a company to two providers, so that it stays reachable if one of them fails. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
 | File | Starting point | Checked by *Check Results* | Solution |
 | :--- | :--- | :--- | :--- |
 | [`01-ebgp-three-as.pka`](bgp/01-ebgp-three-as.pka) | three routers in a line, each in its own autonomous system, interfaces addressed, no routing | each AS's BGP process (`router bgp`), router IDs, eBGP neighbors (`neighbor … remote-as`), LAN advertisement (`network … mask`); pings between the three LANs | [`01-ebgp-three-as-solution.pkt`](bgp/01-ebgp-three-as-solution.pkt) · [`01-ebgp-three-as-solution.md`](bgp/01-ebgp-three-as-solution.md) |
+| [`02-dual-homed-company.pka`](bgp/02-dual-homed-company.pka) | a company and its two providers, BGP in place on their side, OSPF inside; the edge router advertises nothing | two eBGP sessions, advertisement of the company network, default route and floating route advertised into OSPF; pings between the company and the Internet | [`02-dual-homed-company-solution.pkt`](bgp/02-dual-homed-company-solution.pkt) · [`02-dual-homed-company-solution.md`](bgp/02-dual-homed-company-solution.md) |
 <!-- /tp:bgp:en -->
 
 <!-- tp:switch-management:en -->

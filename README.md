@@ -138,11 +138,12 @@ Un TP de redondance du premier saut : avec HSRP, deux routeurs partagent l'adres
 <!-- tp:etherchannel:fr -->
 ### EtherChannel
 
-Un TP : regrouper par LACP les deux câbles qui relient deux commutateurs en un seul lien logique, configuré en trunk, que STP ne bloque plus et qui a la bande passante des deux. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+Deux TP : regrouper par LACP les deux câbles qui relient deux commutateurs en un seul lien logique, configuré en trunk, que STP ne bloque plus et qui a la bande passante des deux ; puis, entre deux commutateurs de niveau 3, faire de ce lien un lien routé, qui porte une adresse IP. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
 | Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
 | :--- | :--- | :--- | :--- |
 | [`01-lacp-etherchannel-trunk.pka`](etherchannel/01-lacp-etherchannel-trunk.pka) | deux commutateurs reliés par deux câbles, VLAN 10 et 20 et ports d'accès en place, liens entre commutateurs non configurés | groupe 1 en LACP (`channel-group 1 mode active`) sur les deux liens, trunk sur `Port-channel1`, des deux côtés ; pings d'un commutateur à l'autre dans chaque VLAN | [`01-lacp-etherchannel-trunk-solution.pkt`](etherchannel/01-lacp-etherchannel-trunk-solution.pkt) · [`01-lacp-etherchannel-trunk-solution.md`](etherchannel/01-lacp-etherchannel-trunk-solution.md) |
+| [`02-layer3-etherchannel.pka`](etherchannel/02-layer3-etherchannel.pka) | deux commutateurs de niveau 3 (3560) reliés par deux câbles, un VLAN et sa passerelle sur chacun, aucun routage entre eux | ports routés (`no switchport`) réunis en LACP, adresse IP de `Port-channel1` et route statique, des deux côtés ; pings d'un réseau à l'autre, dans les deux sens | [`02-layer3-etherchannel-solution.pkt`](etherchannel/02-layer3-etherchannel-solution.pkt) · [`02-layer3-etherchannel-solution.md`](etherchannel/02-layer3-etherchannel-solution.md) |
 <!-- /tp:etherchannel:fr -->
 
 <!-- tp:stp:fr -->
@@ -445,11 +446,12 @@ One first-hop redundancy lab: with HSRP, two routers share the PCs' gateway addr
 <!-- tp:etherchannel:en -->
 ### EtherChannel
 
-One lab: bundle the two cables between two switches into a single logical link with LACP, configured as a trunk, which STP no longer blocks and which has the bandwidth of both. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+Two labs: bundle the two cables between two switches into a single logical link with LACP, configured as a trunk, which STP no longer blocks and which has the bandwidth of both; then, between two Layer 3 switches, turn this link into a routed link that holds an IP address. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
 | File | Starting point | Checked by *Check Results* | Solution |
 | :--- | :--- | :--- | :--- |
 | [`01-lacp-etherchannel-trunk.pka`](etherchannel/01-lacp-etherchannel-trunk.pka) | two switches connected by two cables, VLANs 10 and 20 and access ports in place, links between the switches not configured | group 1 with LACP (`channel-group 1 mode active`) on both links, trunk on `Port-channel1`, on both switches; pings from one switch to the other in each VLAN | [`01-lacp-etherchannel-trunk-solution.pkt`](etherchannel/01-lacp-etherchannel-trunk-solution.pkt) · [`01-lacp-etherchannel-trunk-solution.md`](etherchannel/01-lacp-etherchannel-trunk-solution.md) |
+| [`02-layer3-etherchannel.pka`](etherchannel/02-layer3-etherchannel.pka) | two Layer 3 switches (3560) connected by two cables, one VLAN and its default gateway on each, no routing between them | routed ports (`no switchport`) bundled with LACP, `Port-channel1`'s IP address and static route, on both switches; pings from one network to the other, both ways | [`02-layer3-etherchannel-solution.pkt`](etherchannel/02-layer3-etherchannel-solution.pkt) · [`02-layer3-etherchannel-solution.md`](etherchannel/02-layer3-etherchannel-solution.md) |
 <!-- /tp:etherchannel:en -->
 
 <!-- tp:stp:en -->

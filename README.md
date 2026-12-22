@@ -320,6 +320,16 @@ Un TP : faire d'un routeur un pare-feu qui suit les connexions. Le réseau inter
 | [`01-zone-based-firewall.pka`](zone-based-firewall/01-zone-based-firewall.pka) | un routeur 2911, licence de sécurité active, entre un réseau interne et l'extérieur ; tout passe dans les deux sens | zones, classe de trafic, politique `inspect`, paire de zones et interfaces ; pings réussis de l'intérieur vers l'extérieur, en échec dans l'autre sens | [`01-zone-based-firewall-solution.pkt`](zone-based-firewall/01-zone-based-firewall-solution.pkt) · [`01-zone-based-firewall-solution.md`](zone-based-firewall/01-zone-based-firewall-solution.md) |
 <!-- /tp:zone-based-firewall:fr -->
 
+<!-- tp:ip-telephony:fr -->
+### Téléphonie IP
+
+Un TP : mettre deux téléphones IP en service, dans leur propre VLAN, avec un routeur pour central ; les PC, branchés derrière eux, restent dans le VLAN de données. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-voice-vlan-and-ip-phones.pka`](ip-telephony/01-voice-vlan-and-ip-phones.pka) | un routeur 2811, un commutateur et deux téléphones IP, un PC branché derrière chacun ; VLAN, trunk et passerelles en place, téléphones sans adresse ni numéro | VLAN voix des deux ports, pool DHCP et option 150, central (`telephony-service`) et deux numéros ; pings des PC à travers les téléphones | [`01-voice-vlan-and-ip-phones-solution.pkt`](ip-telephony/01-voice-vlan-and-ip-phones-solution.pkt) · [`01-voice-vlan-and-ip-phones-solution.md`](ip-telephony/01-voice-vlan-and-ip-phones-solution.md) |
+<!-- /tp:ip-telephony:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -637,3 +647,13 @@ One lab: turn a router into a firewall that follows connections. The inside netw
 | :--- | :--- | :--- | :--- |
 | [`01-zone-based-firewall.pka`](zone-based-firewall/01-zone-based-firewall.pka) | a 2911 router, security license active, between an inside network and the outside; everything passes both ways | zones, traffic class, `inspect` policy, zone pair and interfaces; pings that succeed from the inside to the outside and fail the other way | [`01-zone-based-firewall-solution.pkt`](zone-based-firewall/01-zone-based-firewall-solution.pkt) · [`01-zone-based-firewall-solution.md`](zone-based-firewall/01-zone-based-firewall-solution.md) |
 <!-- /tp:zone-based-firewall:en -->
+
+<!-- tp:ip-telephony:en -->
+### IP telephony
+
+One lab: bring two IP phones into service, in their own VLAN, with a router as the call manager; the PCs, plugged in behind them, stay in the data VLAN. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-voice-vlan-and-ip-phones.pka`](ip-telephony/01-voice-vlan-and-ip-phones.pka) | a 2811 router, a switch and two IP phones, a PC plugged in behind each of them; VLANs, trunk and default gateways in place, phones with no address and no number | voice VLAN of both ports, DHCP pool and option 150, call manager (`telephony-service`) and two numbers; pings from the PCs through the phones | [`01-voice-vlan-and-ip-phones-solution.pkt`](ip-telephony/01-voice-vlan-and-ip-phones-solution.pkt) · [`01-voice-vlan-and-ip-phones-solution.md`](ip-telephony/01-voice-vlan-and-ip-phones-solution.md) |
+<!-- /tp:ip-telephony:en -->

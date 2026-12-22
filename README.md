@@ -265,6 +265,16 @@ Un TP : ouvrir une liaison série entre deux routeurs, encapsulée en PPP, dont 
 | [`01-ppp-with-chap.pka`](ppp/01-ppp-with-chap.pka) | deux routeurs reliés par un câble série, réseaux locaux, PC et routes statiques configurés, liaison série vierge | adresse, horloge, encapsulation PPP, authentification CHAP et compte du voisin de chaque côté de la liaison ; ping d'un site à l'autre | [`01-ppp-with-chap-solution.pkt`](ppp/01-ppp-with-chap-solution.pkt) · [`01-ppp-with-chap-solution.md`](ppp/01-ppp-with-chap-solution.md) |
 <!-- /tp:ppp:fr -->
 
+<!-- tp:ipsec-vpn:fr -->
+### VPN IPsec
+
+Un TP : relier les réseaux privés de deux sites par un tunnel chiffré, à travers un fournisseur d'accès qui ne les connaît pas. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-site-to-site-vpn.pka`](ipsec-vpn/01-site-to-site-vpn.pka) | deux sites derrière un fournisseur d'accès, adresses et routes par défaut configurées, licence de sécurité active ; les réseaux privés ne se joignent pas | politique IKE, clé partagée, transform set, ACL et crypto map des deux routeurs ; pings entre les sites, dans les deux sens, impossibles sans le tunnel | [`01-site-to-site-vpn-solution.pkt`](ipsec-vpn/01-site-to-site-vpn-solution.pkt) · [`01-site-to-site-vpn-solution.md`](ipsec-vpn/01-site-to-site-vpn-solution.md) |
+<!-- /tp:ipsec-vpn:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -527,3 +537,13 @@ One lab: open a serial link between two routers, encapsulated in PPP, where each
 | :--- | :--- | :--- | :--- |
 | [`01-ppp-with-chap.pka`](ppp/01-ppp-with-chap.pka) | two routers connected by a serial cable, local networks, PCs and static routes configured, blank serial link | address, clock rate, PPP encapsulation, CHAP authentication and neighbor's account on each side of the link; ping from one site to the other | [`01-ppp-with-chap-solution.pkt`](ppp/01-ppp-with-chap-solution.pkt) · [`01-ppp-with-chap-solution.md`](ppp/01-ppp-with-chap-solution.md) |
 <!-- /tp:ppp:en -->
+
+<!-- tp:ipsec-vpn:en -->
+### IPsec VPN
+
+One lab: connect the private networks of two sites with an encrypted tunnel, across a provider that does not know them. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-site-to-site-vpn.pka`](ipsec-vpn/01-site-to-site-vpn.pka) | two sites behind a provider, addresses and default routes configured, security license active; the private networks cannot reach each other | IKE policy, pre-shared key, transform set, ACL and crypto map of both routers; pings between the sites, both ways, impossible without the tunnel | [`01-site-to-site-vpn-solution.pkt`](ipsec-vpn/01-site-to-site-vpn-solution.pkt) · [`01-site-to-site-vpn-solution.md`](ipsec-vpn/01-site-to-site-vpn-solution.md) |
+<!-- /tp:ipsec-vpn:en -->

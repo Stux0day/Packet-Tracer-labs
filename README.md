@@ -245,6 +245,16 @@ Un TP : un serveur DHCP pirate donne aux postes une fausse passerelle ; le commu
 | [`01-rogue-dhcp-server.pka`](dhcp-snooping/01-rogue-dhcp-server.pka) | un routeur serveur DHCP, deux PC en DHCP, et un serveur DHCP pirate branché sur le même commutateur, qui annonce une fausse passerelle | DHCP snooping activé sur le VLAN 1, port de confiance vers le routeur, option 82 retirée, limite de débit sur les ports des PC ; pings des PC vers un serveur d'un autre réseau, qui exigent la bonne passerelle | [`01-rogue-dhcp-server-solution.pkt`](dhcp-snooping/01-rogue-dhcp-server-solution.pkt) · [`01-rogue-dhcp-server-solution.md`](dhcp-snooping/01-rogue-dhcp-server-solution.md) |
 <!-- /tp:dhcp-snooping:fr -->
 
+<!-- tp:floating-static-route:fr -->
+### Route statique flottante
+
+Un TP : relier deux sites par un lien principal et un lien de secours, avec des routes statiques de distances administratives différentes, puis couper le lien principal et voir le secours prendre le relais. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-backup-link.pka`](floating-static-route/01-backup-link.pka) | deux routeurs reliés par deux liens, interfaces et PC configurés, aucune route | route principale et route flottante (distance 10) de chaque routeur ; pings entre les PC, dans les deux sens | [`01-backup-link-solution.pkt`](floating-static-route/01-backup-link-solution.pkt) · [`01-backup-link-solution.md`](floating-static-route/01-backup-link-solution.md) |
+<!-- /tp:floating-static-route:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -487,3 +497,13 @@ One lab: a rogue DHCP server hands out a false default gateway; the switch learn
 | :--- | :--- | :--- | :--- |
 | [`01-rogue-dhcp-server.pka`](dhcp-snooping/01-rogue-dhcp-server.pka) | a router acting as DHCP server, two DHCP PCs, and a rogue DHCP server plugged into the same switch, announcing a false default gateway | DHCP snooping on VLAN 1, trusted port towards the router, option 82 removed, rate limit on the PC ports; pings from the PCs to a server in another network, which require the right default gateway | [`01-rogue-dhcp-server-solution.pkt`](dhcp-snooping/01-rogue-dhcp-server-solution.pkt) · [`01-rogue-dhcp-server-solution.md`](dhcp-snooping/01-rogue-dhcp-server-solution.md) |
 <!-- /tp:dhcp-snooping:en -->
+
+<!-- tp:floating-static-route:en -->
+### Floating static route
+
+One lab: connect two sites over a main link and a backup link, with static routes of different administrative distances, then cut the main link and watch the backup take over. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-backup-link.pka`](floating-static-route/01-backup-link.pka) | two routers connected by two links, interfaces and PCs configured, no route | each router's main route and floating route (distance 10); pings between the PCs, both ways | [`01-backup-link-solution.pkt`](floating-static-route/01-backup-link-solution.pkt) · [`01-backup-link-solution.md`](floating-static-route/01-backup-link-solution.md) |
+<!-- /tp:floating-static-route:en -->

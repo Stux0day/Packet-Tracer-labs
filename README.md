@@ -382,6 +382,16 @@ Un TP sur la vie d'un routeur : sauvegarder sa configuration sur un serveur TFTP
 | [`01-backup-restore-upgrade.pka`](tftp-backup/01-backup-restore-upgrade.pka) | un routeur en service jamais sauvegardé, un routeur neuf à la place d'un autre, et un serveur TFTP qui a la configuration de l'ancien | sauvegarde sur le serveur, configuration restaurée, interface rallumée, image d'IOS copiée et choisie au démarrage ; pings vers le réseau rétabli | [`01-backup-restore-upgrade-solution.pkt`](tftp-backup/01-backup-restore-upgrade-solution.pkt) · [`01-backup-restore-upgrade-solution.md`](tftp-backup/01-backup-restore-upgrade-solution.md) |
 <!-- /tp:tftp-backup:fr -->
 
+<!-- tp:asa-firewall:fr -->
+### Pare-feu ASA
+
+Un TP sur l'appareil dont c'est le métier : un Cisco ASA 5506-X sépare un réseau interne, une DMZ et Internet, et ne laisse entrer que la visite du site Web. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-inside-dmz-outside.pka`](asa-firewall/01-inside-dmz-outside.pka) | un ASA 5506-X vierge entre un poste interne, un serveur Web et Internet | trois zones et leurs niveaux, route par défaut, NAT dynamique et statique par objets, liste d'accès, inspection ; pings permis et refusés selon la zone | [`01-inside-dmz-outside-solution.pkt`](asa-firewall/01-inside-dmz-outside-solution.pkt) · [`01-inside-dmz-outside-solution.md`](asa-firewall/01-inside-dmz-outside-solution.md) |
+<!-- /tp:asa-firewall:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -761,3 +771,13 @@ One lab about a router's life: back up its configuration on a TFTP server, resto
 | :--- | :--- | :--- | :--- |
 | [`01-backup-restore-upgrade.pka`](tftp-backup/01-backup-restore-upgrade.pka) | a router in service that was never backed up, a new router replacing another one, and a TFTP server holding the former one's configuration | backup on the server, restored configuration, interface turned back on, IOS image copied and selected at startup; pings to the restored network | [`01-backup-restore-upgrade-solution.pkt`](tftp-backup/01-backup-restore-upgrade-solution.pkt) · [`01-backup-restore-upgrade-solution.md`](tftp-backup/01-backup-restore-upgrade-solution.md) |
 <!-- /tp:tftp-backup:en -->
+
+<!-- tp:asa-firewall:en -->
+### ASA firewall
+
+One lab on the device made for the job: a Cisco ASA 5506-X separates an inside network, a DMZ and the Internet, and only lets visits to the Web site in. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-inside-dmz-outside.pka`](asa-firewall/01-inside-dmz-outside.pka) | a blank ASA 5506-X between an inside workstation, a Web server and the Internet | three zones and their levels, default route, dynamic and static object NAT, access list, inspection; pings allowed or refused depending on the zone | [`01-inside-dmz-outside-solution.pkt`](asa-firewall/01-inside-dmz-outside-solution.pkt) · [`01-inside-dmz-outside-solution.md`](asa-firewall/01-inside-dmz-outside-solution.md) |
+<!-- /tp:asa-firewall:en -->

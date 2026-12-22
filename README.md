@@ -392,6 +392,17 @@ Un TP sur l'appareil dont c'est le métier : un Cisco ASA 5506-X sépare un rés
 | [`01-inside-dmz-outside.pka`](asa-firewall/01-inside-dmz-outside.pka) | un ASA 5506-X vierge entre un poste interne, un serveur Web et Internet | trois zones et leurs niveaux, route par défaut, NAT dynamique et statique par objets, liste d'accès, inspection ; pings permis et refusés selon la zone | [`01-inside-dmz-outside-solution.pkt`](asa-firewall/01-inside-dmz-outside-solution.pkt) · [`01-inside-dmz-outside-solution.md`](asa-firewall/01-inside-dmz-outside-solution.md) |
 <!-- /tp:asa-firewall:fr -->
 
+<!-- tp:wifi:fr -->
+### Wi-Fi
+
+Deux TP : protéger une borne ouverte à tous par WPA2, pas à pas ; puis donner aux invités leur propre réseau sans fil, séparé de celui du personnel par un VLAN et un filtre. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Bornes et portables se règlent dans leurs fenêtres ; routeur et commutateur, en ligne de commande, leur onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-wpa2-access-point.pka`](wifi/01-wpa2-access-point.pka) | niveau guidé : une borne sans mot de passe, deux portables de l'entreprise et celui d'un inconnu, tous connectés | SSID, WPA2-PSK et clé sur la borne et les deux portables ; pings réussis avec la clé, en échec sans elle | [`01-wpa2-access-point-solution.pkt`](wifi/01-wpa2-access-point-solution.pkt) · [`01-wpa2-access-point-solution.md`](wifi/01-wpa2-access-point-solution.md) |
+| [`02-staff-and-guest-networks.pka`](wifi/02-staff-and-guest-networks.pka) | niveau intermédiaire : deux bornes ouvertes et deux portables ; VLAN, sous-interfaces et DHCP prêts, mais rien ne sépare encore les invités | un VLAN, un SSID et une clé WPA2 par réseau, liste d'accès qui limite les invités à Internet ; pings permis et refusés selon le réseau | [`02-staff-and-guest-networks-solution.pkt`](wifi/02-staff-and-guest-networks-solution.pkt) · [`02-staff-and-guest-networks-solution.md`](wifi/02-staff-and-guest-networks-solution.md) |
+<!-- /tp:wifi:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -781,3 +792,14 @@ One lab on the device made for the job: a Cisco ASA 5506-X separates an inside n
 | :--- | :--- | :--- | :--- |
 | [`01-inside-dmz-outside.pka`](asa-firewall/01-inside-dmz-outside.pka) | a blank ASA 5506-X between an inside workstation, a Web server and the Internet | three zones and their levels, default route, dynamic and static object NAT, access list, inspection; pings allowed or refused depending on the zone | [`01-inside-dmz-outside-solution.pkt`](asa-firewall/01-inside-dmz-outside-solution.pkt) · [`01-inside-dmz-outside-solution.md`](asa-firewall/01-inside-dmz-outside-solution.md) |
 <!-- /tp:asa-firewall:en -->
+
+<!-- tp:wifi:en -->
+### Wi-Fi
+
+Two labs: secure an access point open to everyone with WPA2, step by step; then give guests a wireless network of their own, separated from the staff's by a VLAN and a filter. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Access points and laptops are set up in their windows; the router and the switch, from the command line, their *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-wpa2-access-point.pka`](wifi/01-wpa2-access-point.pka) | guided level: an access point with no password, two company laptops and a stranger's, all connected | SSID, WPA2-PSK and key on the access point and both laptops; pings that succeed with the key and fail without it | [`01-wpa2-access-point-solution.pkt`](wifi/01-wpa2-access-point-solution.pkt) · [`01-wpa2-access-point-solution.md`](wifi/01-wpa2-access-point-solution.md) |
+| [`02-staff-and-guest-networks.pka`](wifi/02-staff-and-guest-networks.pka) | intermediate level: two open access points and two laptops; VLANs, subinterfaces and DHCP are ready, but nothing separates the guests yet | one VLAN, one SSID and one WPA2 key per network, access list limiting guests to the Internet; pings allowed or refused depending on the network | [`02-staff-and-guest-networks-solution.pkt`](wifi/02-staff-and-guest-networks-solution.pkt) · [`02-staff-and-guest-networks-solution.md`](wifi/02-staff-and-guest-networks-solution.md) |
+<!-- /tp:wifi:en -->

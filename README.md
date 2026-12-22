@@ -372,6 +372,16 @@ Un TP : ouvrir une session PPPoE vers un fournisseur d'accès, comme derrière u
 | [`01-pppoe-client.pka`](pppoe/01-pppoe-client.pka) | un client et son fournisseur d'accès, déjà configuré ; R1 n'a que son réseau local | interface `Dialer1` (PPP, adresse négociée, MTU, identifiants CHAP), `pppoe-client` sur le port physique, route par défaut ; pings vers Internet, dans les deux sens | [`01-pppoe-client-solution.pkt`](pppoe/01-pppoe-client-solution.pkt) · [`01-pppoe-client-solution.md`](pppoe/01-pppoe-client-solution.md) |
 <!-- /tp:pppoe:fr -->
 
+<!-- tp:tftp-backup:fr -->
+### Sauvegarde et mise à jour par TFTP
+
+Un TP sur la vie d'un routeur : sauvegarder sa configuration sur un serveur TFTP, restaurer celle d'un routeur remplacé, et installer une nouvelle version d'IOS. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-backup-restore-upgrade.pka`](tftp-backup/01-backup-restore-upgrade.pka) | un routeur en service jamais sauvegardé, un routeur neuf à la place d'un autre, et un serveur TFTP qui a la configuration de l'ancien | sauvegarde sur le serveur, configuration restaurée, interface rallumée, image d'IOS copiée et choisie au démarrage ; pings vers le réseau rétabli | [`01-backup-restore-upgrade-solution.pkt`](tftp-backup/01-backup-restore-upgrade-solution.pkt) · [`01-backup-restore-upgrade-solution.md`](tftp-backup/01-backup-restore-upgrade-solution.md) |
+<!-- /tp:tftp-backup:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -741,3 +751,13 @@ One lab: open a PPPoE session to a service provider, as behind an ADSL or fiber 
 | :--- | :--- | :--- | :--- |
 | [`01-pppoe-client.pka`](pppoe/01-pppoe-client.pka) | a customer and its service provider, already configured; R1 only has its local network | `Dialer1` interface (PPP, negotiated address, MTU, CHAP credentials), `pppoe-client` on the physical port, default route; pings to the Internet, both ways | [`01-pppoe-client-solution.pkt`](pppoe/01-pppoe-client-solution.pkt) · [`01-pppoe-client-solution.md`](pppoe/01-pppoe-client-solution.md) |
 <!-- /tp:pppoe:en -->
+
+<!-- tp:tftp-backup:en -->
+### Backup and upgrade with TFTP
+
+One lab about a router's life: back up its configuration on a TFTP server, restore that of a replaced router, and install a new version of IOS. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-backup-restore-upgrade.pka`](tftp-backup/01-backup-restore-upgrade.pka) | a router in service that was never backed up, a new router replacing another one, and a TFTP server holding the former one's configuration | backup on the server, restored configuration, interface turned back on, IOS image copied and selected at startup; pings to the restored network | [`01-backup-restore-upgrade-solution.pkt`](tftp-backup/01-backup-restore-upgrade-solution.pkt) · [`01-backup-restore-upgrade-solution.md`](tftp-backup/01-backup-restore-upgrade-solution.md) |
+<!-- /tp:tftp-backup:en -->

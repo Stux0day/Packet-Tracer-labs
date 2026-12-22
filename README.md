@@ -292,12 +292,13 @@ Un TP : faire vérifier les connexions à un routeur par un serveur RADIUS centr
 <!-- tp:troubleshooting:fr -->
 ### Dépannage
 
-Deux TP d'un autre genre : un réseau déjà configuré, mais en panne, et la description de son état attendu. Trouver quatre erreurs et les corriger, d'abord dans des VLAN et leurs trunks, puis dans OSPF ; les indices disent où regarder, pas quoi taper. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+Trois TP d'un autre genre : un réseau déjà configuré, mais en panne, et la description de son état attendu. Trouver quatre erreurs et les corriger, d'abord dans des VLAN et leurs trunks, puis dans OSPF, enfin dans les services d'un routeur (DHCP, ACL et NAT) ; les indices disent où regarder, pas quoi taper. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
 | Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
 | :--- | :--- | :--- | :--- |
 | [`01-vlans-and-trunks.pka`](troubleshooting/01-vlans-and-trunks.pka) | deux commutateurs, un routeur et quatre PC, configurés avec quatre erreurs, une par appareil | les quatre points en panne (VLAN d'un port, VLAN d'un trunk, balise d'une sous-interface, passerelle d'un PC), avec des indices de diagnostic ; pings dans un VLAN et d'un VLAN à l'autre | [`01-vlans-and-trunks-solution.pkt`](troubleshooting/01-vlans-and-trunks-solution.pkt) · [`01-vlans-and-trunks-solution.md`](troubleshooting/01-vlans-and-trunks-solution.md) |
 | [`02-ospf.pka`](troubleshooting/02-ospf.pka) | trois routeurs en ligne, un PC par routeur, OSPF configuré avec quatre erreurs : aucun voisin, aucun ping | les points en panne (interface éteinte, aire, intervalles hello et dead, réseau non annoncé), avec des indices de diagnostic ; un ping par paire de PC | [`02-ospf-solution.pkt`](troubleshooting/02-ospf-solution.pkt) · [`02-ospf-solution.md`](troubleshooting/02-ospf-solution.md) |
+| [`03-dhcp-acl-and-nat.pka`](troubleshooting/03-dhcp-acl-and-nat.pka) | un routeur qui rend trois services (DHCP, filtrage, NAT) à deux PC et un serveur, configuré avec quatre erreurs : les PC n'accèdent à rien | les quatre points en panne (passerelle du pool DHCP, masque générique d'une ACL, réseau à traduire, interface NAT externe), avec des indices de diagnostic ; pings vers le serveur interne et vers Internet | [`03-dhcp-acl-and-nat-solution.pkt`](troubleshooting/03-dhcp-acl-and-nat-solution.pkt) · [`03-dhcp-acl-and-nat-solution.md`](troubleshooting/03-dhcp-acl-and-nat-solution.md) |
 <!-- /tp:troubleshooting:fr -->
 
 <!-- tp:small-business:fr -->
@@ -620,12 +621,13 @@ One lab: have logins to a router checked by a central RADIUS server, with a loca
 <!-- tp:troubleshooting:en -->
 ### Troubleshooting
 
-Two labs of a different kind: a network already configured, but broken, and the description of its expected state. Find four errors and fix them, first in VLANs and their trunks, then in OSPF; the hints tell where to look, not what to type. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+Three labs of a different kind: a network already configured, but broken, and the description of its expected state. Find four errors and fix them, first in VLANs and their trunks, then in OSPF, and finally in a router's services (DHCP, ACLs and NAT); the hints tell where to look, not what to type. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
 | File | Starting point | Checked by *Check Results* | Solution |
 | :--- | :--- | :--- | :--- |
 | [`01-vlans-and-trunks.pka`](troubleshooting/01-vlans-and-trunks.pka) | two switches, a router and four PCs, configured with four errors, one per device | the four faulty points (a port's VLAN, a trunk's VLANs, a subinterface's tag, a PC's default gateway), with diagnostic hints; pings within a VLAN and from one VLAN to the other | [`01-vlans-and-trunks-solution.pkt`](troubleshooting/01-vlans-and-trunks-solution.pkt) · [`01-vlans-and-trunks-solution.md`](troubleshooting/01-vlans-and-trunks-solution.md) |
 | [`02-ospf.pka`](troubleshooting/02-ospf.pka) | three routers in a line, one PC per router, OSPF configured with four errors: no neighbor, no ping | the faulty points (interface shut down, area, hello and dead intervals, network not advertised), with diagnostic hints; one ping per pair of PCs | [`02-ospf-solution.pkt`](troubleshooting/02-ospf-solution.pkt) · [`02-ospf-solution.md`](troubleshooting/02-ospf-solution.md) |
+| [`03-dhcp-acl-and-nat.pka`](troubleshooting/03-dhcp-acl-and-nat.pka) | a router providing three services (DHCP, filtering, NAT) to two PCs and a server, configured with four errors: the PCs reach nothing | the four faulty points (the DHCP pool's default gateway, an ACL's wildcard mask, the network to translate, the outside NAT interface), with diagnostic hints; pings to the internal server and to the Internet | [`03-dhcp-acl-and-nat-solution.pkt`](troubleshooting/03-dhcp-acl-and-nat-solution.pkt) · [`03-dhcp-acl-and-nat-solution.md`](troubleshooting/03-dhcp-acl-and-nat-solution.md) |
 <!-- /tp:troubleshooting:en -->
 
 <!-- tp:small-business:en -->

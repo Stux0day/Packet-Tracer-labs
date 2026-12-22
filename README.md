@@ -343,6 +343,18 @@ Trois TP, du guidé au défi : faire communiquer des réseaux qui n'utilisent pa
 | [`03-three-domains-challenge.pka`](route-redistribution/03-three-domains-challenge.pka) | niveau défi : trois domaines (EIGRP, OSPF, RIP) et une sortie vers Internet ; les deux routeurs du milieu n'ont que leurs adresses | les protocoles et les redistributions des deux routeurs, la route par défaut annoncée partout ; pings d'un bout à l'autre et vers Internet | [`03-three-domains-challenge-solution.pkt`](route-redistribution/03-three-domains-challenge-solution.pkt) · [`03-three-domains-challenge-solution.md`](route-redistribution/03-three-domains-challenge-solution.md) |
 <!-- /tp:route-redistribution:fr -->
 
+<!-- tp:subnetting:fr -->
+### Découpage en sous-réseaux
+
+Trois TP, du guidé au défi, sur le calcul que redoutent les débutants : couper un réseau en quatre parts égales, pas à pas ; donner à chaque réseau un masque à sa taille (VLSM) ; puis établir seul le plan d'adressage de trois sites. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-four-equal-subnets.pka`](subnetting/01-four-equal-subnets.pka) | niveau guidé : un routeur et trois PC câblés, sans aucune adresse | un /24 coupé en quatre /26 : adresses et masques du routeur et des PC, passerelles ; pings entre les trois parts | [`01-four-equal-subnets-solution.pkt`](subnetting/01-four-equal-subnets-solution.pkt) · [`01-four-equal-subnets-solution.md`](subnetting/01-four-equal-subnets-solution.md) |
+| [`02-vlsm.pka`](subnetting/02-vlsm.pka) | niveau intermédiaire : deux routeurs, trois LAN de tailles très différentes, RIPv2 en place, aucune adresse | un /24 découpé en /25, /26, /27 et /30 : adresses et masques des routeurs et des PC, passerelles ; pings entre les trois LAN | [`02-vlsm-solution.pkt`](subnetting/02-vlsm-solution.pkt) · [`02-vlsm-solution.md`](subnetting/02-vlsm-solution.md) |
+| [`03-address-plan-challenge.pka`](subnetting/03-address-plan-challenge.pka) | niveau défi : trois sites, six réseaux à tailler dans un /22, RIPv2 en place, aucune adresse | le plan complet, du /23 au /30 : adresses et masques de trois routeurs et quatre PC, passerelles ; pings entre les sites | [`03-address-plan-challenge-solution.pkt`](subnetting/03-address-plan-challenge-solution.pkt) · [`03-address-plan-challenge-solution.md`](subnetting/03-address-plan-challenge-solution.md) |
+<!-- /tp:subnetting:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -683,3 +695,15 @@ Three labs, from guided to challenge: make networks that do not use the same rou
 | [`02-eigrp-ospf-and-static.pka`](route-redistribution/02-eigrp-ospf-and-static.pka) | intermediate level: an EIGRP network, an OSPF network and a router with no protocol, around a router that redistributes nothing | static route, `redistribute` into EIGRP (five metric values) and into OSPF (E1 and E2 types); pings between the three networks | [`02-eigrp-ospf-and-static-solution.pkt`](route-redistribution/02-eigrp-ospf-and-static-solution.pkt) · [`02-eigrp-ospf-and-static-solution.md`](route-redistribution/02-eigrp-ospf-and-static-solution.md) |
 | [`03-three-domains-challenge.pka`](route-redistribution/03-three-domains-challenge.pka) | challenge level: three domains (EIGRP, OSPF, RIP) and a way out to the Internet; the two middle routers only have their addresses | both routers' protocols and redistributions, the default route advertised everywhere; pings from end to end and to the Internet | [`03-three-domains-challenge-solution.pkt`](route-redistribution/03-three-domains-challenge-solution.pkt) · [`03-three-domains-challenge-solution.md`](route-redistribution/03-three-domains-challenge-solution.md) |
 <!-- /tp:route-redistribution:en -->
+
+<!-- tp:subnetting:en -->
+### Subnetting
+
+Three labs, from guided to challenge, on the calculation beginners dread: cut a network into four equal parts, step by step; give each network a mask of its own size (VLSM); then work out the address plan of three sites on your own. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-four-equal-subnets.pka`](subnetting/01-four-equal-subnets.pka) | guided level: a router and three PCs, cabled, with no address at all | a /24 cut into four /26s: addresses and masks of the router and the PCs, default gateways; pings between the three parts | [`01-four-equal-subnets-solution.pkt`](subnetting/01-four-equal-subnets-solution.pkt) · [`01-four-equal-subnets-solution.md`](subnetting/01-four-equal-subnets-solution.md) |
+| [`02-vlsm.pka`](subnetting/02-vlsm.pka) | intermediate level: two routers, three LANs of very different sizes, RIPv2 in place, no address | a /24 cut into a /25, a /26, a /27 and a /30: addresses and masks of the routers and the PCs, default gateways; pings between the three LANs | [`02-vlsm-solution.pkt`](subnetting/02-vlsm-solution.pkt) · [`02-vlsm-solution.md`](subnetting/02-vlsm-solution.md) |
+| [`03-address-plan-challenge.pka`](subnetting/03-address-plan-challenge.pka) | challenge level: three sites, six networks to carve out of a /22, RIPv2 in place, no address | the whole plan, from /23 to /30: addresses and masks of three routers and four PCs, default gateways; pings between the sites | [`03-address-plan-challenge-solution.pkt`](subnetting/03-address-plan-challenge-solution.pkt) · [`03-address-plan-challenge-solution.md`](subnetting/03-address-plan-challenge-solution.md) |
+<!-- /tp:subnetting:en -->

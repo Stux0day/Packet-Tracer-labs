@@ -276,11 +276,12 @@ Un TP : ouvrir une liaison série entre deux routeurs, encapsulée en PPP, dont 
 <!-- tp:ipsec-vpn:fr -->
 ### VPN IPsec
 
-Un TP : relier les réseaux privés de deux sites par un tunnel chiffré, à travers un fournisseur d'accès qui ne les connaît pas. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+Deux TP : relier les réseaux privés de deux sites par un tunnel chiffré, à travers un fournisseur d'accès qui ne les connaît pas ; puis, en défi, faire passer OSPF entre les sites dans un tunnel GRE que chiffre IPsec. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
 | Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
 | :--- | :--- | :--- | :--- |
 | [`01-site-to-site-vpn.pka`](ipsec-vpn/01-site-to-site-vpn.pka) | deux sites derrière un fournisseur d'accès, adresses et routes par défaut configurées, licence de sécurité active ; les réseaux privés ne se joignent pas | politique IKE, clé partagée, transform set, ACL et crypto map des deux routeurs ; pings entre les sites, dans les deux sens, impossibles sans le tunnel | [`01-site-to-site-vpn-solution.pkt`](ipsec-vpn/01-site-to-site-vpn-solution.pkt) · [`01-site-to-site-vpn-solution.md`](ipsec-vpn/01-site-to-site-vpn-solution.md) |
+| [`02-gre-over-ipsec-challenge.pka`](ipsec-vpn/02-gre-over-ipsec-challenge.pka) | niveau défi : les deux mêmes sites, adresses et licence en place, ni tunnel, ni routage, ni chiffrement | tunnel GRE, OSPF à travers le tunnel, IPsec qui chiffre GRE, des deux côtés ; pings entre les sites | [`02-gre-over-ipsec-challenge-solution.pkt`](ipsec-vpn/02-gre-over-ipsec-challenge-solution.pkt) · [`02-gre-over-ipsec-challenge-solution.md`](ipsec-vpn/02-gre-over-ipsec-challenge-solution.md) |
 <!-- /tp:ipsec-vpn:fr -->
 
 <!-- tp:aaa:fr -->
@@ -633,11 +634,12 @@ One lab: open a serial link between two routers, encapsulated in PPP, where each
 <!-- tp:ipsec-vpn:en -->
 ### IPsec VPN
 
-One lab: connect the private networks of two sites with an encrypted tunnel, across a provider that does not know them. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+Two labs: connect the private networks of two sites with an encrypted tunnel, across a provider that does not know them; then, as a challenge, run OSPF between the sites inside a GRE tunnel encrypted by IPsec. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
 | File | Starting point | Checked by *Check Results* | Solution |
 | :--- | :--- | :--- | :--- |
 | [`01-site-to-site-vpn.pka`](ipsec-vpn/01-site-to-site-vpn.pka) | two sites behind a provider, addresses and default routes configured, security license active; the private networks cannot reach each other | IKE policy, pre-shared key, transform set, ACL and crypto map of both routers; pings between the sites, both ways, impossible without the tunnel | [`01-site-to-site-vpn-solution.pkt`](ipsec-vpn/01-site-to-site-vpn-solution.pkt) · [`01-site-to-site-vpn-solution.md`](ipsec-vpn/01-site-to-site-vpn-solution.md) |
+| [`02-gre-over-ipsec-challenge.pka`](ipsec-vpn/02-gre-over-ipsec-challenge.pka) | challenge level: the same two sites, addresses and license in place, with no tunnel, no routing and no encryption | GRE tunnel, OSPF across the tunnel, IPsec encrypting GRE, on both sides; pings between the sites | [`02-gre-over-ipsec-challenge-solution.pkt`](ipsec-vpn/02-gre-over-ipsec-challenge-solution.pkt) · [`02-gre-over-ipsec-challenge-solution.md`](ipsec-vpn/02-gre-over-ipsec-challenge-solution.md) |
 <!-- /tp:ipsec-vpn:en -->
 
 <!-- tp:aaa:en -->

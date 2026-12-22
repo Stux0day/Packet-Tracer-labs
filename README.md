@@ -128,11 +128,12 @@ Un TP : faire apprendre ses routes par EIGRP à trois routeurs reliés en triang
 <!-- tp:hsrp:fr -->
 ### HSRP
 
-Un TP de redondance du premier saut : avec HSRP, deux routeurs partagent l'adresse de passerelle des PC, l'un actif, l'autre en attente, prêt à prendre le relais. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+Deux TP de redondance du premier saut : avec HSRP, deux routeurs partagent l'adresse de passerelle des PC, l'un actif, l'autre en attente, prêt à prendre le relais ; puis les deux travaillent à la fois, avec deux groupes, et chacun cède sa place si sa sortie tombe. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
 | Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
 | :--- | :--- | :--- | :--- |
 | [`01-hsrp-two-routers.pka`](hsrp/01-hsrp-two-routers.pka) | deux routeurs sur le LAN, un troisième vers un serveur ; interfaces adressées, routes statiques, passerelle des PC pas encore attribuée | groupe HSRP 1 : adresse virtuelle sur R1 et R2, priorité 110 et `preempt` sur R1 ; pings des PC vers le serveur | [`01-hsrp-two-routers-solution.pkt`](hsrp/01-hsrp-two-routers-solution.pkt) · [`01-hsrp-two-routers-solution.md`](hsrp/01-hsrp-two-routers-solution.md) |
+| [`02-load-sharing-and-tracking.pka`](hsrp/02-load-sharing-and-tracking.pka) | deux routeurs vers un serveur, routage OSPF en place ; les passerelles virtuelles des PC restent à créer | deux groupes HSRP croisés, priorités, préemption et suivi de l'interface de sortie ; pings des deux PC vers le serveur | [`02-load-sharing-and-tracking-solution.pkt`](hsrp/02-load-sharing-and-tracking-solution.pkt) · [`02-load-sharing-and-tracking-solution.md`](hsrp/02-load-sharing-and-tracking-solution.md) |
 <!-- /tp:hsrp:fr -->
 
 <!-- tp:etherchannel:fr -->
@@ -481,11 +482,12 @@ One lab: make three routers connected in a triangle, where each network can be r
 <!-- tp:hsrp:en -->
 ### HSRP
 
-One first-hop redundancy lab: with HSRP, two routers share the PCs' gateway address, one active, the other on standby, ready to take over. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+Two first-hop redundancy labs: with HSRP, two routers share the PCs' gateway address, one active, the other on standby, ready to take over; then both work at once, with two groups, and each one gives way if its way out fails. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
 | File | Starting point | Checked by *Check Results* | Solution |
 | :--- | :--- | :--- | :--- |
 | [`01-hsrp-two-routers.pka`](hsrp/01-hsrp-two-routers.pka) | two routers on the LAN, a third one towards a server; interfaces addressed, static routes, the PCs' gateway not assigned yet | HSRP group 1: virtual address on R1 and R2, priority 110 and `preempt` on R1; pings from the PCs to the server | [`01-hsrp-two-routers-solution.pkt`](hsrp/01-hsrp-two-routers-solution.pkt) · [`01-hsrp-two-routers-solution.md`](hsrp/01-hsrp-two-routers-solution.md) |
+| [`02-load-sharing-and-tracking.pka`](hsrp/02-load-sharing-and-tracking.pka) | two routers to a server, OSPF routing in place; the PCs' virtual gateways are still to be created | two crossed HSRP groups, priorities, preemption and tracking of the outgoing interface; pings from both PCs to the server | [`02-load-sharing-and-tracking-solution.pkt`](hsrp/02-load-sharing-and-tracking-solution.pkt) · [`02-load-sharing-and-tracking-solution.md`](hsrp/02-load-sharing-and-tracking-solution.md) |
 <!-- /tp:hsrp:en -->
 
 <!-- tp:etherchannel:en -->

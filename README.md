@@ -286,6 +286,17 @@ Un TP : faire vérifier les connexions à un routeur par un serveur RADIUS centr
 | [`01-radius-login-with-local-fallback.pka`](aaa/01-radius-login-with-local-fallback.pka) | un routeur administrable par SSH mais sans compte, le poste de l'administrateur et un serveur RADIUS déjà réglé | compte local de secours, `aaa new-model`, serveur RADIUS (adresse, port, clé), liste de méthodes `group radius local` ; pings vers le routeur et le serveur | [`01-radius-login-with-local-fallback-solution.pkt`](aaa/01-radius-login-with-local-fallback-solution.pkt) · [`01-radius-login-with-local-fallback-solution.md`](aaa/01-radius-login-with-local-fallback-solution.md) |
 <!-- /tp:aaa:fr -->
 
+<!-- tp:troubleshooting:fr -->
+### Dépannage
+
+Deux TP d'un autre genre : un réseau déjà configuré, mais en panne, et la description de son état attendu. Trouver quatre erreurs et les corriger, d'abord dans des VLAN et leurs trunks, puis dans OSPF ; les indices disent où regarder, pas quoi taper. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-vlans-and-trunks.pka`](troubleshooting/01-vlans-and-trunks.pka) | deux commutateurs, un routeur et quatre PC, configurés avec quatre erreurs, une par appareil | les quatre points en panne (VLAN d'un port, VLAN d'un trunk, balise d'une sous-interface, passerelle d'un PC), avec des indices de diagnostic ; pings dans un VLAN et d'un VLAN à l'autre | [`01-vlans-and-trunks-solution.pkt`](troubleshooting/01-vlans-and-trunks-solution.pkt) · [`01-vlans-and-trunks-solution.md`](troubleshooting/01-vlans-and-trunks-solution.md) |
+| [`02-ospf.pka`](troubleshooting/02-ospf.pka) | trois routeurs en ligne, un PC par routeur, OSPF configuré avec quatre erreurs : aucun voisin, aucun ping | les points en panne (interface éteinte, aire, intervalles hello et dead, réseau non annoncé), avec des indices de diagnostic ; un ping par paire de PC | [`02-ospf-solution.pkt`](troubleshooting/02-ospf-solution.pkt) · [`02-ospf-solution.md`](troubleshooting/02-ospf-solution.md) |
+<!-- /tp:troubleshooting:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -569,3 +580,14 @@ One lab: have logins to a router checked by a central RADIUS server, with a loca
 | :--- | :--- | :--- | :--- |
 | [`01-radius-login-with-local-fallback.pka`](aaa/01-radius-login-with-local-fallback.pka) | a router manageable over SSH but with no account, the administrator's PC and a RADIUS server already set up | local fallback account, `aaa new-model`, RADIUS server (address, port, key), `group radius local` method list; pings to the router and the server | [`01-radius-login-with-local-fallback-solution.pkt`](aaa/01-radius-login-with-local-fallback-solution.pkt) · [`01-radius-login-with-local-fallback-solution.md`](aaa/01-radius-login-with-local-fallback-solution.md) |
 <!-- /tp:aaa:en -->
+
+<!-- tp:troubleshooting:en -->
+### Troubleshooting
+
+Two labs of a different kind: a network already configured, but broken, and the description of its expected state. Find four errors and fix them, first in VLANs and their trunks, then in OSPF; the hints tell where to look, not what to type. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-vlans-and-trunks.pka`](troubleshooting/01-vlans-and-trunks.pka) | two switches, a router and four PCs, configured with four errors, one per device | the four faulty points (a port's VLAN, a trunk's VLANs, a subinterface's tag, a PC's default gateway), with diagnostic hints; pings within a VLAN and from one VLAN to the other | [`01-vlans-and-trunks-solution.pkt`](troubleshooting/01-vlans-and-trunks-solution.pkt) · [`01-vlans-and-trunks-solution.md`](troubleshooting/01-vlans-and-trunks-solution.md) |
+| [`02-ospf.pka`](troubleshooting/02-ospf.pka) | three routers in a line, one PC per router, OSPF configured with four errors: no neighbor, no ping | the faulty points (interface shut down, area, hello and dead intervals, network not advertised), with diagnostic hints; one ping per pair of PCs | [`02-ospf-solution.pkt`](troubleshooting/02-ospf-solution.pkt) · [`02-ospf-solution.md`](troubleshooting/02-ospf-solution.md) |
+<!-- /tp:troubleshooting:en -->

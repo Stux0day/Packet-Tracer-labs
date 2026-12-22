@@ -118,11 +118,12 @@ Un TP : faire apprendre ses routes à un réseau de trois routeurs par RIP versi
 <!-- tp:eigrp:fr -->
 ### EIGRP
 
-Un TP : faire apprendre ses routes par EIGRP à trois routeurs reliés en triangle, où chaque réseau est joignable par deux chemins. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+Deux TP : faire apprendre ses routes par EIGRP à trois routeurs reliés en triangle, où chaque réseau est joignable par deux chemins ; puis authentifier les voisins par MD5 et résumer quatre routes en une. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
 | Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
 | :--- | :--- | :--- | :--- |
 | [`01-eigrp-triangle.pka`](eigrp/01-eigrp-triangle.pka) | trois routeurs en triangle, interfaces adressées, sans routage | système autonome 10, ID de routeur, commandes `network` avec masque générique, interfaces passives ; pings entre les trois LAN | [`01-eigrp-triangle-solution.pkt`](eigrp/01-eigrp-triangle-solution.pkt) · [`01-eigrp-triangle-solution.md`](eigrp/01-eigrp-triangle-solution.md) |
+| [`02-authentication-and-summary.pka`](eigrp/02-authentication-and-summary.pka) | trois routeurs en ligne, EIGRP en place : aucune authentification, et quatre routes là où une suffirait | trousseau de clés et authentification MD5 des deux côtés d'un lien, route résumée en /22 ; pings d'un bout à l'autre | [`02-authentication-and-summary-solution.pkt`](eigrp/02-authentication-and-summary-solution.pkt) · [`02-authentication-and-summary-solution.md`](eigrp/02-authentication-and-summary-solution.md) |
 <!-- /tp:eigrp:fr -->
 
 <!-- tp:hsrp:fr -->
@@ -472,11 +473,12 @@ One lab: make a three-router network learn its routes with RIP version 2, the si
 <!-- tp:eigrp:en -->
 ### EIGRP
 
-One lab: make three routers connected in a triangle, where each network can be reached over two paths, learn their routes with EIGRP. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+Two labs: make three routers connected in a triangle, where each network can be reached over two paths, learn their routes with EIGRP; then authenticate neighbors with MD5 and summarize four routes into one. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
 | File | Starting point | Checked by *Check Results* | Solution |
 | :--- | :--- | :--- | :--- |
 | [`01-eigrp-triangle.pka`](eigrp/01-eigrp-triangle.pka) | three routers in a triangle, interfaces addressed, no routing | autonomous system 10, router IDs, `network` commands with wildcard masks, passive interfaces; pings between the three LANs | [`01-eigrp-triangle-solution.pkt`](eigrp/01-eigrp-triangle-solution.pkt) · [`01-eigrp-triangle-solution.md`](eigrp/01-eigrp-triangle-solution.md) |
+| [`02-authentication-and-summary.pka`](eigrp/02-authentication-and-summary.pka) | three routers in a line, EIGRP in place: no authentication, and four routes where one would do | key chain and MD5 authentication on both sides of a link, /22 summary route; pings from end to end | [`02-authentication-and-summary-solution.pkt`](eigrp/02-authentication-and-summary-solution.pkt) · [`02-authentication-and-summary-solution.md`](eigrp/02-authentication-and-summary-solution.md) |
 <!-- /tp:eigrp:en -->
 
 <!-- tp:hsrp:en -->

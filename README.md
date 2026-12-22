@@ -360,6 +360,16 @@ Trois TP, du guidé au défi, sur le calcul que redoutent les débutants : coupe
 | [`03-address-plan-challenge.pka`](subnetting/03-address-plan-challenge.pka) | niveau défi : trois sites, six réseaux à tailler dans un /22, RIPv2 en place, aucune adresse | le plan complet, du /23 au /30 : adresses et masques de trois routeurs et quatre PC, passerelles ; pings entre les sites | [`03-address-plan-challenge-solution.pkt`](subnetting/03-address-plan-challenge-solution.pkt) · [`03-address-plan-challenge-solution.md`](subnetting/03-address-plan-challenge-solution.md) |
 <!-- /tp:subnetting:fr -->
 
+<!-- tp:pppoe:fr -->
+### PPPoE
+
+Un TP : ouvrir une session PPPoE vers un fournisseur d'accès, comme derrière un modem ADSL ou fibre, et en recevoir son adresse. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-pppoe-client.pka`](pppoe/01-pppoe-client.pka) | un client et son fournisseur d'accès, déjà configuré ; R1 n'a que son réseau local | interface `Dialer1` (PPP, adresse négociée, MTU, identifiants CHAP), `pppoe-client` sur le port physique, route par défaut ; pings vers Internet, dans les deux sens | [`01-pppoe-client-solution.pkt`](pppoe/01-pppoe-client-solution.pkt) · [`01-pppoe-client-solution.md`](pppoe/01-pppoe-client-solution.md) |
+<!-- /tp:pppoe:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -717,3 +727,13 @@ Three labs, from guided to challenge, on the calculation beginners dread: cut a 
 | [`02-vlsm.pka`](subnetting/02-vlsm.pka) | intermediate level: two routers, three LANs of very different sizes, RIPv2 in place, no address | a /24 cut into a /25, a /26, a /27 and a /30: addresses and masks of the routers and the PCs, default gateways; pings between the three LANs | [`02-vlsm-solution.pkt`](subnetting/02-vlsm-solution.pkt) · [`02-vlsm-solution.md`](subnetting/02-vlsm-solution.md) |
 | [`03-address-plan-challenge.pka`](subnetting/03-address-plan-challenge.pka) | challenge level: three sites, six networks to carve out of a /22, RIPv2 in place, no address | the whole plan, from /23 to /30: addresses and masks of three routers and four PCs, default gateways; pings between the sites | [`03-address-plan-challenge-solution.pkt`](subnetting/03-address-plan-challenge-solution.pkt) · [`03-address-plan-challenge-solution.md`](subnetting/03-address-plan-challenge-solution.md) |
 <!-- /tp:subnetting:en -->
+
+<!-- tp:pppoe:en -->
+### PPPoE
+
+One lab: open a PPPoE session to a service provider, as behind an ADSL or fiber modem, and receive an address from it. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-pppoe-client.pka`](pppoe/01-pppoe-client.pka) | a customer and its service provider, already configured; R1 only has its local network | `Dialer1` interface (PPP, negotiated address, MTU, CHAP credentials), `pppoe-client` on the physical port, default route; pings to the Internet, both ways | [`01-pppoe-client-solution.pkt`](pppoe/01-pppoe-client-solution.pkt) · [`01-pppoe-client-solution.md`](pppoe/01-pppoe-client-solution.md) |
+<!-- /tp:pppoe:en -->

@@ -16,7 +16,8 @@ vérification. Les articles du site, en français, en donnent les explications e
 Chaque exercice a aussi son corrigé, à ouvrir après avoir cherché : la maquette configurée (`…-solution.pkt`) et les
 commandes à taper, appareil par appareil (`…-solution.md`).
 
-Les fichiers sont enregistrés avec **Packet Tracer 9.0.1** : une version plus ancienne refuse de les ouvrir.
+Les fichiers sont enregistrés avec Packet Tracer 9.0.1 ou, pour les plus récents, 9.2.0. Une version plus ancienne que celle
+d'un fichier refuse de l'ouvrir : prendre **Packet Tracer 9.2.0**, qui les ouvre tous.
 
 ### Routage statique
 
@@ -58,13 +59,14 @@ Quatre TP de difficulté croissante : séparer des postes en VLAN sur un commuta
 <!-- tp:ospf:fr -->
 ### OSPF
 
-Trois TP : faire apprendre ses routes à un réseau de trois routeurs par OSPF, dans une seule zone, annoncer par OSPF la route par défaut d'un routeur de sortie vers Internet, puis découper le réseau en deux zones reliées par un routeur de bordure. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+Quatre TP : faire apprendre ses routes à un réseau de trois routeurs par OSPF, dans une seule zone, annoncer par OSPF la route par défaut d'un routeur de sortie vers Internet, découper le réseau en deux zones reliées par un routeur de bordure, puis écarter, par une authentification MD5, un routeur intrus qui détourne le trafic. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
 | Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
 | :--- | :--- | :--- | :--- |
 | [`01-single-area-ospf.pka`](ospf/01-single-area-ospf.pka) | trois routeurs en ligne, interfaces adressées, sans routage | ID de routeur, commandes `network` (masque générique, zone 0), interfaces passives ; pings entre les trois LAN | [`01-single-area-ospf-solution.pkt`](ospf/01-single-area-ospf-solution.pkt) · [`01-single-area-ospf-solution.md`](ospf/01-single-area-ospf-solution.md) |
 | [`02-ospf-default-route.pka`](ospf/02-ospf-default-route.pka) | deux routeurs d'entreprise et un routeur de fournisseur d'accès, interfaces adressées | OSPF sur les deux routeurs, route statique par défaut, `default-information originate` ; pings entre les LAN et vers le serveur | [`02-ospf-default-route-solution.pkt`](ospf/02-ospf-default-route-solution.pkt) · [`02-ospf-default-route-solution.md`](ospf/02-ospf-default-route-solution.md) |
 | [`03-multi-area-ospf.pka`](ospf/03-multi-area-ospf.pka) | les trois routeurs du TP 1, interfaces adressées, sans routage | ID de routeur, commandes `network` en zone 1 ou 0, interfaces passives ; pings entre les zones | [`03-multi-area-ospf-solution.pkt`](ospf/03-multi-area-ospf-solution.pkt) · [`03-multi-area-ospf-solution.md`](ospf/03-multi-area-ospf-solution.md) |
+| [`04-ospf-authentication.pka`](ospf/04-ospf-authentication.pka) | trois routeurs voisins OSPF sur un même commutateur, et un quatrième, intrus, qui détourne le trafic d'un serveur par une fausse route | clé MD5 et authentification sur l'interface des trois routeurs légitimes ; pings vers le serveur, impossibles tant que l'intrus est accepté | [`04-ospf-authentication-solution.pkt`](ospf/04-ospf-authentication-solution.pkt) · [`04-ospf-authentication-solution.md`](ospf/04-ospf-authentication-solution.md) |
 <!-- /tp:ospf:fr -->
 
 <!-- tp:dhcp:fr -->
@@ -321,7 +323,8 @@ articles, in French, give the explanations and the commands.
 Each exercise also has its solution, to open after trying: the configured topology (`…-solution.pkt`) and the commands
 to type, device by device (`…-solution.md`).
 
-The files are saved with **Packet Tracer 9.0.1**: older versions refuse to open them.
+The files are saved with Packet Tracer 9.0.1 or, for the most recent ones, 9.2.0. A version older than a file's refuses to open
+it: use **Packet Tracer 9.2.0**, which opens them all.
 
 ### Static routing
 
@@ -363,13 +366,14 @@ Four labs of increasing difficulty: split hosts into VLANs on one switch, extend
 <!-- tp:ospf:en -->
 ### OSPF
 
-Three labs: make a three-router network learn its routes with single-area OSPF, use OSPF to advertise the default route of an edge router to the Internet, then split the network into two areas joined by an area border router. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+Four labs: make a three-router network learn its routes with single-area OSPF, use OSPF to advertise the default route of an edge router to the Internet, split the network into two areas joined by an area border router, then use MD5 authentication to shut out a rogue router that hijacks traffic. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
 | File | Starting point | Checked by *Check Results* | Solution |
 | :--- | :--- | :--- | :--- |
 | [`01-single-area-ospf.pka`](ospf/01-single-area-ospf.pka) | three routers in a line, interfaces addressed, no routing | router IDs, `network` commands (wildcard mask, area 0), passive interfaces; pings between the three LANs | [`01-single-area-ospf-solution.pkt`](ospf/01-single-area-ospf-solution.pkt) · [`01-single-area-ospf-solution.md`](ospf/01-single-area-ospf-solution.md) |
 | [`02-ospf-default-route.pka`](ospf/02-ospf-default-route.pka) | two company routers and a service provider router, interfaces addressed | OSPF on both routers, default static route, `default-information originate`; pings between the LANs and to the server | [`02-ospf-default-route-solution.pkt`](ospf/02-ospf-default-route-solution.pkt) · [`02-ospf-default-route-solution.md`](ospf/02-ospf-default-route-solution.md) |
 | [`03-multi-area-ospf.pka`](ospf/03-multi-area-ospf.pka) | the three routers of lab 1, interfaces addressed, no routing | router IDs, `network` commands in area 1 or 0, passive interfaces; pings between the areas | [`03-multi-area-ospf-solution.pkt`](ospf/03-multi-area-ospf-solution.pkt) · [`03-multi-area-ospf-solution.md`](ospf/03-multi-area-ospf-solution.md) |
+| [`04-ospf-authentication.pka`](ospf/04-ospf-authentication.pka) | three OSPF neighbors on the same switch, and a fourth, rogue router that hijacks a server's traffic with a false route | MD5 key and authentication on the three legitimate routers' interface; pings to the server, impossible as long as the rogue router is accepted | [`04-ospf-authentication-solution.pkt`](ospf/04-ospf-authentication-solution.pkt) · [`04-ospf-authentication-solution.md`](ospf/04-ospf-authentication-solution.md) |
 <!-- /tp:ospf:en -->
 
 <!-- tp:dhcp:en -->

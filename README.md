@@ -297,6 +297,16 @@ Deux TP d'un autre genre : un réseau déjà configuré, mais en panne, et la de
 | [`02-ospf.pka`](troubleshooting/02-ospf.pka) | trois routeurs en ligne, un PC par routeur, OSPF configuré avec quatre erreurs : aucun voisin, aucun ping | les points en panne (interface éteinte, aire, intervalles hello et dead, réseau non annoncé), avec des indices de diagnostic ; un ping par paire de PC | [`02-ospf-solution.pkt`](troubleshooting/02-ospf-solution.pkt) · [`02-ospf-solution.md`](troubleshooting/02-ospf-solution.md) |
 <!-- /tp:troubleshooting:fr -->
 
+<!-- tp:small-business:fr -->
+### Synthèse : une petite entreprise
+
+Un TP qui rassemble les autres : configurer de bout en bout le réseau d'une petite entreprise, à partir d'un cahier des charges plutôt que d'un pas-à-pas. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-small-business-network.pka`](small-business/01-small-business-network.pka) | appareils câblés et nommés, sans configuration ; fournisseur d'accès et serveurs en service, PC en DHCP | VLAN, trunk, sous-interfaces, deux pools DHCP, OSPF et route par défaut transmise, PAT, ACL étendue ; pings vers Internet et vers le serveur interne, ce dernier refusé aux invités | [`01-small-business-network-solution.pkt`](small-business/01-small-business-network-solution.pkt) · [`01-small-business-network-solution.md`](small-business/01-small-business-network-solution.md) |
+<!-- /tp:small-business:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -591,3 +601,13 @@ Two labs of a different kind: a network already configured, but broken, and the 
 | [`01-vlans-and-trunks.pka`](troubleshooting/01-vlans-and-trunks.pka) | two switches, a router and four PCs, configured with four errors, one per device | the four faulty points (a port's VLAN, a trunk's VLANs, a subinterface's tag, a PC's default gateway), with diagnostic hints; pings within a VLAN and from one VLAN to the other | [`01-vlans-and-trunks-solution.pkt`](troubleshooting/01-vlans-and-trunks-solution.pkt) · [`01-vlans-and-trunks-solution.md`](troubleshooting/01-vlans-and-trunks-solution.md) |
 | [`02-ospf.pka`](troubleshooting/02-ospf.pka) | three routers in a line, one PC per router, OSPF configured with four errors: no neighbor, no ping | the faulty points (interface shut down, area, hello and dead intervals, network not advertised), with diagnostic hints; one ping per pair of PCs | [`02-ospf-solution.pkt`](troubleshooting/02-ospf-solution.pkt) · [`02-ospf-solution.md`](troubleshooting/02-ospf-solution.md) |
 <!-- /tp:troubleshooting:en -->
+
+<!-- tp:small-business:en -->
+### Capstone: a small business
+
+One lab that brings the others together: configure the network of a small business end to end, from requirements rather than step-by-step instructions. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-small-business-network.pka`](small-business/01-small-business-network.pka) | devices cabled and named, with no configuration; provider and servers up and running, DHCP PCs | VLANs, trunk, subinterfaces, two DHCP pools, OSPF and advertised default route, PAT, extended ACL; pings to the Internet and to the internal server, the latter denied to the guests | [`01-small-business-network-solution.pkt`](small-business/01-small-business-network-solution.pkt) · [`01-small-business-network-solution.md`](small-business/01-small-business-network-solution.md) |
+<!-- /tp:small-business:en -->

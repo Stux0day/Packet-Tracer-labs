@@ -310,6 +310,16 @@ Un TP qui rassemble les autres : configurer de bout en bout le réseau d'une pet
 | [`01-small-business-network.pka`](small-business/01-small-business-network.pka) | appareils câblés et nommés, sans configuration ; fournisseur d'accès et serveurs en service, PC en DHCP | VLAN, trunk, sous-interfaces, deux pools DHCP, OSPF et route par défaut transmise, PAT, ACL étendue ; pings vers Internet et vers le serveur interne, ce dernier refusé aux invités | [`01-small-business-network-solution.pkt`](small-business/01-small-business-network-solution.pkt) · [`01-small-business-network-solution.md`](small-business/01-small-business-network-solution.md) |
 <!-- /tp:small-business:fr -->
 
+<!-- tp:zone-based-firewall:fr -->
+### Pare-feu à zones
+
+Un TP : faire d'un routeur un pare-feu qui suit les connexions. Le réseau interne joint l'extérieur, qui ne peut que lui répondre. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-zone-based-firewall.pka`](zone-based-firewall/01-zone-based-firewall.pka) | un routeur 2911, licence de sécurité active, entre un réseau interne et l'extérieur ; tout passe dans les deux sens | zones, classe de trafic, politique `inspect`, paire de zones et interfaces ; pings réussis de l'intérieur vers l'extérieur, en échec dans l'autre sens | [`01-zone-based-firewall-solution.pkt`](zone-based-firewall/01-zone-based-firewall-solution.pkt) · [`01-zone-based-firewall-solution.md`](zone-based-firewall/01-zone-based-firewall-solution.md) |
+<!-- /tp:zone-based-firewall:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -617,3 +627,13 @@ One lab that brings the others together: configure the network of a small busine
 | :--- | :--- | :--- | :--- |
 | [`01-small-business-network.pka`](small-business/01-small-business-network.pka) | devices cabled and named, with no configuration; provider and servers up and running, DHCP PCs | VLANs, trunk, subinterfaces, two DHCP pools, OSPF and advertised default route, PAT, extended ACL; pings to the Internet and to the internal server, the latter denied to the guests | [`01-small-business-network-solution.pkt`](small-business/01-small-business-network-solution.pkt) · [`01-small-business-network-solution.md`](small-business/01-small-business-network-solution.md) |
 <!-- /tp:small-business:en -->
+
+<!-- tp:zone-based-firewall:en -->
+### Zone-based firewall
+
+One lab: turn a router into a firewall that follows connections. The inside network reaches the outside, which can only reply. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-zone-based-firewall.pka`](zone-based-firewall/01-zone-based-firewall.pka) | a 2911 router, security license active, between an inside network and the outside; everything passes both ways | zones, traffic class, `inspect` policy, zone pair and interfaces; pings that succeed from the inside to the outside and fail the other way | [`01-zone-based-firewall-solution.pkt`](zone-based-firewall/01-zone-based-firewall-solution.pkt) · [`01-zone-based-firewall-solution.md`](zone-based-firewall/01-zone-based-firewall-solution.md) |
+<!-- /tp:zone-based-firewall:en -->

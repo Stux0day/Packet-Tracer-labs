@@ -331,6 +331,18 @@ Un TP : mettre deux téléphones IP en service, dans leur propre VLAN, avec un r
 | [`01-voice-vlan-and-ip-phones.pka`](ip-telephony/01-voice-vlan-and-ip-phones.pka) | un routeur 2811, un commutateur et deux téléphones IP, un PC branché derrière chacun ; VLAN, trunk et passerelles en place, téléphones sans adresse ni numéro | VLAN voix des deux ports, pool DHCP et option 150, central (`telephony-service`) et deux numéros ; pings des PC à travers les téléphones | [`01-voice-vlan-and-ip-phones-solution.pkt`](ip-telephony/01-voice-vlan-and-ip-phones-solution.pkt) · [`01-voice-vlan-and-ip-phones-solution.md`](ip-telephony/01-voice-vlan-and-ip-phones-solution.md) |
 <!-- /tp:ip-telephony:fr -->
 
+<!-- tp:route-redistribution:fr -->
+### Redistribution de routes
+
+Trois TP, du guidé au défi : faire communiquer des réseaux qui n'utilisent pas le même protocole de routage. RIP et OSPF, pas à pas ; EIGRP, OSPF et une route statique, avec leurs métriques ; puis trois domaines et une sortie vers Internet, où les consignes fixent le but sans donner les commandes. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
+
+| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- |
+| [`01-rip-and-ospf.pka`](route-redistribution/01-rip-and-ospf.pka) | niveau guidé : un réseau RIP et un réseau OSPF, configurés, reliés par un routeur qui ne parle encore aucun des deux | RIP et OSPF sur le routeur du milieu, `redistribute` dans les deux sens (`subnets`, métrique) ; pings d'un réseau à l'autre | [`01-rip-and-ospf-solution.pkt`](route-redistribution/01-rip-and-ospf-solution.pkt) · [`01-rip-and-ospf-solution.md`](route-redistribution/01-rip-and-ospf-solution.md) |
+| [`02-eigrp-ospf-and-static.pka`](route-redistribution/02-eigrp-ospf-and-static.pka) | niveau intermédiaire : un réseau EIGRP, un réseau OSPF et un routeur sans protocole, autour d'un routeur qui ne redistribue rien | route statique, `redistribute` vers EIGRP (cinq valeurs de métrique) et vers OSPF (types E1 et E2) ; pings entre les trois réseaux | [`02-eigrp-ospf-and-static-solution.pkt`](route-redistribution/02-eigrp-ospf-and-static-solution.pkt) · [`02-eigrp-ospf-and-static-solution.md`](route-redistribution/02-eigrp-ospf-and-static-solution.md) |
+| [`03-three-domains-challenge.pka`](route-redistribution/03-three-domains-challenge.pka) | niveau défi : trois domaines (EIGRP, OSPF, RIP) et une sortie vers Internet ; les deux routeurs du milieu n'ont que leurs adresses | les protocoles et les redistributions des deux routeurs, la route par défaut annoncée partout ; pings d'un bout à l'autre et vers Internet | [`03-three-domains-challenge-solution.pkt`](route-redistribution/03-three-domains-challenge-solution.pkt) · [`03-three-domains-challenge-solution.md`](route-redistribution/03-three-domains-challenge-solution.md) |
+<!-- /tp:route-redistribution:fr -->
+
 ## English
 
 Cisco Packet Tracer labs and activities from [slashroot.sh](https://sudo.servebeer.com/blog/reseaux/), by
@@ -659,3 +671,15 @@ One lab: bring two IP phones into service, in their own VLAN, with a router as t
 | :--- | :--- | :--- | :--- |
 | [`01-voice-vlan-and-ip-phones.pka`](ip-telephony/01-voice-vlan-and-ip-phones.pka) | a 2811 router, a switch and two IP phones, a PC plugged in behind each of them; VLANs, trunk and default gateways in place, phones with no address and no number | voice VLAN of both ports, DHCP pool and option 150, call manager (`telephony-service`) and two numbers; pings from the PCs through the phones | [`01-voice-vlan-and-ip-phones-solution.pkt`](ip-telephony/01-voice-vlan-and-ip-phones-solution.pkt) · [`01-voice-vlan-and-ip-phones-solution.md`](ip-telephony/01-voice-vlan-and-ip-phones-solution.md) |
 <!-- /tp:ip-telephony:en -->
+
+<!-- tp:route-redistribution:en -->
+### Route redistribution
+
+Three labs, from guided to challenge: make networks that do not use the same routing protocol communicate. RIP and OSPF, step by step; EIGRP, OSPF and a static route, with their metrics; then three domains and a way out to the Internet, where the instructions set the goal without giving the commands. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
+
+| File | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- |
+| [`01-rip-and-ospf.pka`](route-redistribution/01-rip-and-ospf.pka) | guided level: a RIP network and an OSPF network, both configured, joined by a router that speaks neither of them yet | RIP and OSPF on the middle router, `redistribute` both ways (`subnets`, metric); pings from one network to the other | [`01-rip-and-ospf-solution.pkt`](route-redistribution/01-rip-and-ospf-solution.pkt) · [`01-rip-and-ospf-solution.md`](route-redistribution/01-rip-and-ospf-solution.md) |
+| [`02-eigrp-ospf-and-static.pka`](route-redistribution/02-eigrp-ospf-and-static.pka) | intermediate level: an EIGRP network, an OSPF network and a router with no protocol, around a router that redistributes nothing | static route, `redistribute` into EIGRP (five metric values) and into OSPF (E1 and E2 types); pings between the three networks | [`02-eigrp-ospf-and-static-solution.pkt`](route-redistribution/02-eigrp-ospf-and-static-solution.pkt) · [`02-eigrp-ospf-and-static-solution.md`](route-redistribution/02-eigrp-ospf-and-static-solution.md) |
+| [`03-three-domains-challenge.pka`](route-redistribution/03-three-domains-challenge.pka) | challenge level: three domains (EIGRP, OSPF, RIP) and a way out to the Internet; the two middle routers only have their addresses | both routers' protocols and redistributions, the default route advertised everywhere; pings from end to end and to the Internet | [`03-three-domains-challenge-solution.pkt`](route-redistribution/03-three-domains-challenge-solution.pkt) · [`03-three-domains-challenge-solution.md`](route-redistribution/03-three-domains-challenge-solution.md) |
+<!-- /tp:route-redistribution:en -->

@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`01-radius-login-with-local-fallback.pka`](01-radius-login-with-local-fallback.pka)
 - Corrigé · Solution file : [`01-radius-login-with-local-fallback-solution.pkt`](01-radius-login-with-local-fallback-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNP ENCOR (350-401 v1.2) 5.1 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

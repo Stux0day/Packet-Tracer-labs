@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`01-zone-based-firewall.pka`](01-zone-based-firewall.pka)
 - Corrigé · Solution file : [`01-zone-based-firewall-solution.pkt`](01-zone-based-firewall-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : Ancien CCNA Security · Former CCNA Security (210-260) · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

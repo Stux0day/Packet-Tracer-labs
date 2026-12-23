@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`01-wpa2-access-point.pka`](01-wpa2-access-point.pka)
 - Corrigé · Solution file : [`01-wpa2-access-point-solution.pkt`](01-wpa2-access-point-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNA (200-301 v1.1) 5.9, 5.10 · guidé · guided
 
 Les réglages à faire dans la fenêtre de chaque appareil, depuis la maquette de départ de l'activité. · The settings to make in
 each device's window, from the activity's starting topology.

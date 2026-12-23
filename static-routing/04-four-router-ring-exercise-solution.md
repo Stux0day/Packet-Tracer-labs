@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`04-four-router-ring-exercise.pka`](04-four-router-ring-exercise.pka)
 - Corrigé · Solution file : [`04-four-router-ring-exercise-solution.pkt`](04-four-router-ring-exercise-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNA (200-301 v1.1) 3.3 · défi · challenge
 - Cours, en français · Lesson, in French : [Comprendre le routage statique](https://sudo.servebeer.com/blog/reseaux/routage-statique/)
 
 Les commandes à taper sur chaque routeur, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans

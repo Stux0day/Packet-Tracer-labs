@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`04-stp-and-etherchannel.pka`](04-stp-and-etherchannel.pka)
 - Corrigé · Solution file : [`04-stp-and-etherchannel-solution.pkt`](04-stp-and-etherchannel-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNA (200-301 v1.1) 2.4, 2.5, CCNP ENCOR (350-401 v1.2) 3.1 · dépannage · troubleshooting
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

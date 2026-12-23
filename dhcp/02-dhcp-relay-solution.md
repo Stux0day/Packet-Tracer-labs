@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`02-dhcp-relay.pka`](02-dhcp-relay.pka)
 - Corrigé · Solution file : [`02-dhcp-relay-solution.pkt`](02-dhcp-relay-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNA (200-301 v1.1) 4.6 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

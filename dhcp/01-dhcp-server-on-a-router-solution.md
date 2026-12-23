@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`01-dhcp-server-on-a-router.pka`](01-dhcp-server-on-a-router.pka)
 - Corrigé · Solution file : [`01-dhcp-server-on-a-router-solution.pkt`](01-dhcp-server-on-a-router-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNA (200-301 v1.1) 4.3 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

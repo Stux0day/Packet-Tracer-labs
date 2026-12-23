@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`basic-router-configuration.pka`](basic-router-configuration.pka)
 - Corrigé · Solution file : [`basic-router-configuration-solution.pkt`](basic-router-configuration-solution.pkt), R1 configuré · R1 configured
+- Niveau · Level : CCNA (200-301 v1.1) 1.6, 4.8, 5.3 · guidé · guided
 - Cours, en français · Lesson, in French : [Configurer un routeur Cisco](https://sudo.servebeer.com/blog/reseaux/configuration-de-base-routeur/)
 
 Les commandes à taper sur R1, depuis PC-ADMIN (*Desktop* → *Terminal*, réglages proposés, *OK*) ; le bloc se colle tel

@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`06-virtual-link-and-stub-area.pka`](06-virtual-link-and-stub-area.pka)
 - Corrigé · Solution file : [`06-virtual-link-and-stub-area-solution.pkt`](06-virtual-link-and-stub-area-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNP ENARSI (300-410 v1.1) 1.10 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

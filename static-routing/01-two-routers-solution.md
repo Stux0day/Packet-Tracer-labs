@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`01-two-routers.pka`](01-two-routers.pka)
 - Corrigé · Solution file : [`01-two-routers-solution.pkt`](01-two-routers-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNA (200-301 v1.1) 3.3 · guidé · guided
 - Cours, en français · Lesson, in French : [Comprendre le routage statique](https://sudo.servebeer.com/blog/reseaux/routage-statique/)
 
 Les commandes à taper sur chaque routeur, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans

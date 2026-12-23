@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`02-load-sharing-and-tracking.pka`](02-load-sharing-and-tracking.pka)
 - Corrigé · Solution file : [`02-load-sharing-and-tracking-solution.pkt`](02-load-sharing-and-tracking-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNP ENCOR (350-401 v1.2) 3.3 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

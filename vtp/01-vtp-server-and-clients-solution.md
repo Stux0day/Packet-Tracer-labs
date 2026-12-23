@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`01-vtp-server-and-clients.pka`](01-vtp-server-and-clients.pka)
 - Corrigé · Solution file : [`01-vtp-server-and-clients-solution.pkt`](01-vtp-server-and-clients-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : Ancien CCNA · Former CCNA (200-125) · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

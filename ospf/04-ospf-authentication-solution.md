@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`04-ospf-authentication.pka`](04-ospf-authentication.pka)
 - Corrigé · Solution file : [`04-ospf-authentication-solution.pkt`](04-ospf-authentication-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNP ENARSI (300-410 v1.1) 1.10 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

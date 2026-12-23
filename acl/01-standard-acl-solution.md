@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`01-standard-acl.pka`](01-standard-acl.pka)
 - Corrigé · Solution file : [`01-standard-acl-solution.pkt`](01-standard-acl-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNA (200-301 v1.1) 5.6 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

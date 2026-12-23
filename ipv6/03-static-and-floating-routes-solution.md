@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`03-static-and-floating-routes.pka`](03-static-and-floating-routes.pka)
 - Corrigé · Solution file : [`03-static-and-floating-routes-solution.pkt`](03-static-and-floating-routes-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNA (200-301 v1.1) 3.3 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

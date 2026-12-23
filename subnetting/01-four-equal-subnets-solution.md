@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`01-four-equal-subnets.pka`](01-four-equal-subnets.pka)
 - Corrigé · Solution file : [`01-four-equal-subnets-solution.pkt`](01-four-equal-subnets-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNA (200-301 v1.1) 1.6 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

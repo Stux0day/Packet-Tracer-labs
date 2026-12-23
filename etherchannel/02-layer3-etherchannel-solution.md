@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`02-layer3-etherchannel.pka`](02-layer3-etherchannel.pka)
 - Corrigé · Solution file : [`02-layer3-etherchannel-solution.pkt`](02-layer3-etherchannel-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNA (200-301 v1.1) 2.4 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

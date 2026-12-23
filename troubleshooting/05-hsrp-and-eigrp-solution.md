@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`05-hsrp-and-eigrp.pka`](05-hsrp-and-eigrp.pka)
 - Corrigé · Solution file : [`05-hsrp-and-eigrp-solution.pkt`](05-hsrp-and-eigrp-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNP ENARSI (300-410 v1.1) 1.9, CCNP ENCOR (350-401 v1.2) 3.3 · dépannage · troubleshooting
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

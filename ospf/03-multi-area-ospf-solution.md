@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`03-multi-area-ospf.pka`](03-multi-area-ospf.pka)
 - Corrigé · Solution file : [`03-multi-area-ospf-solution.pkt`](03-multi-area-ospf-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNP ENCOR (350-401 v1.2) 3.2 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

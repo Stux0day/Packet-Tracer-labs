@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`02-dual-homed-company.pka`](02-dual-homed-company.pka)
 - Corrigé · Solution file : [`02-dual-homed-company-solution.pkt`](02-dual-homed-company-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNP ENARSI (300-410 v1.1) 1.11 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

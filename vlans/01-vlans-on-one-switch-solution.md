@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`01-vlans-on-one-switch.pka`](01-vlans-on-one-switch.pka)
 - Corrigé · Solution file : [`01-vlans-on-one-switch-solution.pkt`](01-vlans-on-one-switch-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNA (200-301 v1.1) 2.1 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`02-ospfv3-three-routers.pka`](02-ospfv3-three-routers.pka)
 - Corrigé · Solution file : [`02-ospfv3-three-routers-solution.pkt`](02-ospfv3-three-routers-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNP ENCOR (350-401 v1.2) 3.2 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

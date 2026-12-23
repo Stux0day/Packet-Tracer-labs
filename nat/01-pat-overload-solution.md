@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`01-pat-overload.pka`](01-pat-overload.pka)
 - Corrigé · Solution file : [`01-pat-overload-solution.pkt`](01-pat-overload-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNA (200-301 v1.1) 4.1, CCNP ENCOR (350-401 v1.2) 3.3 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

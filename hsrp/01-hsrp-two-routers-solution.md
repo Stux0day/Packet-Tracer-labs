@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`01-hsrp-two-routers.pka`](01-hsrp-two-routers.pka)
 - Corrigé · Solution file : [`01-hsrp-two-routers-solution.pkt`](01-hsrp-two-routers-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNP ENCOR (350-401 v1.2) 3.3, CCNA (200-301 v1.1) 3.5 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

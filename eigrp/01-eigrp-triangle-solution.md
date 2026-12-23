@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`01-eigrp-triangle.pka`](01-eigrp-triangle.pka)
 - Corrigé · Solution file : [`01-eigrp-triangle-solution.pkt`](01-eigrp-triangle-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNP ENARSI (300-410 v1.1) 1.9 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

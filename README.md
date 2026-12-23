@@ -19,6 +19,21 @@ commandes à taper, appareil par appareil (`…-solution.md`).
 Les fichiers sont enregistrés avec Packet Tracer 9.0.1 ou, pour les plus récents, 9.2.0. Une version plus ancienne que celle
 d'un fichier refuse de l'ouvrir : prendre **Packet Tracer 9.2.0**, qui les ouvre tous.
 
+<!-- niveaux:fr -->
+### Par niveau
+
+Chaque TP porte une étiquette : la certification Cisco dont il couvre un sujet, suivie du numéro de ce sujet dans la liste officielle ([CCNA 200-301 v1.1](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf), [CCNP ENCOR 350-401 v1.2](https://learningcontent.cisco.com/documents/marketing/exam-topics/350-401-ENCORE-v1.2.pdf), [CCNP ENARSI 300-410 v1.1](https://learningnetwork.cisco.com/s/enarsi-exam-topics)). « Ancien » signale un protocole sorti des programmes actuels, mais encore en service : CCNA 200-125, CCNA Security 210-260, CCNA Collaboration 210-060. La forme suit : *guidé* (les commandes sont données), *défi* (seulement le résultat à obtenir), *dépannage* (un réseau en panne), *synthèse* (un réseau complet). Le classement est celui de l'auteur, il n'engage pas Cisco.
+
+| Niveau | TP |
+| :--- | :--- |
+| **CCNA** (43) | acl [01](acl/01-standard-acl.pka), [02](acl/02-extended-acl.pka), [03](acl/03-named-acls-and-vty.pka) · basic-router-configuration [TP](basic-router-configuration/basic-router-configuration.pka) · dhcp [01](dhcp/01-dhcp-server-on-a-router.pka), [02](dhcp/02-dhcp-relay.pka), [03](dhcp/03-dhcp-for-two-vlans.pka) · dhcp-snooping [01](dhcp-snooping/01-rogue-dhcp-server.pka) · etherchannel [01](etherchannel/01-lacp-etherchannel-trunk.pka), [02](etherchannel/02-layer3-etherchannel.pka) · floating-static-route [01](floating-static-route/01-backup-link.pka) · ipv6 [01](ipv6/01-ipv6-router-two-lans.pka), [03](ipv6/03-static-and-floating-routes.pka) · nat [01](nat/01-pat-overload.pka), [02](nat/02-static-nat-and-pat.pka), [03](nat/03-dynamic-nat-pool.pka) · ntp-syslog [01](ntp-syslog/01-ntp-and-syslog.pka) · ospf [01](ospf/01-single-area-ospf.pka), [02](ospf/02-ospf-default-route.pka) · port-security [01](port-security/01-port-security-sticky.pka) · small-business [01](small-business/01-small-business-network.pka) *synthèse* · static-routing [01](static-routing/01-two-routers.pka), [02](static-routing/02-three-routers-in-a-line.pka), [03](static-routing/03-two-sites-backup-link-internet.pka), [04](static-routing/04-four-router-ring-exercise.pka) *défi* · stp [01](stp/01-root-bridge-and-portfast.pka), [02](stp/02-rapid-pvst-load-sharing.pka), [03](stp/03-bpdu-guard-rogue-switch.pka) · subnetting [01](subnetting/01-four-equal-subnets.pka), [02](subnetting/02-vlsm.pka), [03](subnetting/03-address-plan-challenge.pka) *défi* · switch-management [01](switch-management/01-management-svi-and-ssh.pka) · tftp-backup [01](tftp-backup/01-backup-restore-upgrade.pka) · troubleshooting [01](troubleshooting/01-vlans-and-trunks.pka) *dépannage*, [02](troubleshooting/02-ospf.pka) *dépannage*, [03](troubleshooting/03-dhcp-acl-and-nat.pka) *dépannage*, [04](troubleshooting/04-stp-and-etherchannel.pka) *dépannage* · vlans [01](vlans/01-vlans-on-one-switch.pka), [02](vlans/02-trunk-between-two-switches.pka), [03](vlans/03-inter-vlan-routing.pka), [04](vlans/04-layer3-switch-routing.pka) · wifi [01](wifi/01-wpa2-access-point.pka), [02](wifi/02-staff-and-guest-networks.pka) |
+| **CCNP ENCOR** (10) | aaa [01](aaa/01-radius-login-with-local-fallback.pka) · bgp [01](bgp/01-ebgp-three-as.pka) · gre [01](gre/01-gre-tunnel.pka) · hsrp [01](hsrp/01-hsrp-two-routers.pka), [02](hsrp/02-load-sharing-and-tracking.pka) · ipsec-vpn [01](ipsec-vpn/01-site-to-site-vpn.pka), [02](ipsec-vpn/02-gre-over-ipsec-challenge.pka) *défi* · ipv6 [02](ipv6/02-ospfv3-three-routers.pka) · ospf [03](ospf/03-multi-area-ospf.pka), [05](ospf/05-multi-area-challenge.pka) *défi* |
+| **CCNP ENARSI** (12) | bgp [02](bgp/02-dual-homed-company.pka) · dhcpv6 [01](dhcpv6/01-stateless-and-stateful-dhcpv6.pka) · eigrp [01](eigrp/01-eigrp-triangle.pka), [02](eigrp/02-authentication-and-summary.pka) · ipv6 [04](ipv6/04-ripng-and-eigrp.pka), [05](ipv6/05-ipv6-routing-challenge.pka) *défi* · ospf [04](ospf/04-ospf-authentication.pka), [06](ospf/06-virtual-link-and-stub-area.pka) · route-redistribution [01](route-redistribution/01-rip-and-ospf.pka), [02](route-redistribution/02-eigrp-ospf-and-static.pka), [03](route-redistribution/03-three-domains-challenge.pka) *défi* · troubleshooting [05](troubleshooting/05-hsrp-and-eigrp.pka) *dépannage* |
+| **Ancien CCNA** (4) | ppp [01](ppp/01-ppp-with-chap.pka) · pppoe [01](pppoe/01-pppoe-client.pka) · rip [01](rip/01-ripv2.pka) · vtp [01](vtp/01-vtp-server-and-clients.pka) |
+| **Ancien CCNA Security** (2) | asa-firewall [01](asa-firewall/01-inside-dmz-outside.pka) · zone-based-firewall [01](zone-based-firewall/01-zone-based-firewall.pka) |
+| **Ancien CCNA Collaboration** (1) | ip-telephony [01](ip-telephony/01-voice-vlan-and-ip-phones.pka) |
+<!-- /niveaux:fr -->
+
 ### Routage statique
 
 Cours : [Comprendre le routage statique](https://sudo.servebeer.com/blog/reseaux/routage-statique/). Des routeurs
@@ -26,16 +41,16 @@ Cisco 2911, reliés par des câbles croisés, en quatre schémas de difficulté 
 commande : l'onglet *Config* des appareils est verrouillé ; les routeurs se configurent dans leur onglet *CLI*, et les
 PC gardent leur invite de commandes pour tester.
 
-| Fichier | Schéma | Au départ | Vérifié par *Check Results* | Corrigé |
-| :------ | :----- | :-------- | :-------------------------- | :------ |
-| [`01-two-routers.pka`](static-routing/01-two-routers.pka) | 1 · deux routeurs | appareils câblés, PC adressés, routeurs vierges | noms, adresses d'interface et routes de R1 et R2 ; ping de PC1 vers PC2 | [`01-two-routers-solution.pkt`](static-routing/01-two-routers-solution.pkt) · [`01-two-routers-solution.md`](static-routing/01-two-routers-solution.md) |
-| [`02-three-routers-in-a-line.pka`](static-routing/02-three-routers-in-a-line.pka) | 2 · trois routeurs en ligne | le schéma 1 terminé, R3 et PC3 branchés, PC3 adressé | route par défaut de R1, troisième interface et route de R2, configuration de R3 ; pings entre les trois PC | [`02-three-routers-in-a-line-solution.pkt`](static-routing/02-three-routers-in-a-line-solution.pkt) · [`02-three-routers-in-a-line-solution.md`](static-routing/02-three-routers-in-a-line-solution.md) |
-| [`03-two-sites-backup-link-internet.pka`](static-routing/03-two-sites-backup-link-internet.pka) | 3 · deux sites, un lien de secours et Internet | appareils câblés, PC adressés, routeurs vierges | noms, adresses et routes des quatre routeurs, route résumée, route vers Null0 et routes flottantes comprises ; pings entre les PC et vers le FAI | [`03-two-sites-backup-link-internet-solution.pkt`](static-routing/03-two-sites-backup-link-internet-solution.pkt) · [`03-two-sites-backup-link-internet-solution.md`](static-routing/03-two-sites-backup-link-internet-solution.md) |
-| [`04-four-router-ring-exercise.pka`](static-routing/04-four-router-ring-exercise.pka) | 4 · exercice, quatre routeurs en anneau | maquette montée, interfaces configurées | les routes dont la solution est unique ; six pings, entre les PC et vers le FAI | [`04-four-router-ring-exercise-solution.pkt`](static-routing/04-four-router-ring-exercise-solution.pkt) · [`04-four-router-ring-exercise-solution.md`](static-routing/04-four-router-ring-exercise-solution.md) |
+| Fichier | Niveau | Schéma | Au départ | Vérifié par *Check Results* | Corrigé |
+| :------ | :----- | :----- | :-------- | :-------------------------- | :------ |
+| [`01-two-routers.pka`](static-routing/01-two-routers.pka) | **CCNA** 3.3 · guidé | 1 · deux routeurs | appareils câblés, PC adressés, routeurs vierges | noms, adresses d'interface et routes de R1 et R2 ; ping de PC1 vers PC2 | [`01-two-routers-solution.pkt`](static-routing/01-two-routers-solution.pkt) · [`01-two-routers-solution.md`](static-routing/01-two-routers-solution.md) |
+| [`02-three-routers-in-a-line.pka`](static-routing/02-three-routers-in-a-line.pka) | **CCNA** 3.3 · guidé | 2 · trois routeurs en ligne | le schéma 1 terminé, R3 et PC3 branchés, PC3 adressé | route par défaut de R1, troisième interface et route de R2, configuration de R3 ; pings entre les trois PC | [`02-three-routers-in-a-line-solution.pkt`](static-routing/02-three-routers-in-a-line-solution.pkt) · [`02-three-routers-in-a-line-solution.md`](static-routing/02-three-routers-in-a-line-solution.md) |
+| [`03-two-sites-backup-link-internet.pka`](static-routing/03-two-sites-backup-link-internet.pka) | **CCNA** 3.3 · guidé | 3 · deux sites, un lien de secours et Internet | appareils câblés, PC adressés, routeurs vierges | noms, adresses et routes des quatre routeurs, route résumée, route vers Null0 et routes flottantes comprises ; pings entre les PC et vers le FAI | [`03-two-sites-backup-link-internet-solution.pkt`](static-routing/03-two-sites-backup-link-internet-solution.pkt) · [`03-two-sites-backup-link-internet-solution.md`](static-routing/03-two-sites-backup-link-internet-solution.md) |
+| [`04-four-router-ring-exercise.pka`](static-routing/04-four-router-ring-exercise.pka) | **CCNA** 3.3 · défi | 4 · exercice, quatre routeurs en anneau | maquette montée, interfaces configurées | les routes dont la solution est unique ; six pings, entre les PC et vers le FAI | [`04-four-router-ring-exercise-solution.pkt`](static-routing/04-four-router-ring-exercise-solution.pkt) · [`04-four-router-ring-exercise-solution.md`](static-routing/04-four-router-ring-exercise-solution.md) |
 
 ### Configuration de base d'un routeur
 
-Cours : [Configurer un routeur Cisco](https://sudo.servebeer.com/blog/reseaux/configuration-de-base-routeur/).
+Cours : [Configurer un routeur Cisco](https://sudo.servebeer.com/blog/reseaux/configuration-de-base-routeur/). Niveau : **CCNA** 1.6, 4.8, 5.3 · guidé.
 
 | Fichier | Contenu |
 | :------ | :------ |
@@ -48,12 +63,12 @@ Cours : [Configurer un routeur Cisco](https://sudo.servebeer.com/blog/reseaux/co
 
 Quatre TP de difficulté croissante : séparer des postes en VLAN sur un commutateur, étendre les VLAN d'un commutateur à l'autre par un trunk, router entre les VLAN avec un routeur (« router-on-a-stick »), puis avec un commutateur de niveau 3 et ses SVI. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-vlans-on-one-switch.pka`](vlans/01-vlans-on-one-switch.pka) | un commutateur vierge, quatre PC dans le même réseau | nom, VLAN 10 et 20 nommés, ports d'accès ; pings : réussis dans un VLAN, en échec d'un VLAN à l'autre | [`01-vlans-on-one-switch-solution.pkt`](vlans/01-vlans-on-one-switch-solution.pkt) · [`01-vlans-on-one-switch-solution.md`](vlans/01-vlans-on-one-switch-solution.md) |
-| [`02-trunk-between-two-switches.pka`](vlans/02-trunk-between-two-switches.pka) | deux commutateurs vierges, deux PC sur chacun | VLAN, ports d'accès et trunk (VLAN natif 99, VLAN autorisés) des deux commutateurs ; pings d'un commutateur à l'autre dans chaque VLAN | [`02-trunk-between-two-switches-solution.pkt`](vlans/02-trunk-between-two-switches-solution.pkt) · [`02-trunk-between-two-switches-solution.md`](vlans/02-trunk-between-two-switches-solution.md) |
-| [`03-inter-vlan-routing.pka`](vlans/03-inter-vlan-routing.pka) | VLAN en place sur le commutateur, routeur vierge | trunk du commutateur, sous-interfaces 802.1Q du routeur ; ping d'un VLAN à l'autre | [`03-inter-vlan-routing-solution.pkt`](vlans/03-inter-vlan-routing-solution.pkt) · [`03-inter-vlan-routing-solution.md`](vlans/03-inter-vlan-routing-solution.md) |
-| [`04-layer3-switch-routing.pka`](vlans/04-layer3-switch-routing.pka) | un commutateur de niveau 3, VLAN en place, sans routage | `ip routing`, une SVI adressée par VLAN ; pings entre les trois VLAN | [`04-layer3-switch-routing-solution.pkt`](vlans/04-layer3-switch-routing-solution.pkt) · [`04-layer3-switch-routing-solution.md`](vlans/04-layer3-switch-routing-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-vlans-on-one-switch.pka`](vlans/01-vlans-on-one-switch.pka) | **CCNA** 2.1 · guidé | un commutateur vierge, quatre PC dans le même réseau | nom, VLAN 10 et 20 nommés, ports d'accès ; pings : réussis dans un VLAN, en échec d'un VLAN à l'autre | [`01-vlans-on-one-switch-solution.pkt`](vlans/01-vlans-on-one-switch-solution.pkt) · [`01-vlans-on-one-switch-solution.md`](vlans/01-vlans-on-one-switch-solution.md) |
+| [`02-trunk-between-two-switches.pka`](vlans/02-trunk-between-two-switches.pka) | **CCNA** 2.1, 2.2 · guidé | deux commutateurs vierges, deux PC sur chacun | VLAN, ports d'accès et trunk (VLAN natif 99, VLAN autorisés) des deux commutateurs ; pings d'un commutateur à l'autre dans chaque VLAN | [`02-trunk-between-two-switches-solution.pkt`](vlans/02-trunk-between-two-switches-solution.pkt) · [`02-trunk-between-two-switches-solution.md`](vlans/02-trunk-between-two-switches-solution.md) |
+| [`03-inter-vlan-routing.pka`](vlans/03-inter-vlan-routing.pka) | **CCNA** 2.1 · guidé | VLAN en place sur le commutateur, routeur vierge | trunk du commutateur, sous-interfaces 802.1Q du routeur ; ping d'un VLAN à l'autre | [`03-inter-vlan-routing-solution.pkt`](vlans/03-inter-vlan-routing-solution.pkt) · [`03-inter-vlan-routing-solution.md`](vlans/03-inter-vlan-routing-solution.md) |
+| [`04-layer3-switch-routing.pka`](vlans/04-layer3-switch-routing.pka) | **CCNA** 2.1 · guidé | un commutateur de niveau 3, VLAN en place, sans routage | `ip routing`, une SVI adressée par VLAN ; pings entre les trois VLAN | [`04-layer3-switch-routing-solution.pkt`](vlans/04-layer3-switch-routing-solution.pkt) · [`04-layer3-switch-routing-solution.md`](vlans/04-layer3-switch-routing-solution.md) |
 <!-- /tp:vlans:fr -->
 
 <!-- tp:ospf:fr -->
@@ -61,14 +76,14 @@ Quatre TP de difficulté croissante : séparer des postes en VLAN sur un commuta
 
 Six TP : faire apprendre ses routes à un réseau de trois routeurs par OSPF, dans une seule zone, annoncer par OSPF la route par défaut d'un routeur de sortie vers Internet, découper le réseau en deux zones reliées par un routeur de bordure, puis écarter, par une authentification MD5, un routeur intrus qui détourne le trafic ; un défi : zones, résumé et choix du chemin, à partir d'un cahier des charges ; enfin, rattacher une zone isolée par un lien virtuel et n'y laisser qu'une route. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-single-area-ospf.pka`](ospf/01-single-area-ospf.pka) | trois routeurs en ligne, interfaces adressées, sans routage | ID de routeur, commandes `network` (masque générique, zone 0), interfaces passives ; pings entre les trois LAN | [`01-single-area-ospf-solution.pkt`](ospf/01-single-area-ospf-solution.pkt) · [`01-single-area-ospf-solution.md`](ospf/01-single-area-ospf-solution.md) |
-| [`02-ospf-default-route.pka`](ospf/02-ospf-default-route.pka) | deux routeurs d'entreprise et un routeur de fournisseur d'accès, interfaces adressées | OSPF sur les deux routeurs, route statique par défaut, `default-information originate` ; pings entre les LAN et vers le serveur | [`02-ospf-default-route-solution.pkt`](ospf/02-ospf-default-route-solution.pkt) · [`02-ospf-default-route-solution.md`](ospf/02-ospf-default-route-solution.md) |
-| [`03-multi-area-ospf.pka`](ospf/03-multi-area-ospf.pka) | les trois routeurs du TP 1, interfaces adressées, sans routage | ID de routeur, commandes `network` en zone 1 ou 0, interfaces passives ; pings entre les zones | [`03-multi-area-ospf-solution.pkt`](ospf/03-multi-area-ospf-solution.pkt) · [`03-multi-area-ospf-solution.md`](ospf/03-multi-area-ospf-solution.md) |
-| [`04-ospf-authentication.pka`](ospf/04-ospf-authentication.pka) | trois routeurs voisins OSPF sur un même commutateur, et un quatrième, intrus, qui détourne le trafic d'un serveur par une fausse route | clé MD5 et authentification sur l'interface des trois routeurs légitimes ; pings vers le serveur, impossibles tant que l'intrus est accepté | [`04-ospf-authentication-solution.pkt`](ospf/04-ospf-authentication-solution.pkt) · [`04-ospf-authentication-solution.md`](ospf/04-ospf-authentication-solution.md) |
-| [`05-multi-area-challenge.pka`](ospf/05-multi-area-challenge.pka) | niveau défi : trois routeurs en triangle, adresses en place, sans routage | trois zones, résumé de zone, débit de référence, coût d'un lien et interfaces passives ; pings entre les PC, par le chemin voulu | [`05-multi-area-challenge-solution.pkt`](ospf/05-multi-area-challenge-solution.pkt) · [`05-multi-area-challenge-solution.md`](ospf/05-multi-area-challenge-solution.md) |
-| [`06-virtual-link-and-stub-area.pka`](ospf/06-virtual-link-and-stub-area.pka) | niveau avancé : quatre routeurs OSPF, trois zones et un partenaire ; la dernière zone ne touche pas la zone 0 et n'a aucune route | lien virtuel des deux côtés, zone totalement stub ; pings vers la zone isolée et de celle-ci vers le partenaire | [`06-virtual-link-and-stub-area-solution.pkt`](ospf/06-virtual-link-and-stub-area-solution.pkt) · [`06-virtual-link-and-stub-area-solution.md`](ospf/06-virtual-link-and-stub-area-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-single-area-ospf.pka`](ospf/01-single-area-ospf.pka) | **CCNA** 3.4 · guidé | trois routeurs en ligne, interfaces adressées, sans routage | ID de routeur, commandes `network` (masque générique, zone 0), interfaces passives ; pings entre les trois LAN | [`01-single-area-ospf-solution.pkt`](ospf/01-single-area-ospf-solution.pkt) · [`01-single-area-ospf-solution.md`](ospf/01-single-area-ospf-solution.md) |
+| [`02-ospf-default-route.pka`](ospf/02-ospf-default-route.pka) | **CCNA** 3.3, 3.4 · guidé | deux routeurs d'entreprise et un routeur de fournisseur d'accès, interfaces adressées | OSPF sur les deux routeurs, route statique par défaut, `default-information originate` ; pings entre les LAN et vers le serveur | [`02-ospf-default-route-solution.pkt`](ospf/02-ospf-default-route-solution.pkt) · [`02-ospf-default-route-solution.md`](ospf/02-ospf-default-route-solution.md) |
+| [`03-multi-area-ospf.pka`](ospf/03-multi-area-ospf.pka) | **CCNP ENCOR** 3.2 · guidé | les trois routeurs du TP 1, interfaces adressées, sans routage | ID de routeur, commandes `network` en zone 1 ou 0, interfaces passives ; pings entre les zones | [`03-multi-area-ospf-solution.pkt`](ospf/03-multi-area-ospf-solution.pkt) · [`03-multi-area-ospf-solution.md`](ospf/03-multi-area-ospf-solution.md) |
+| [`04-ospf-authentication.pka`](ospf/04-ospf-authentication.pka) | **CCNP ENARSI** 1.10 · guidé | trois routeurs voisins OSPF sur un même commutateur, et un quatrième, intrus, qui détourne le trafic d'un serveur par une fausse route | clé MD5 et authentification sur l'interface des trois routeurs légitimes ; pings vers le serveur, impossibles tant que l'intrus est accepté | [`04-ospf-authentication-solution.pkt`](ospf/04-ospf-authentication-solution.pkt) · [`04-ospf-authentication-solution.md`](ospf/04-ospf-authentication-solution.md) |
+| [`05-multi-area-challenge.pka`](ospf/05-multi-area-challenge.pka) | **CCNP ENCOR** 3.2 · défi | niveau défi : trois routeurs en triangle, adresses en place, sans routage | trois zones, résumé de zone, débit de référence, coût d'un lien et interfaces passives ; pings entre les PC, par le chemin voulu | [`05-multi-area-challenge-solution.pkt`](ospf/05-multi-area-challenge-solution.pkt) · [`05-multi-area-challenge-solution.md`](ospf/05-multi-area-challenge-solution.md) |
+| [`06-virtual-link-and-stub-area.pka`](ospf/06-virtual-link-and-stub-area.pka) | **CCNP ENARSI** 1.10 · guidé | niveau avancé : quatre routeurs OSPF, trois zones et un partenaire ; la dernière zone ne touche pas la zone 0 et n'a aucune route | lien virtuel des deux côtés, zone totalement stub ; pings vers la zone isolée et de celle-ci vers le partenaire | [`06-virtual-link-and-stub-area-solution.pkt`](ospf/06-virtual-link-and-stub-area-solution.pkt) · [`06-virtual-link-and-stub-area-solution.md`](ospf/06-virtual-link-and-stub-area-solution.md) |
 <!-- /tp:ospf:fr -->
 
 <!-- tp:dhcp:fr -->
@@ -76,11 +91,11 @@ Six TP : faire apprendre ses routes à un réseau de trois routeurs par OSPF, da
 
 Trois TP : faire d'un routeur le serveur DHCP de son réseau local, faire relayer les demandes DHCP par un routeur vers un serveur situé dans un autre réseau, puis servir deux VLAN depuis un même routeur, avec un pool par VLAN. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-dhcp-server-on-a-router.pka`](dhcp/01-dhcp-server-on-a-router.pka) | un routeur adressé, deux PC réglés en DHCP, un serveur | adresses exclues, pool (réseau, passerelle, serveur DNS) ; pings des PC, adressés par DHCP, vers le serveur | [`01-dhcp-server-on-a-router-solution.pkt`](dhcp/01-dhcp-server-on-a-router-solution.pkt) · [`01-dhcp-server-on-a-router-solution.md`](dhcp/01-dhcp-server-on-a-router-solution.md) |
-| [`02-dhcp-relay.pka`](dhcp/02-dhcp-relay.pka) | deux routeurs adressés et routés, deux PC réglés en DHCP derrière R1 | pool sur R2, `ip helper-address` sur R1 ; pings des PC, adressés par le relais, vers le serveur | [`02-dhcp-relay-solution.pkt`](dhcp/02-dhcp-relay-solution.pkt) · [`02-dhcp-relay-solution.md`](dhcp/02-dhcp-relay-solution.md) |
-| [`03-dhcp-for-two-vlans.pka`](dhcp/03-dhcp-for-two-vlans.pka) | deux VLAN routés par un seul routeur (« router-on-a-stick »), quatre PC réglés en DHCP, deux par VLAN | adresses exclues et pool (réseau, passerelle, serveur DNS) de chaque VLAN ; pings des PC, adressés par DHCP, d'un VLAN à l'autre et dans un VLAN | [`03-dhcp-for-two-vlans-solution.pkt`](dhcp/03-dhcp-for-two-vlans-solution.pkt) · [`03-dhcp-for-two-vlans-solution.md`](dhcp/03-dhcp-for-two-vlans-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-dhcp-server-on-a-router.pka`](dhcp/01-dhcp-server-on-a-router.pka) | **CCNA** 4.3 · guidé | un routeur adressé, deux PC réglés en DHCP, un serveur | adresses exclues, pool (réseau, passerelle, serveur DNS) ; pings des PC, adressés par DHCP, vers le serveur | [`01-dhcp-server-on-a-router-solution.pkt`](dhcp/01-dhcp-server-on-a-router-solution.pkt) · [`01-dhcp-server-on-a-router-solution.md`](dhcp/01-dhcp-server-on-a-router-solution.md) |
+| [`02-dhcp-relay.pka`](dhcp/02-dhcp-relay.pka) | **CCNA** 4.6 · guidé | deux routeurs adressés et routés, deux PC réglés en DHCP derrière R1 | pool sur R2, `ip helper-address` sur R1 ; pings des PC, adressés par le relais, vers le serveur | [`02-dhcp-relay-solution.pkt`](dhcp/02-dhcp-relay-solution.pkt) · [`02-dhcp-relay-solution.md`](dhcp/02-dhcp-relay-solution.md) |
+| [`03-dhcp-for-two-vlans.pka`](dhcp/03-dhcp-for-two-vlans.pka) | **CCNA** 2.1, 4.3 · guidé | deux VLAN routés par un seul routeur (« router-on-a-stick »), quatre PC réglés en DHCP, deux par VLAN | adresses exclues et pool (réseau, passerelle, serveur DNS) de chaque VLAN ; pings des PC, adressés par DHCP, d'un VLAN à l'autre et dans un VLAN | [`03-dhcp-for-two-vlans-solution.pkt`](dhcp/03-dhcp-for-two-vlans-solution.pkt) · [`03-dhcp-for-two-vlans-solution.md`](dhcp/03-dhcp-for-two-vlans-solution.md) |
 <!-- /tp:dhcp:fr -->
 
 <!-- tp:nat:fr -->
@@ -88,11 +103,11 @@ Trois TP : faire d'un routeur le serveur DHCP de son réseau local, faire relaye
 
 Trois TP de traduction d'adresses sur un routeur de sortie vers Internet : tout un LAN derrière une seule adresse publique (PAT) ; un serveur publié à une adresse publique fixe (NAT statique), à côté du PAT pour les autres postes ; des postes qui empruntent chacun une adresse d'un pool d'adresses publiques (NAT dynamique). Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-pat-overload.pka`](nat/01-pat-overload.pka) | un routeur d'entreprise et un routeur de fournisseur d'accès, interfaces adressées, route par défaut | liste d'accès, `ip nat inside` / `outside`, règle `overload` ; pings du LAN vers Internet (réussis) et d'Internet vers le LAN (en échec) | [`01-pat-overload-solution.pkt`](nat/01-pat-overload-solution.pkt) · [`01-pat-overload-solution.md`](nat/01-pat-overload-solution.md) |
-| [`02-static-nat-and-pat.pka`](nat/02-static-nat-and-pat.pka) | un serveur web et un poste en adresses privées, un client sur Internet ; interfaces adressées | traduction statique du serveur, PAT pour le LAN ; pings vers Internet (réussis) et vers une adresse privée (en échec) | [`02-static-nat-and-pat-solution.pkt`](nat/02-static-nat-and-pat-solution.pkt) · [`02-static-nat-and-pat-solution.md`](nat/02-static-nat-and-pat-solution.md) |
-| [`03-dynamic-nat-pool.pka`](nat/03-dynamic-nat-pool.pka) | la maquette du premier TP ; le fournisseur d'accès achemine vers R1 un bloc public de 16 adresses (/28) | pool d'adresses publiques (`ip nat pool`), liste d'accès, `ip nat inside` / `outside`, règle `pool` ; pings du LAN vers Internet (réussis) et d'Internet vers le LAN (en échec) | [`03-dynamic-nat-pool-solution.pkt`](nat/03-dynamic-nat-pool-solution.pkt) · [`03-dynamic-nat-pool-solution.md`](nat/03-dynamic-nat-pool-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-pat-overload.pka`](nat/01-pat-overload.pka) | **CCNA** 4.1, CCNP ENCOR 3.3 · guidé | un routeur d'entreprise et un routeur de fournisseur d'accès, interfaces adressées, route par défaut | liste d'accès, `ip nat inside` / `outside`, règle `overload` ; pings du LAN vers Internet (réussis) et d'Internet vers le LAN (en échec) | [`01-pat-overload-solution.pkt`](nat/01-pat-overload-solution.pkt) · [`01-pat-overload-solution.md`](nat/01-pat-overload-solution.md) |
+| [`02-static-nat-and-pat.pka`](nat/02-static-nat-and-pat.pka) | **CCNA** 4.1 · guidé | un serveur web et un poste en adresses privées, un client sur Internet ; interfaces adressées | traduction statique du serveur, PAT pour le LAN ; pings vers Internet (réussis) et vers une adresse privée (en échec) | [`02-static-nat-and-pat-solution.pkt`](nat/02-static-nat-and-pat-solution.pkt) · [`02-static-nat-and-pat-solution.md`](nat/02-static-nat-and-pat-solution.md) |
+| [`03-dynamic-nat-pool.pka`](nat/03-dynamic-nat-pool.pka) | **CCNA** 4.1 · guidé | la maquette du premier TP ; le fournisseur d'accès achemine vers R1 un bloc public de 16 adresses (/28) | pool d'adresses publiques (`ip nat pool`), liste d'accès, `ip nat inside` / `outside`, règle `pool` ; pings du LAN vers Internet (réussis) et d'Internet vers le LAN (en échec) | [`03-dynamic-nat-pool-solution.pkt`](nat/03-dynamic-nat-pool-solution.pkt) · [`03-dynamic-nat-pool-solution.md`](nat/03-dynamic-nat-pool-solution.md) |
 <!-- /tp:nat:fr -->
 
 <!-- tp:acl:fr -->
@@ -100,11 +115,11 @@ Trois TP de traduction d'adresses sur un routeur de sortie vers Internet : tout 
 
 Trois TP de listes de contrôle d'accès sur un routeur qui relie administrateurs, invités et serveurs : une liste standard, qui filtre sur la source, placée près de la destination ; une liste étendue, qui filtre sur le protocole, la source, la destination et le port, placée près de la source ; enfin des listes nommées, dont l'une réserve aux administrateurs l'accès à distance au routeur. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-standard-acl.pka`](acl/01-standard-acl.pka) | un routeur, trois réseaux adressés (administrateurs, invités, serveurs) | liste standard 10 (refus, puis `permit any`), appliquée en sortie vers les serveurs ; pings autorisés et refusés | [`01-standard-acl-solution.pkt`](acl/01-standard-acl-solution.pkt) · [`01-standard-acl-solution.md`](acl/01-standard-acl-solution.md) |
-| [`02-extended-acl.pka`](acl/02-extended-acl.pka) | la même maquette, deux serveurs sur le réseau des serveurs | liste étendue 100 (web et ping vers un serveur, refus du reste du réseau, `permit ip any any`), en entrée côté invités ; pings autorisés et refusés | [`02-extended-acl-solution.pkt`](acl/02-extended-acl-solution.pkt) · [`02-extended-acl-solution.md`](acl/02-extended-acl-solution.md) |
-| [`03-named-acls-and-vty.pka`](acl/03-named-acls-and-vty.pka) | la même maquette ; Telnet déjà ouvert sur R1 (mot de passe des lignes vty, `enable secret`) | liste étendue nommée GUEST-FILTER (refus vers un serveur, `permit ip any any`), en entrée côté invités ; liste standard nommée VTY-ADMIN sur les lignes vty (`access-class`) ; pings autorisés et refusés | [`03-named-acls-and-vty-solution.pkt`](acl/03-named-acls-and-vty-solution.pkt) · [`03-named-acls-and-vty-solution.md`](acl/03-named-acls-and-vty-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-standard-acl.pka`](acl/01-standard-acl.pka) | **CCNA** 5.6 · guidé | un routeur, trois réseaux adressés (administrateurs, invités, serveurs) | liste standard 10 (refus, puis `permit any`), appliquée en sortie vers les serveurs ; pings autorisés et refusés | [`01-standard-acl-solution.pkt`](acl/01-standard-acl-solution.pkt) · [`01-standard-acl-solution.md`](acl/01-standard-acl-solution.md) |
+| [`02-extended-acl.pka`](acl/02-extended-acl.pka) | **CCNA** 5.6 · guidé | la même maquette, deux serveurs sur le réseau des serveurs | liste étendue 100 (web et ping vers un serveur, refus du reste du réseau, `permit ip any any`), en entrée côté invités ; pings autorisés et refusés | [`02-extended-acl-solution.pkt`](acl/02-extended-acl-solution.pkt) · [`02-extended-acl-solution.md`](acl/02-extended-acl-solution.md) |
+| [`03-named-acls-and-vty.pka`](acl/03-named-acls-and-vty.pka) | **CCNA** 5.6 · guidé | la même maquette ; Telnet déjà ouvert sur R1 (mot de passe des lignes vty, `enable secret`) | liste étendue nommée GUEST-FILTER (refus vers un serveur, `permit ip any any`), en entrée côté invités ; liste standard nommée VTY-ADMIN sur les lignes vty (`access-class`) ; pings autorisés et refusés | [`03-named-acls-and-vty-solution.pkt`](acl/03-named-acls-and-vty-solution.pkt) · [`03-named-acls-and-vty-solution.md`](acl/03-named-acls-and-vty-solution.md) |
 <!-- /tp:acl:fr -->
 
 <!-- tp:rip:fr -->
@@ -112,9 +127,9 @@ Trois TP de listes de contrôle d'accès sur un routeur qui relie administrateur
 
 Un TP : faire apprendre ses routes à un réseau de trois routeurs par RIP version 2, le plus simple des protocoles de routage à vecteur de distance. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-ripv2.pka`](rip/01-ripv2.pka) | trois routeurs en ligne, interfaces adressées, sans routage | `version 2`, `no auto-summary`, commandes `network` par réseau de classe, interfaces passives ; pings entre les trois LAN | [`01-ripv2-solution.pkt`](rip/01-ripv2-solution.pkt) · [`01-ripv2-solution.md`](rip/01-ripv2-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-ripv2.pka`](rip/01-ripv2.pka) | **Ancien CCNA** · guidé | trois routeurs en ligne, interfaces adressées, sans routage | `version 2`, `no auto-summary`, commandes `network` par réseau de classe, interfaces passives ; pings entre les trois LAN | [`01-ripv2-solution.pkt`](rip/01-ripv2-solution.pkt) · [`01-ripv2-solution.md`](rip/01-ripv2-solution.md) |
 <!-- /tp:rip:fr -->
 
 <!-- tp:eigrp:fr -->
@@ -122,10 +137,10 @@ Un TP : faire apprendre ses routes à un réseau de trois routeurs par RIP versi
 
 Deux TP : faire apprendre ses routes par EIGRP à trois routeurs reliés en triangle, où chaque réseau est joignable par deux chemins ; puis authentifier les voisins par MD5 et résumer quatre routes en une. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-eigrp-triangle.pka`](eigrp/01-eigrp-triangle.pka) | trois routeurs en triangle, interfaces adressées, sans routage | système autonome 10, ID de routeur, commandes `network` avec masque générique, interfaces passives ; pings entre les trois LAN | [`01-eigrp-triangle-solution.pkt`](eigrp/01-eigrp-triangle-solution.pkt) · [`01-eigrp-triangle-solution.md`](eigrp/01-eigrp-triangle-solution.md) |
-| [`02-authentication-and-summary.pka`](eigrp/02-authentication-and-summary.pka) | trois routeurs en ligne, EIGRP en place : aucune authentification, et quatre routes là où une suffirait | trousseau de clés et authentification MD5 des deux côtés d'un lien, route résumée en /22 ; pings d'un bout à l'autre | [`02-authentication-and-summary-solution.pkt`](eigrp/02-authentication-and-summary-solution.pkt) · [`02-authentication-and-summary-solution.md`](eigrp/02-authentication-and-summary-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-eigrp-triangle.pka`](eigrp/01-eigrp-triangle.pka) | **CCNP ENARSI** 1.9 · guidé | trois routeurs en triangle, interfaces adressées, sans routage | système autonome 10, ID de routeur, commandes `network` avec masque générique, interfaces passives ; pings entre les trois LAN | [`01-eigrp-triangle-solution.pkt`](eigrp/01-eigrp-triangle-solution.pkt) · [`01-eigrp-triangle-solution.md`](eigrp/01-eigrp-triangle-solution.md) |
+| [`02-authentication-and-summary.pka`](eigrp/02-authentication-and-summary.pka) | **CCNP ENARSI** 1.5, 1.9 · guidé | trois routeurs en ligne, EIGRP en place : aucune authentification, et quatre routes là où une suffirait | trousseau de clés et authentification MD5 des deux côtés d'un lien, route résumée en /22 ; pings d'un bout à l'autre | [`02-authentication-and-summary-solution.pkt`](eigrp/02-authentication-and-summary-solution.pkt) · [`02-authentication-and-summary-solution.md`](eigrp/02-authentication-and-summary-solution.md) |
 <!-- /tp:eigrp:fr -->
 
 <!-- tp:hsrp:fr -->
@@ -133,10 +148,10 @@ Deux TP : faire apprendre ses routes par EIGRP à trois routeurs reliés en tria
 
 Deux TP de redondance du premier saut : avec HSRP, deux routeurs partagent l'adresse de passerelle des PC, l'un actif, l'autre en attente, prêt à prendre le relais ; puis les deux travaillent à la fois, avec deux groupes, et chacun cède sa place si sa sortie tombe. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-hsrp-two-routers.pka`](hsrp/01-hsrp-two-routers.pka) | deux routeurs sur le LAN, un troisième vers un serveur ; interfaces adressées, routes statiques, passerelle des PC pas encore attribuée | groupe HSRP 1 : adresse virtuelle sur R1 et R2, priorité 110 et `preempt` sur R1 ; pings des PC vers le serveur | [`01-hsrp-two-routers-solution.pkt`](hsrp/01-hsrp-two-routers-solution.pkt) · [`01-hsrp-two-routers-solution.md`](hsrp/01-hsrp-two-routers-solution.md) |
-| [`02-load-sharing-and-tracking.pka`](hsrp/02-load-sharing-and-tracking.pka) | deux routeurs vers un serveur, routage OSPF en place ; les passerelles virtuelles des PC restent à créer | deux groupes HSRP croisés, priorités, préemption et suivi de l'interface de sortie ; pings des deux PC vers le serveur | [`02-load-sharing-and-tracking-solution.pkt`](hsrp/02-load-sharing-and-tracking-solution.pkt) · [`02-load-sharing-and-tracking-solution.md`](hsrp/02-load-sharing-and-tracking-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-hsrp-two-routers.pka`](hsrp/01-hsrp-two-routers.pka) | **CCNP ENCOR** 3.3, CCNA 3.5 · guidé | deux routeurs sur le LAN, un troisième vers un serveur ; interfaces adressées, routes statiques, passerelle des PC pas encore attribuée | groupe HSRP 1 : adresse virtuelle sur R1 et R2, priorité 110 et `preempt` sur R1 ; pings des PC vers le serveur | [`01-hsrp-two-routers-solution.pkt`](hsrp/01-hsrp-two-routers-solution.pkt) · [`01-hsrp-two-routers-solution.md`](hsrp/01-hsrp-two-routers-solution.md) |
+| [`02-load-sharing-and-tracking.pka`](hsrp/02-load-sharing-and-tracking.pka) | **CCNP ENCOR** 3.3 · guidé | deux routeurs vers un serveur, routage OSPF en place ; les passerelles virtuelles des PC restent à créer | deux groupes HSRP croisés, priorités, préemption et suivi de l'interface de sortie ; pings des deux PC vers le serveur | [`02-load-sharing-and-tracking-solution.pkt`](hsrp/02-load-sharing-and-tracking-solution.pkt) · [`02-load-sharing-and-tracking-solution.md`](hsrp/02-load-sharing-and-tracking-solution.md) |
 <!-- /tp:hsrp:fr -->
 
 <!-- tp:etherchannel:fr -->
@@ -144,10 +159,10 @@ Deux TP de redondance du premier saut : avec HSRP, deux routeurs partagent l'adr
 
 Deux TP : regrouper par LACP les deux câbles qui relient deux commutateurs en un seul lien logique, configuré en trunk, que STP ne bloque plus et qui a la bande passante des deux ; puis, entre deux commutateurs de niveau 3, faire de ce lien un lien routé, qui porte une adresse IP. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-lacp-etherchannel-trunk.pka`](etherchannel/01-lacp-etherchannel-trunk.pka) | deux commutateurs reliés par deux câbles, VLAN 10 et 20 et ports d'accès en place, liens entre commutateurs non configurés | groupe 1 en LACP (`channel-group 1 mode active`) sur les deux liens, trunk sur `Port-channel1`, des deux côtés ; pings d'un commutateur à l'autre dans chaque VLAN | [`01-lacp-etherchannel-trunk-solution.pkt`](etherchannel/01-lacp-etherchannel-trunk-solution.pkt) · [`01-lacp-etherchannel-trunk-solution.md`](etherchannel/01-lacp-etherchannel-trunk-solution.md) |
-| [`02-layer3-etherchannel.pka`](etherchannel/02-layer3-etherchannel.pka) | deux commutateurs de niveau 3 (3560) reliés par deux câbles, un VLAN et sa passerelle sur chacun, aucun routage entre eux | ports routés (`no switchport`) réunis en LACP, adresse IP de `Port-channel1` et route statique, des deux côtés ; pings d'un réseau à l'autre, dans les deux sens | [`02-layer3-etherchannel-solution.pkt`](etherchannel/02-layer3-etherchannel-solution.pkt) · [`02-layer3-etherchannel-solution.md`](etherchannel/02-layer3-etherchannel-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-lacp-etherchannel-trunk.pka`](etherchannel/01-lacp-etherchannel-trunk.pka) | **CCNA** 2.4 · guidé | deux commutateurs reliés par deux câbles, VLAN 10 et 20 et ports d'accès en place, liens entre commutateurs non configurés | groupe 1 en LACP (`channel-group 1 mode active`) sur les deux liens, trunk sur `Port-channel1`, des deux côtés ; pings d'un commutateur à l'autre dans chaque VLAN | [`01-lacp-etherchannel-trunk-solution.pkt`](etherchannel/01-lacp-etherchannel-trunk-solution.pkt) · [`01-lacp-etherchannel-trunk-solution.md`](etherchannel/01-lacp-etherchannel-trunk-solution.md) |
+| [`02-layer3-etherchannel.pka`](etherchannel/02-layer3-etherchannel.pka) | **CCNA** 2.4 · guidé | deux commutateurs de niveau 3 (3560) reliés par deux câbles, un VLAN et sa passerelle sur chacun, aucun routage entre eux | ports routés (`no switchport`) réunis en LACP, adresse IP de `Port-channel1` et route statique, des deux côtés ; pings d'un réseau à l'autre, dans les deux sens | [`02-layer3-etherchannel-solution.pkt`](etherchannel/02-layer3-etherchannel-solution.pkt) · [`02-layer3-etherchannel-solution.md`](etherchannel/02-layer3-etherchannel-solution.md) |
 <!-- /tp:etherchannel:fr -->
 
 <!-- tp:stp:fr -->
@@ -155,11 +170,11 @@ Deux TP : regrouper par LACP les deux câbles qui relient deux commutateurs en u
 
 Trois TP. Sur trois commutateurs reliés en triangle : choisir le pont racine du spanning tree et sa racine de secours plutôt que de laisser décider les adresses MAC, et protéger les ports des postes par PortFast et BPDU guard ; puis, en Rapid PVST+, qui converge en quelques secondes, donner à chaque VLAN son propre pont racine, pour que tous les liens servent. Enfin, un commutateur branché sans autorisation est devenu le pont racine : BPDU guard, activé sur tous les ports d'accès, l'écarte. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-root-bridge-and-portfast.pka`](stp/01-root-bridge-and-portfast.pka) | trois commutateurs nommés, en triangle, un PC sur chacun des deux commutateurs d'accès ; priorités STP par défaut, racine au hasard | priorités du VLAN 1 (racine 4096, secours 8192), `spanning-tree portfast` et `bpduguard enable` sur les ports des PC ; ping entre les PC | [`01-root-bridge-and-portfast-solution.pkt`](stp/01-root-bridge-and-portfast-solution.pkt) · [`01-root-bridge-and-portfast-solution.md`](stp/01-root-bridge-and-portfast-solution.md) |
-| [`02-rapid-pvst-load-sharing.pka`](stp/02-rapid-pvst-load-sharing.pka) | trois commutateurs en triangle, déjà en Rapid PVST+, VLAN 10 et 20, trunks entre les commutateurs, deux PC par VLAN ; priorités par défaut, une même racine, au hasard, pour tous les VLAN | priorités du VLAN 10 (racine SW1 4096, secours SW2 8192) et du VLAN 20 (racine SW2 4096, secours SW1 8192) ; un ping dans chaque VLAN | [`02-rapid-pvst-load-sharing-solution.pkt`](stp/02-rapid-pvst-load-sharing-solution.pkt) · [`02-rapid-pvst-load-sharing-solution.md`](stp/02-rapid-pvst-load-sharing-solution.md) |
-| [`03-bpdu-guard-rogue-switch.pka`](stp/03-bpdu-guard-rogue-switch.pka) | deux commutateurs configurés, reliés par un trunk, et un troisième, pirate, branché sur un port d'accès : sa priorité 0 en a fait le pont racine | `spanning-tree portfast default` et `portfast bpduguard default` sur les deux commutateurs ; ping entre les PC autorisés, et ping en échec vers le poste branché derrière le pirate | [`03-bpdu-guard-rogue-switch-solution.pkt`](stp/03-bpdu-guard-rogue-switch-solution.pkt) · [`03-bpdu-guard-rogue-switch-solution.md`](stp/03-bpdu-guard-rogue-switch-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-root-bridge-and-portfast.pka`](stp/01-root-bridge-and-portfast.pka) | **CCNA** 2.5 · guidé | trois commutateurs nommés, en triangle, un PC sur chacun des deux commutateurs d'accès ; priorités STP par défaut, racine au hasard | priorités du VLAN 1 (racine 4096, secours 8192), `spanning-tree portfast` et `bpduguard enable` sur les ports des PC ; ping entre les PC | [`01-root-bridge-and-portfast-solution.pkt`](stp/01-root-bridge-and-portfast-solution.pkt) · [`01-root-bridge-and-portfast-solution.md`](stp/01-root-bridge-and-portfast-solution.md) |
+| [`02-rapid-pvst-load-sharing.pka`](stp/02-rapid-pvst-load-sharing.pka) | **CCNA** 2.5 · guidé | trois commutateurs en triangle, déjà en Rapid PVST+, VLAN 10 et 20, trunks entre les commutateurs, deux PC par VLAN ; priorités par défaut, une même racine, au hasard, pour tous les VLAN | priorités du VLAN 10 (racine SW1 4096, secours SW2 8192) et du VLAN 20 (racine SW2 4096, secours SW1 8192) ; un ping dans chaque VLAN | [`02-rapid-pvst-load-sharing-solution.pkt`](stp/02-rapid-pvst-load-sharing-solution.pkt) · [`02-rapid-pvst-load-sharing-solution.md`](stp/02-rapid-pvst-load-sharing-solution.md) |
+| [`03-bpdu-guard-rogue-switch.pka`](stp/03-bpdu-guard-rogue-switch.pka) | **CCNA** 2.5 · guidé | deux commutateurs configurés, reliés par un trunk, et un troisième, pirate, branché sur un port d'accès : sa priorité 0 en a fait le pont racine | `spanning-tree portfast default` et `portfast bpduguard default` sur les deux commutateurs ; ping entre les PC autorisés, et ping en échec vers le poste branché derrière le pirate | [`03-bpdu-guard-rogue-switch-solution.pkt`](stp/03-bpdu-guard-rogue-switch-solution.pkt) · [`03-bpdu-guard-rogue-switch-solution.md`](stp/03-bpdu-guard-rogue-switch-solution.md) |
 <!-- /tp:stp:fr -->
 
 <!-- tp:port-security:fr -->
@@ -167,9 +182,9 @@ Trois TP. Sur trois commutateurs reliés en triangle : choisir le pont racine du
 
 Un TP : protéger les ports d'utilisateurs d'un commutateur par la sécurité des ports, qui n'y admet plus que deux adresses MAC, retenues dans la configuration (sticky), et rejette en les signalant les trames des adresses en trop (restrict). Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-port-security-sticky.pka`](port-security/01-port-security-sticky.pka) | un commutateur, deux PC et un serveur dans un même réseau, adressés ; ports du commutateur laissés par défaut | sur les ports des deux PC : `switchport mode access`, `switchport port-security`, `maximum 2`, `mac-address sticky`, `violation restrict` ; pings vers le serveur | [`01-port-security-sticky-solution.pkt`](port-security/01-port-security-sticky-solution.pkt) · [`01-port-security-sticky-solution.md`](port-security/01-port-security-sticky-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-port-security-sticky.pka`](port-security/01-port-security-sticky.pka) | **CCNA** 5.7 · guidé | un commutateur, deux PC et un serveur dans un même réseau, adressés ; ports du commutateur laissés par défaut | sur les ports des deux PC : `switchport mode access`, `switchport port-security`, `maximum 2`, `mac-address sticky`, `violation restrict` ; pings vers le serveur | [`01-port-security-sticky-solution.pkt`](port-security/01-port-security-sticky-solution.pkt) · [`01-port-security-sticky-solution.md`](port-security/01-port-security-sticky-solution.md) |
 <!-- /tp:port-security:fr -->
 
 <!-- tp:ipv6:fr -->
@@ -177,13 +192,13 @@ Un TP : protéger les ports d'utilisateurs d'un commutateur par la sécurité de
 
 Cinq TP en IPv6 seulement : adresser un routeur (adresses globales et link-local) et activer le routage IPv6 entre deux LAN, faire apprendre leurs routes à trois routeurs par OSPFv3, écrire des routes statiques et de secours, configurer RIPng et EIGRP pour IPv6, puis, en défi, les faire communiquer avec une sortie vers Internet. Packet Tracer ne sachant pas évaluer un ping IPv6 dans une activité, Check Results n'y vérifie que la configuration ; les consignes font tester les pings à la main. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-ipv6-router-two-lans.pka`](ipv6/01-ipv6-router-two-lans.pka) | un routeur vierge, deux PC adressés en IPv6 seulement | `ipv6 unicast-routing`, adresses globales et link-local, interfaces allumées ; pas de ping (Packet Tracer n'évalue pas l'IPv6) : à tester à la main | [`01-ipv6-router-two-lans-solution.pkt`](ipv6/01-ipv6-router-two-lans-solution.pkt) · [`01-ipv6-router-two-lans-solution.md`](ipv6/01-ipv6-router-two-lans-solution.md) |
-| [`02-ospfv3-three-routers.pka`](ipv6/02-ospfv3-three-routers.pka) | trois routeurs en ligne, adressés en IPv6, sans routage dynamique | processus OSPFv3 et ID de routeur, interfaces passives, `ipv6 ospf 1 area 0` sur chaque interface ; pas de ping (Packet Tracer n'évalue pas l'IPv6) : à tester à la main | [`02-ospfv3-three-routers-solution.pkt`](ipv6/02-ospfv3-three-routers-solution.pkt) · [`02-ospfv3-three-routers-solution.md`](ipv6/02-ospfv3-three-routers-solution.md) |
-| [`03-static-and-floating-routes.pka`](ipv6/03-static-and-floating-routes.pka) | une agence reliée au siège par deux liens, le siège à Internet, tout adressé en IPv6, sans aucune route | routes par défaut et vers un réseau, prochain saut link-local ou global, routes de secours ; pings à tester à la main | [`03-static-and-floating-routes-solution.pkt`](ipv6/03-static-and-floating-routes-solution.pkt) · [`03-static-and-floating-routes-solution.md`](ipv6/03-static-and-floating-routes-solution.md) |
-| [`04-ripng-and-eigrp.pka`](ipv6/04-ripng-and-eigrp.pka) | trois routeurs en ligne et trois PC, adressés en IPv6, sans routage dynamique | RIPng sur les interfaces d'un côté, EIGRP pour IPv6 de l'autre (ID, `no shutdown`, interface passive) ; pings à tester à la main | [`04-ripng-and-eigrp-solution.pkt`](ipv6/04-ripng-and-eigrp-solution.pkt) · [`04-ripng-and-eigrp-solution.md`](ipv6/04-ripng-and-eigrp-solution.md) |
-| [`05-ipv6-routing-challenge.pka`](ipv6/05-ipv6-routing-challenge.pka) | niveau défi : un réseau RIPng en service, un routeur du milieu et une sortie vers Internet qui n'ont que leurs adresses IPv6 | RIPng, EIGRP pour IPv6, redistribution dans les deux sens, route par défaut annoncée ; pings à tester à la main | [`05-ipv6-routing-challenge-solution.pkt`](ipv6/05-ipv6-routing-challenge-solution.pkt) · [`05-ipv6-routing-challenge-solution.md`](ipv6/05-ipv6-routing-challenge-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-ipv6-router-two-lans.pka`](ipv6/01-ipv6-router-two-lans.pka) | **CCNA** 1.8, 1.9 · guidé | un routeur vierge, deux PC adressés en IPv6 seulement | `ipv6 unicast-routing`, adresses globales et link-local, interfaces allumées ; pas de ping (Packet Tracer n'évalue pas l'IPv6) : à tester à la main | [`01-ipv6-router-two-lans-solution.pkt`](ipv6/01-ipv6-router-two-lans-solution.pkt) · [`01-ipv6-router-two-lans-solution.md`](ipv6/01-ipv6-router-two-lans-solution.md) |
+| [`02-ospfv3-three-routers.pka`](ipv6/02-ospfv3-three-routers.pka) | **CCNP ENCOR** 3.2 · guidé | trois routeurs en ligne, adressés en IPv6, sans routage dynamique | processus OSPFv3 et ID de routeur, interfaces passives, `ipv6 ospf 1 area 0` sur chaque interface ; pas de ping (Packet Tracer n'évalue pas l'IPv6) : à tester à la main | [`02-ospfv3-three-routers-solution.pkt`](ipv6/02-ospfv3-three-routers-solution.pkt) · [`02-ospfv3-three-routers-solution.md`](ipv6/02-ospfv3-three-routers-solution.md) |
+| [`03-static-and-floating-routes.pka`](ipv6/03-static-and-floating-routes.pka) | **CCNA** 3.3 · guidé | une agence reliée au siège par deux liens, le siège à Internet, tout adressé en IPv6, sans aucune route | routes par défaut et vers un réseau, prochain saut link-local ou global, routes de secours ; pings à tester à la main | [`03-static-and-floating-routes-solution.pkt`](ipv6/03-static-and-floating-routes-solution.pkt) · [`03-static-and-floating-routes-solution.md`](ipv6/03-static-and-floating-routes-solution.md) |
+| [`04-ripng-and-eigrp.pka`](ipv6/04-ripng-and-eigrp.pka) | **CCNP ENARSI** 1.9 · guidé | trois routeurs en ligne et trois PC, adressés en IPv6, sans routage dynamique | RIPng sur les interfaces d'un côté, EIGRP pour IPv6 de l'autre (ID, `no shutdown`, interface passive) ; pings à tester à la main | [`04-ripng-and-eigrp-solution.pkt`](ipv6/04-ripng-and-eigrp-solution.pkt) · [`04-ripng-and-eigrp-solution.md`](ipv6/04-ripng-and-eigrp-solution.md) |
+| [`05-ipv6-routing-challenge.pka`](ipv6/05-ipv6-routing-challenge.pka) | **CCNP ENARSI** 1.4, 1.9 · défi | niveau défi : un réseau RIPng en service, un routeur du milieu et une sortie vers Internet qui n'ont que leurs adresses IPv6 | RIPng, EIGRP pour IPv6, redistribution dans les deux sens, route par défaut annoncée ; pings à tester à la main | [`05-ipv6-routing-challenge-solution.pkt`](ipv6/05-ipv6-routing-challenge-solution.pkt) · [`05-ipv6-routing-challenge-solution.md`](ipv6/05-ipv6-routing-challenge-solution.md) |
 <!-- /tp:ipv6:fr -->
 
 <!-- tp:gre:fr -->
@@ -191,9 +206,9 @@ Cinq TP en IPv6 seulement : adresser un routeur (adresses globales et link-local
 
 Un TP : relier par un tunnel GRE les réseaux privés de deux sites, à travers un fournisseur d'accès qui ne connaît que leurs adresses publiques. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-gre-tunnel.pka`](gre/01-gre-tunnel.pka) | deux routeurs de site et un routeur de fournisseur d'accès qui ignore les réseaux privés ; interfaces adressées, routes par défaut | interface `Tunnel0` des deux routeurs (adresse, `tunnel source`, `tunnel destination`), route statique vers le LAN distant par le tunnel ; pings entre les deux LAN | [`01-gre-tunnel-solution.pkt`](gre/01-gre-tunnel-solution.pkt) · [`01-gre-tunnel-solution.md`](gre/01-gre-tunnel-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-gre-tunnel.pka`](gre/01-gre-tunnel.pka) | **CCNP ENCOR** 2.2 · guidé | deux routeurs de site et un routeur de fournisseur d'accès qui ignore les réseaux privés ; interfaces adressées, routes par défaut | interface `Tunnel0` des deux routeurs (adresse, `tunnel source`, `tunnel destination`), route statique vers le LAN distant par le tunnel ; pings entre les deux LAN | [`01-gre-tunnel-solution.pkt`](gre/01-gre-tunnel-solution.pkt) · [`01-gre-tunnel-solution.md`](gre/01-gre-tunnel-solution.md) |
 <!-- /tp:gre:fr -->
 
 <!-- tp:vtp:fr -->
@@ -201,9 +216,9 @@ Un TP : relier par un tunnel GRE les réseaux privés de deux sites, à travers 
 
 Un TP : créer les VLAN une seule fois, sur un commutateur serveur VTP, et les faire propager à deux commutateurs clients par les trunks. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-vtp-server-and-clients.pka`](vtp/01-vtp-server-and-clients.pka) | trois commutateurs en étoile, trunks et ports des PC en place, VLAN absents du commutateur central | domaine, mot de passe et mode VTP, VLAN créés sur le serveur et reçus par les clients ; pings dans chaque VLAN, à travers le serveur | [`01-vtp-server-and-clients-solution.pkt`](vtp/01-vtp-server-and-clients-solution.pkt) · [`01-vtp-server-and-clients-solution.md`](vtp/01-vtp-server-and-clients-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-vtp-server-and-clients.pka`](vtp/01-vtp-server-and-clients.pka) | **Ancien CCNA** · guidé | trois commutateurs en étoile, trunks et ports des PC en place, VLAN absents du commutateur central | domaine, mot de passe et mode VTP, VLAN créés sur le serveur et reçus par les clients ; pings dans chaque VLAN, à travers le serveur | [`01-vtp-server-and-clients-solution.pkt`](vtp/01-vtp-server-and-clients-solution.pkt) · [`01-vtp-server-and-clients-solution.md`](vtp/01-vtp-server-and-clients-solution.md) |
 <!-- /tp:vtp:fr -->
 
 <!-- tp:ntp-syslog:fr -->
@@ -211,9 +226,9 @@ Un TP : créer les VLAN une seule fois, sur un commutateur serveur VTP, et les f
 
 Un TP de services réseau : mettre un routeur et un commutateur à l'heure d'un serveur NTP, dater leurs messages et les centraliser sur un serveur syslog. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-ntp-and-syslog.pka`](ntp-syslog/01-ntp-and-syslog.pka) | un routeur, un commutateur adressé, un serveur NTP et syslog | serveur NTP, fuseau horaire, horodatage, serveur syslog, sur le routeur et le commutateur ; pings vers le serveur et le commutateur | [`01-ntp-and-syslog-solution.pkt`](ntp-syslog/01-ntp-and-syslog-solution.pkt) · [`01-ntp-and-syslog-solution.md`](ntp-syslog/01-ntp-and-syslog-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-ntp-and-syslog.pka`](ntp-syslog/01-ntp-and-syslog.pka) | **CCNA** 4.2, 4.5 · guidé | un routeur, un commutateur adressé, un serveur NTP et syslog | serveur NTP, fuseau horaire, horodatage, serveur syslog, sur le routeur et le commutateur ; pings vers le serveur et le commutateur | [`01-ntp-and-syslog-solution.pkt`](ntp-syslog/01-ntp-and-syslog-solution.pkt) · [`01-ntp-and-syslog-solution.md`](ntp-syslog/01-ntp-and-syslog-solution.md) |
 <!-- /tp:ntp-syslog:fr -->
 
 <!-- tp:bgp:fr -->
@@ -221,10 +236,10 @@ Un TP de services réseau : mettre un routeur et un commutateur à l'heure d'un 
 
 Deux TP : relier par eBGP trois systèmes autonomes en ligne, comme le font les opérateurs d'Internet, celui du milieu faisant transiter les routes des deux autres ; puis relier une entreprise à deux fournisseurs, pour qu'elle reste joignable si l'un tombe. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-ebgp-three-as.pka`](bgp/01-ebgp-three-as.pka) | trois routeurs en ligne, chacun dans son système autonome, interfaces adressées, sans routage | processus BGP de chaque AS (`router bgp`), ID de routeur, voisins eBGP (`neighbor … remote-as`), annonce du LAN (`network … mask`) ; pings entre les trois LAN | [`01-ebgp-three-as-solution.pkt`](bgp/01-ebgp-three-as-solution.pkt) · [`01-ebgp-three-as-solution.md`](bgp/01-ebgp-three-as-solution.md) |
-| [`02-dual-homed-company.pka`](bgp/02-dual-homed-company.pka) | une entreprise et ses deux fournisseurs, BGP en place chez eux, OSPF à l'intérieur ; le routeur de bordure n'annonce rien | deux sessions eBGP, annonce du réseau de l'entreprise, route par défaut et route flottante annoncées dans OSPF ; pings entre l'entreprise et Internet | [`02-dual-homed-company-solution.pkt`](bgp/02-dual-homed-company-solution.pkt) · [`02-dual-homed-company-solution.md`](bgp/02-dual-homed-company-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-ebgp-three-as.pka`](bgp/01-ebgp-three-as.pka) | **CCNP ENCOR** 3.2 · guidé | trois routeurs en ligne, chacun dans son système autonome, interfaces adressées, sans routage | processus BGP de chaque AS (`router bgp`), ID de routeur, voisins eBGP (`neighbor … remote-as`), annonce du LAN (`network … mask`) ; pings entre les trois LAN | [`01-ebgp-three-as-solution.pkt`](bgp/01-ebgp-three-as-solution.pkt) · [`01-ebgp-three-as-solution.md`](bgp/01-ebgp-three-as-solution.md) |
+| [`02-dual-homed-company.pka`](bgp/02-dual-homed-company.pka) | **CCNP ENARSI** 1.11 · guidé | une entreprise et ses deux fournisseurs, BGP en place chez eux, OSPF à l'intérieur ; le routeur de bordure n'annonce rien | deux sessions eBGP, annonce du réseau de l'entreprise, route par défaut et route flottante annoncées dans OSPF ; pings entre l'entreprise et Internet | [`02-dual-homed-company-solution.pkt`](bgp/02-dual-homed-company-solution.pkt) · [`02-dual-homed-company-solution.md`](bgp/02-dual-homed-company-solution.md) |
 <!-- /tp:bgp:fr -->
 
 <!-- tp:switch-management:fr -->
@@ -232,9 +247,9 @@ Deux TP : relier par eBGP trois systèmes autonomes en ligne, comme le font les 
 
 Un TP : donner à un commutateur une adresse de gestion, joignable d'un autre réseau, puis ne l'ouvrir à l'administration à distance que par SSH, avec un compte local. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-management-svi-and-ssh.pka`](switch-management/01-management-svi-and-ssh.pka) | un commutateur sans adresse, un routeur et deux PC adressés, dont celui de l'administrateur dans un autre réseau | adresse de gestion (SVI du VLAN 1) et passerelle du commutateur, mots de passe chiffrés, compte local, clé RSA, SSH version 2, lignes vty en SSH seulement ; pings vers le commutateur, du même réseau et d'un autre | [`01-management-svi-and-ssh-solution.pkt`](switch-management/01-management-svi-and-ssh-solution.pkt) · [`01-management-svi-and-ssh-solution.md`](switch-management/01-management-svi-and-ssh-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-management-svi-and-ssh.pka`](switch-management/01-management-svi-and-ssh.pka) | **CCNA** 4.8, 5.3 · guidé | un commutateur sans adresse, un routeur et deux PC adressés, dont celui de l'administrateur dans un autre réseau | adresse de gestion (SVI du VLAN 1) et passerelle du commutateur, mots de passe chiffrés, compte local, clé RSA, SSH version 2, lignes vty en SSH seulement ; pings vers le commutateur, du même réseau et d'un autre | [`01-management-svi-and-ssh-solution.pkt`](switch-management/01-management-svi-and-ssh-solution.pkt) · [`01-management-svi-and-ssh-solution.md`](switch-management/01-management-svi-and-ssh-solution.md) |
 <!-- /tp:switch-management:fr -->
 
 <!-- tp:dhcpv6:fr -->
@@ -242,9 +257,9 @@ Un TP : donner à un commutateur une adresse de gestion, joignable d'un autre r�
 
 Un TP en IPv6 : compléter les annonces d'un routeur par DHCPv6, sans état sur un LAN (serveur DNS et nom de domaine seulement), avec état sur l'autre (adresses comprises). Packet Tracer ne sachant pas évaluer un ping IPv6 dans une activité, Check Results vérifie la configuration du routeur et le serveur DNS reçu par chaque PC ; les consignes font tester les pings à la main. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-stateless-and-stateful-dhcpv6.pka`](dhcpv6/01-stateless-and-stateful-dhcpv6.pka) | un routeur qui route l'IPv6 entre deux LAN, quatre PC en configuration automatique, sans serveur DNS | pools DHCPv6 sans état et avec état (préfixe, serveur DNS, nom de domaine), indicateurs O et M et service DHCPv6 sur les interfaces, serveur DNS reçu par chaque PC ; pas de ping (Packet Tracer n'évalue pas l'IPv6) : à tester à la main | [`01-stateless-and-stateful-dhcpv6-solution.pkt`](dhcpv6/01-stateless-and-stateful-dhcpv6-solution.pkt) · [`01-stateless-and-stateful-dhcpv6-solution.md`](dhcpv6/01-stateless-and-stateful-dhcpv6-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-stateless-and-stateful-dhcpv6.pka`](dhcpv6/01-stateless-and-stateful-dhcpv6.pka) | **CCNP ENARSI** 4.4 · guidé | un routeur qui route l'IPv6 entre deux LAN, quatre PC en configuration automatique, sans serveur DNS | pools DHCPv6 sans état et avec état (préfixe, serveur DNS, nom de domaine), indicateurs O et M et service DHCPv6 sur les interfaces, serveur DNS reçu par chaque PC ; pas de ping (Packet Tracer n'évalue pas l'IPv6) : à tester à la main | [`01-stateless-and-stateful-dhcpv6-solution.pkt`](dhcpv6/01-stateless-and-stateful-dhcpv6-solution.pkt) · [`01-stateless-and-stateful-dhcpv6-solution.md`](dhcpv6/01-stateless-and-stateful-dhcpv6-solution.md) |
 <!-- /tp:dhcpv6:fr -->
 
 <!-- tp:dhcp-snooping:fr -->
@@ -252,9 +267,9 @@ Un TP en IPv6 : compléter les annonces d'un routeur par DHCPv6, sans état sur 
 
 Un TP : un serveur DHCP pirate donne aux postes une fausse passerelle ; le commutateur apprend à n'accepter de réponses DHCP que du port du vrai serveur. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-rogue-dhcp-server.pka`](dhcp-snooping/01-rogue-dhcp-server.pka) | un routeur serveur DHCP, deux PC en DHCP, et un serveur DHCP pirate branché sur le même commutateur, qui annonce une fausse passerelle | DHCP snooping activé sur le VLAN 1, port de confiance vers le routeur, option 82 retirée, limite de débit sur les ports des PC ; pings des PC vers un serveur d'un autre réseau, qui exigent la bonne passerelle | [`01-rogue-dhcp-server-solution.pkt`](dhcp-snooping/01-rogue-dhcp-server-solution.pkt) · [`01-rogue-dhcp-server-solution.md`](dhcp-snooping/01-rogue-dhcp-server-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-rogue-dhcp-server.pka`](dhcp-snooping/01-rogue-dhcp-server.pka) | **CCNA** 5.7 · guidé | un routeur serveur DHCP, deux PC en DHCP, et un serveur DHCP pirate branché sur le même commutateur, qui annonce une fausse passerelle | DHCP snooping activé sur le VLAN 1, port de confiance vers le routeur, option 82 retirée, limite de débit sur les ports des PC ; pings des PC vers un serveur d'un autre réseau, qui exigent la bonne passerelle | [`01-rogue-dhcp-server-solution.pkt`](dhcp-snooping/01-rogue-dhcp-server-solution.pkt) · [`01-rogue-dhcp-server-solution.md`](dhcp-snooping/01-rogue-dhcp-server-solution.md) |
 <!-- /tp:dhcp-snooping:fr -->
 
 <!-- tp:floating-static-route:fr -->
@@ -262,9 +277,9 @@ Un TP : un serveur DHCP pirate donne aux postes une fausse passerelle ; le commu
 
 Un TP : relier deux sites par un lien principal et un lien de secours, avec des routes statiques de distances administratives différentes, puis couper le lien principal et voir le secours prendre le relais. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-backup-link.pka`](floating-static-route/01-backup-link.pka) | deux routeurs reliés par deux liens, interfaces et PC configurés, aucune route | route principale et route flottante (distance 10) de chaque routeur ; pings entre les PC, dans les deux sens | [`01-backup-link-solution.pkt`](floating-static-route/01-backup-link-solution.pkt) · [`01-backup-link-solution.md`](floating-static-route/01-backup-link-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-backup-link.pka`](floating-static-route/01-backup-link.pka) | **CCNA** 3.3 · guidé | deux routeurs reliés par deux liens, interfaces et PC configurés, aucune route | route principale et route flottante (distance 10) de chaque routeur ; pings entre les PC, dans les deux sens | [`01-backup-link-solution.pkt`](floating-static-route/01-backup-link-solution.pkt) · [`01-backup-link-solution.md`](floating-static-route/01-backup-link-solution.md) |
 <!-- /tp:floating-static-route:fr -->
 
 <!-- tp:ppp:fr -->
@@ -272,9 +287,9 @@ Un TP : relier deux sites par un lien principal et un lien de secours, avec des 
 
 Un TP : ouvrir une liaison série entre deux routeurs, encapsulée en PPP, dont chaque extrémité prouve son identité à l'autre par CHAP. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-ppp-with-chap.pka`](ppp/01-ppp-with-chap.pka) | deux routeurs reliés par un câble série, réseaux locaux, PC et routes statiques configurés, liaison série vierge | adresse, horloge, encapsulation PPP, authentification CHAP et compte du voisin de chaque côté de la liaison ; ping d'un site à l'autre | [`01-ppp-with-chap-solution.pkt`](ppp/01-ppp-with-chap-solution.pkt) · [`01-ppp-with-chap-solution.md`](ppp/01-ppp-with-chap-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-ppp-with-chap.pka`](ppp/01-ppp-with-chap.pka) | **Ancien CCNA** · guidé | deux routeurs reliés par un câble série, réseaux locaux, PC et routes statiques configurés, liaison série vierge | adresse, horloge, encapsulation PPP, authentification CHAP et compte du voisin de chaque côté de la liaison ; ping d'un site à l'autre | [`01-ppp-with-chap-solution.pkt`](ppp/01-ppp-with-chap-solution.pkt) · [`01-ppp-with-chap-solution.md`](ppp/01-ppp-with-chap-solution.md) |
 <!-- /tp:ppp:fr -->
 
 <!-- tp:ipsec-vpn:fr -->
@@ -282,10 +297,10 @@ Un TP : ouvrir une liaison série entre deux routeurs, encapsulée en PPP, dont 
 
 Deux TP : relier les réseaux privés de deux sites par un tunnel chiffré, à travers un fournisseur d'accès qui ne les connaît pas ; puis, en défi, faire passer OSPF entre les sites dans un tunnel GRE que chiffre IPsec. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-site-to-site-vpn.pka`](ipsec-vpn/01-site-to-site-vpn.pka) | deux sites derrière un fournisseur d'accès, adresses et routes par défaut configurées, licence de sécurité active ; les réseaux privés ne se joignent pas | politique IKE, clé partagée, transform set, ACL et crypto map des deux routeurs ; pings entre les sites, dans les deux sens, impossibles sans le tunnel | [`01-site-to-site-vpn-solution.pkt`](ipsec-vpn/01-site-to-site-vpn-solution.pkt) · [`01-site-to-site-vpn-solution.md`](ipsec-vpn/01-site-to-site-vpn-solution.md) |
-| [`02-gre-over-ipsec-challenge.pka`](ipsec-vpn/02-gre-over-ipsec-challenge.pka) | niveau défi : les deux mêmes sites, adresses et licence en place, ni tunnel, ni routage, ni chiffrement | tunnel GRE, OSPF à travers le tunnel, IPsec qui chiffre GRE, des deux côtés ; pings entre les sites | [`02-gre-over-ipsec-challenge-solution.pkt`](ipsec-vpn/02-gre-over-ipsec-challenge-solution.pkt) · [`02-gre-over-ipsec-challenge-solution.md`](ipsec-vpn/02-gre-over-ipsec-challenge-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-site-to-site-vpn.pka`](ipsec-vpn/01-site-to-site-vpn.pka) | **CCNP ENCOR** 2.2, CCNA 5.5 · guidé | deux sites derrière un fournisseur d'accès, adresses et routes par défaut configurées, licence de sécurité active ; les réseaux privés ne se joignent pas | politique IKE, clé partagée, transform set, ACL et crypto map des deux routeurs ; pings entre les sites, dans les deux sens, impossibles sans le tunnel | [`01-site-to-site-vpn-solution.pkt`](ipsec-vpn/01-site-to-site-vpn-solution.pkt) · [`01-site-to-site-vpn-solution.md`](ipsec-vpn/01-site-to-site-vpn-solution.md) |
+| [`02-gre-over-ipsec-challenge.pka`](ipsec-vpn/02-gre-over-ipsec-challenge.pka) | **CCNP ENCOR** 2.2 · défi | niveau défi : les deux mêmes sites, adresses et licence en place, ni tunnel, ni routage, ni chiffrement | tunnel GRE, OSPF à travers le tunnel, IPsec qui chiffre GRE, des deux côtés ; pings entre les sites | [`02-gre-over-ipsec-challenge-solution.pkt`](ipsec-vpn/02-gre-over-ipsec-challenge-solution.pkt) · [`02-gre-over-ipsec-challenge-solution.md`](ipsec-vpn/02-gre-over-ipsec-challenge-solution.md) |
 <!-- /tp:ipsec-vpn:fr -->
 
 <!-- tp:aaa:fr -->
@@ -293,9 +308,9 @@ Deux TP : relier les réseaux privés de deux sites par un tunnel chiffré, à t
 
 Un TP : faire vérifier les connexions à un routeur par un serveur RADIUS central, avec un compte local de secours pour le jour où ce serveur ne répond plus. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-radius-login-with-local-fallback.pka`](aaa/01-radius-login-with-local-fallback.pka) | un routeur administrable par SSH mais sans compte, le poste de l'administrateur et un serveur RADIUS déjà réglé | compte local de secours, `aaa new-model`, serveur RADIUS (adresse, port, clé), liste de méthodes `group radius local` ; pings vers le routeur et le serveur | [`01-radius-login-with-local-fallback-solution.pkt`](aaa/01-radius-login-with-local-fallback-solution.pkt) · [`01-radius-login-with-local-fallback-solution.md`](aaa/01-radius-login-with-local-fallback-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-radius-login-with-local-fallback.pka`](aaa/01-radius-login-with-local-fallback.pka) | **CCNP ENCOR** 5.1 · guidé | un routeur administrable par SSH mais sans compte, le poste de l'administrateur et un serveur RADIUS déjà réglé | compte local de secours, `aaa new-model`, serveur RADIUS (adresse, port, clé), liste de méthodes `group radius local` ; pings vers le routeur et le serveur | [`01-radius-login-with-local-fallback-solution.pkt`](aaa/01-radius-login-with-local-fallback-solution.pkt) · [`01-radius-login-with-local-fallback-solution.md`](aaa/01-radius-login-with-local-fallback-solution.md) |
 <!-- /tp:aaa:fr -->
 
 <!-- tp:troubleshooting:fr -->
@@ -303,13 +318,13 @@ Un TP : faire vérifier les connexions à un routeur par un serveur RADIUS centr
 
 Cinq TP d'un autre genre : un réseau déjà configuré, mais en panne, et la description de son état attendu. Trouver quatre erreurs et les corriger, d'abord dans des VLAN et leurs trunks, puis dans OSPF, dans les services d'un routeur (DHCP, ACL et NAT), dans STP et EtherChannel, où la redondance cache les pannes, enfin dans HSRP et EIGRP ; les indices disent où regarder, pas quoi taper. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-vlans-and-trunks.pka`](troubleshooting/01-vlans-and-trunks.pka) | deux commutateurs, un routeur et quatre PC, configurés avec quatre erreurs, une par appareil | les quatre points en panne (VLAN d'un port, VLAN d'un trunk, balise d'une sous-interface, passerelle d'un PC), avec des indices de diagnostic ; pings dans un VLAN et d'un VLAN à l'autre | [`01-vlans-and-trunks-solution.pkt`](troubleshooting/01-vlans-and-trunks-solution.pkt) · [`01-vlans-and-trunks-solution.md`](troubleshooting/01-vlans-and-trunks-solution.md) |
-| [`02-ospf.pka`](troubleshooting/02-ospf.pka) | trois routeurs en ligne, un PC par routeur, OSPF configuré avec quatre erreurs : aucun voisin, aucun ping | les points en panne (interface éteinte, aire, intervalles hello et dead, réseau non annoncé), avec des indices de diagnostic ; un ping par paire de PC | [`02-ospf-solution.pkt`](troubleshooting/02-ospf-solution.pkt) · [`02-ospf-solution.md`](troubleshooting/02-ospf-solution.md) |
-| [`03-dhcp-acl-and-nat.pka`](troubleshooting/03-dhcp-acl-and-nat.pka) | un routeur qui rend trois services (DHCP, filtrage, NAT) à deux PC et un serveur, configuré avec quatre erreurs : les PC n'accèdent à rien | les quatre points en panne (passerelle du pool DHCP, masque générique d'une ACL, réseau à traduire, interface NAT externe), avec des indices de diagnostic ; pings vers le serveur interne et vers Internet | [`03-dhcp-acl-and-nat-solution.pkt`](troubleshooting/03-dhcp-acl-and-nat-solution.pkt) · [`03-dhcp-acl-and-nat-solution.md`](troubleshooting/03-dhcp-acl-and-nat-solution.md) |
-| [`04-stp-and-etherchannel.pka`](troubleshooting/04-stp-and-etherchannel.pka) | trois commutateurs en triangle, configurés avec quatre erreurs, dont une seule se voit | les points en panne (protocole d'agrégation, VLAN d'un trunk, lien resté en mode accès, pont racine), avec des indices de diagnostic ; un ping par VLAN | [`04-stp-and-etherchannel-solution.pkt`](troubleshooting/04-stp-and-etherchannel-solution.pkt) · [`04-stp-and-etherchannel-solution.md`](troubleshooting/04-stp-and-etherchannel-solution.md) |
-| [`05-hsrp-and-eigrp.pka`](troubleshooting/05-hsrp-and-eigrp.pka) | deux routeurs en passerelle redondante et un routeur central, configurés avec quatre erreurs : aucun PC ne joint le serveur | les quatre points en panne (version de HSRP, interface non suivie, interface passive, réseau absent d'EIGRP), avec des indices de diagnostic ; pings vers le serveur | [`05-hsrp-and-eigrp-solution.pkt`](troubleshooting/05-hsrp-and-eigrp-solution.pkt) · [`05-hsrp-and-eigrp-solution.md`](troubleshooting/05-hsrp-and-eigrp-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-vlans-and-trunks.pka`](troubleshooting/01-vlans-and-trunks.pka) | **CCNA** 2.1, 2.2 · dépannage | deux commutateurs, un routeur et quatre PC, configurés avec quatre erreurs, une par appareil | les quatre points en panne (VLAN d'un port, VLAN d'un trunk, balise d'une sous-interface, passerelle d'un PC), avec des indices de diagnostic ; pings dans un VLAN et d'un VLAN à l'autre | [`01-vlans-and-trunks-solution.pkt`](troubleshooting/01-vlans-and-trunks-solution.pkt) · [`01-vlans-and-trunks-solution.md`](troubleshooting/01-vlans-and-trunks-solution.md) |
+| [`02-ospf.pka`](troubleshooting/02-ospf.pka) | **CCNA** 3.4 · dépannage | trois routeurs en ligne, un PC par routeur, OSPF configuré avec quatre erreurs : aucun voisin, aucun ping | les points en panne (interface éteinte, aire, intervalles hello et dead, réseau non annoncé), avec des indices de diagnostic ; un ping par paire de PC | [`02-ospf-solution.pkt`](troubleshooting/02-ospf-solution.pkt) · [`02-ospf-solution.md`](troubleshooting/02-ospf-solution.md) |
+| [`03-dhcp-acl-and-nat.pka`](troubleshooting/03-dhcp-acl-and-nat.pka) | **CCNA** 4.1, 4.3, 5.6 · dépannage | un routeur qui rend trois services (DHCP, filtrage, NAT) à deux PC et un serveur, configuré avec quatre erreurs : les PC n'accèdent à rien | les quatre points en panne (passerelle du pool DHCP, masque générique d'une ACL, réseau à traduire, interface NAT externe), avec des indices de diagnostic ; pings vers le serveur interne et vers Internet | [`03-dhcp-acl-and-nat-solution.pkt`](troubleshooting/03-dhcp-acl-and-nat-solution.pkt) · [`03-dhcp-acl-and-nat-solution.md`](troubleshooting/03-dhcp-acl-and-nat-solution.md) |
+| [`04-stp-and-etherchannel.pka`](troubleshooting/04-stp-and-etherchannel.pka) | **CCNA** 2.4, 2.5, CCNP ENCOR 3.1 · dépannage | trois commutateurs en triangle, configurés avec quatre erreurs, dont une seule se voit | les points en panne (protocole d'agrégation, VLAN d'un trunk, lien resté en mode accès, pont racine), avec des indices de diagnostic ; un ping par VLAN | [`04-stp-and-etherchannel-solution.pkt`](troubleshooting/04-stp-and-etherchannel-solution.pkt) · [`04-stp-and-etherchannel-solution.md`](troubleshooting/04-stp-and-etherchannel-solution.md) |
+| [`05-hsrp-and-eigrp.pka`](troubleshooting/05-hsrp-and-eigrp.pka) | **CCNP ENARSI** 1.9, CCNP ENCOR 3.3 · dépannage | deux routeurs en passerelle redondante et un routeur central, configurés avec quatre erreurs : aucun PC ne joint le serveur | les quatre points en panne (version de HSRP, interface non suivie, interface passive, réseau absent d'EIGRP), avec des indices de diagnostic ; pings vers le serveur | [`05-hsrp-and-eigrp-solution.pkt`](troubleshooting/05-hsrp-and-eigrp-solution.pkt) · [`05-hsrp-and-eigrp-solution.md`](troubleshooting/05-hsrp-and-eigrp-solution.md) |
 <!-- /tp:troubleshooting:fr -->
 
 <!-- tp:small-business:fr -->
@@ -317,9 +332,9 @@ Cinq TP d'un autre genre : un réseau déjà configuré, mais en panne, et la de
 
 Un TP qui rassemble les autres : configurer de bout en bout le réseau d'une petite entreprise, à partir d'un cahier des charges plutôt que d'un pas-à-pas. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-small-business-network.pka`](small-business/01-small-business-network.pka) | appareils câblés et nommés, sans configuration ; fournisseur d'accès et serveurs en service, PC en DHCP | VLAN, trunk, sous-interfaces, deux pools DHCP, OSPF et route par défaut transmise, PAT, ACL étendue ; pings vers Internet et vers le serveur interne, ce dernier refusé aux invités | [`01-small-business-network-solution.pkt`](small-business/01-small-business-network-solution.pkt) · [`01-small-business-network-solution.md`](small-business/01-small-business-network-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-small-business-network.pka`](small-business/01-small-business-network.pka) | **CCNA** 2.1, 3.4, 4.1, 5.6 · synthèse | appareils câblés et nommés, sans configuration ; fournisseur d'accès et serveurs en service, PC en DHCP | VLAN, trunk, sous-interfaces, deux pools DHCP, OSPF et route par défaut transmise, PAT, ACL étendue ; pings vers Internet et vers le serveur interne, ce dernier refusé aux invités | [`01-small-business-network-solution.pkt`](small-business/01-small-business-network-solution.pkt) · [`01-small-business-network-solution.md`](small-business/01-small-business-network-solution.md) |
 <!-- /tp:small-business:fr -->
 
 <!-- tp:zone-based-firewall:fr -->
@@ -327,9 +342,9 @@ Un TP qui rassemble les autres : configurer de bout en bout le réseau d'une pet
 
 Un TP : faire d'un routeur un pare-feu qui suit les connexions. Le réseau interne joint l'extérieur, qui ne peut que lui répondre. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-zone-based-firewall.pka`](zone-based-firewall/01-zone-based-firewall.pka) | un routeur 2911, licence de sécurité active, entre un réseau interne et l'extérieur ; tout passe dans les deux sens | zones, classe de trafic, politique `inspect`, paire de zones et interfaces ; pings réussis de l'intérieur vers l'extérieur, en échec dans l'autre sens | [`01-zone-based-firewall-solution.pkt`](zone-based-firewall/01-zone-based-firewall-solution.pkt) · [`01-zone-based-firewall-solution.md`](zone-based-firewall/01-zone-based-firewall-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-zone-based-firewall.pka`](zone-based-firewall/01-zone-based-firewall.pka) | **Ancien CCNA Security** · guidé | un routeur 2911, licence de sécurité active, entre un réseau interne et l'extérieur ; tout passe dans les deux sens | zones, classe de trafic, politique `inspect`, paire de zones et interfaces ; pings réussis de l'intérieur vers l'extérieur, en échec dans l'autre sens | [`01-zone-based-firewall-solution.pkt`](zone-based-firewall/01-zone-based-firewall-solution.pkt) · [`01-zone-based-firewall-solution.md`](zone-based-firewall/01-zone-based-firewall-solution.md) |
 <!-- /tp:zone-based-firewall:fr -->
 
 <!-- tp:ip-telephony:fr -->
@@ -337,9 +352,9 @@ Un TP : faire d'un routeur un pare-feu qui suit les connexions. Le réseau inter
 
 Un TP : mettre deux téléphones IP en service, dans leur propre VLAN, avec un routeur pour central ; les PC, branchés derrière eux, restent dans le VLAN de données. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-voice-vlan-and-ip-phones.pka`](ip-telephony/01-voice-vlan-and-ip-phones.pka) | un routeur 2811, un commutateur et deux téléphones IP, un PC branché derrière chacun ; VLAN, trunk et passerelles en place, téléphones sans adresse ni numéro | VLAN voix des deux ports, pool DHCP et option 150, central (`telephony-service`) et deux numéros ; pings des PC à travers les téléphones | [`01-voice-vlan-and-ip-phones-solution.pkt`](ip-telephony/01-voice-vlan-and-ip-phones-solution.pkt) · [`01-voice-vlan-and-ip-phones-solution.md`](ip-telephony/01-voice-vlan-and-ip-phones-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-voice-vlan-and-ip-phones.pka`](ip-telephony/01-voice-vlan-and-ip-phones.pka) | **Ancien CCNA Collaboration**, CCNA 2.1 · guidé | un routeur 2811, un commutateur et deux téléphones IP, un PC branché derrière chacun ; VLAN, trunk et passerelles en place, téléphones sans adresse ni numéro | VLAN voix des deux ports, pool DHCP et option 150, central (`telephony-service`) et deux numéros ; pings des PC à travers les téléphones | [`01-voice-vlan-and-ip-phones-solution.pkt`](ip-telephony/01-voice-vlan-and-ip-phones-solution.pkt) · [`01-voice-vlan-and-ip-phones-solution.md`](ip-telephony/01-voice-vlan-and-ip-phones-solution.md) |
 <!-- /tp:ip-telephony:fr -->
 
 <!-- tp:route-redistribution:fr -->
@@ -347,11 +362,11 @@ Un TP : mettre deux téléphones IP en service, dans leur propre VLAN, avec un r
 
 Trois TP, du guidé au défi : faire communiquer des réseaux qui n'utilisent pas le même protocole de routage. RIP et OSPF, pas à pas ; EIGRP, OSPF et une route statique, avec leurs métriques ; puis trois domaines et une sortie vers Internet, où les consignes fixent le but sans donner les commandes. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-rip-and-ospf.pka`](route-redistribution/01-rip-and-ospf.pka) | niveau guidé : un réseau RIP et un réseau OSPF, configurés, reliés par un routeur qui ne parle encore aucun des deux | RIP et OSPF sur le routeur du milieu, `redistribute` dans les deux sens (`subnets`, métrique) ; pings d'un réseau à l'autre | [`01-rip-and-ospf-solution.pkt`](route-redistribution/01-rip-and-ospf-solution.pkt) · [`01-rip-and-ospf-solution.md`](route-redistribution/01-rip-and-ospf-solution.md) |
-| [`02-eigrp-ospf-and-static.pka`](route-redistribution/02-eigrp-ospf-and-static.pka) | niveau intermédiaire : un réseau EIGRP, un réseau OSPF et un routeur sans protocole, autour d'un routeur qui ne redistribue rien | route statique, `redistribute` vers EIGRP (cinq valeurs de métrique) et vers OSPF (types E1 et E2) ; pings entre les trois réseaux | [`02-eigrp-ospf-and-static-solution.pkt`](route-redistribution/02-eigrp-ospf-and-static-solution.pkt) · [`02-eigrp-ospf-and-static-solution.md`](route-redistribution/02-eigrp-ospf-and-static-solution.md) |
-| [`03-three-domains-challenge.pka`](route-redistribution/03-three-domains-challenge.pka) | niveau défi : trois domaines (EIGRP, OSPF, RIP) et une sortie vers Internet ; les deux routeurs du milieu n'ont que leurs adresses | les protocoles et les redistributions des deux routeurs, la route par défaut annoncée partout ; pings d'un bout à l'autre et vers Internet | [`03-three-domains-challenge-solution.pkt`](route-redistribution/03-three-domains-challenge-solution.pkt) · [`03-three-domains-challenge-solution.md`](route-redistribution/03-three-domains-challenge-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-rip-and-ospf.pka`](route-redistribution/01-rip-and-ospf.pka) | **CCNP ENARSI** 1.4 · guidé | niveau guidé : un réseau RIP et un réseau OSPF, configurés, reliés par un routeur qui ne parle encore aucun des deux | RIP et OSPF sur le routeur du milieu, `redistribute` dans les deux sens (`subnets`, métrique) ; pings d'un réseau à l'autre | [`01-rip-and-ospf-solution.pkt`](route-redistribution/01-rip-and-ospf-solution.pkt) · [`01-rip-and-ospf-solution.md`](route-redistribution/01-rip-and-ospf-solution.md) |
+| [`02-eigrp-ospf-and-static.pka`](route-redistribution/02-eigrp-ospf-and-static.pka) | **CCNP ENARSI** 1.4 · guidé | niveau intermédiaire : un réseau EIGRP, un réseau OSPF et un routeur sans protocole, autour d'un routeur qui ne redistribue rien | route statique, `redistribute` vers EIGRP (cinq valeurs de métrique) et vers OSPF (types E1 et E2) ; pings entre les trois réseaux | [`02-eigrp-ospf-and-static-solution.pkt`](route-redistribution/02-eigrp-ospf-and-static-solution.pkt) · [`02-eigrp-ospf-and-static-solution.md`](route-redistribution/02-eigrp-ospf-and-static-solution.md) |
+| [`03-three-domains-challenge.pka`](route-redistribution/03-three-domains-challenge.pka) | **CCNP ENARSI** 1.4 · défi | niveau défi : trois domaines (EIGRP, OSPF, RIP) et une sortie vers Internet ; les deux routeurs du milieu n'ont que leurs adresses | les protocoles et les redistributions des deux routeurs, la route par défaut annoncée partout ; pings d'un bout à l'autre et vers Internet | [`03-three-domains-challenge-solution.pkt`](route-redistribution/03-three-domains-challenge-solution.pkt) · [`03-three-domains-challenge-solution.md`](route-redistribution/03-three-domains-challenge-solution.md) |
 <!-- /tp:route-redistribution:fr -->
 
 <!-- tp:subnetting:fr -->
@@ -359,11 +374,11 @@ Trois TP, du guidé au défi : faire communiquer des réseaux qui n'utilisent pa
 
 Trois TP, du guidé au défi, sur le calcul que redoutent les débutants : couper un réseau en quatre parts égales, pas à pas ; donner à chaque réseau un masque à sa taille (VLSM) ; puis établir seul le plan d'adressage de trois sites. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-four-equal-subnets.pka`](subnetting/01-four-equal-subnets.pka) | niveau guidé : un routeur et trois PC câblés, sans aucune adresse | un /24 coupé en quatre /26 : adresses et masques du routeur et des PC, passerelles ; pings entre les trois parts | [`01-four-equal-subnets-solution.pkt`](subnetting/01-four-equal-subnets-solution.pkt) · [`01-four-equal-subnets-solution.md`](subnetting/01-four-equal-subnets-solution.md) |
-| [`02-vlsm.pka`](subnetting/02-vlsm.pka) | niveau intermédiaire : deux routeurs, trois LAN de tailles très différentes, RIPv2 en place, aucune adresse | un /24 découpé en /25, /26, /27 et /30 : adresses et masques des routeurs et des PC, passerelles ; pings entre les trois LAN | [`02-vlsm-solution.pkt`](subnetting/02-vlsm-solution.pkt) · [`02-vlsm-solution.md`](subnetting/02-vlsm-solution.md) |
-| [`03-address-plan-challenge.pka`](subnetting/03-address-plan-challenge.pka) | niveau défi : trois sites, six réseaux à tailler dans un /22, RIPv2 en place, aucune adresse | le plan complet, du /23 au /30 : adresses et masques de trois routeurs et quatre PC, passerelles ; pings entre les sites | [`03-address-plan-challenge-solution.pkt`](subnetting/03-address-plan-challenge-solution.pkt) · [`03-address-plan-challenge-solution.md`](subnetting/03-address-plan-challenge-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-four-equal-subnets.pka`](subnetting/01-four-equal-subnets.pka) | **CCNA** 1.6 · guidé | niveau guidé : un routeur et trois PC câblés, sans aucune adresse | un /24 coupé en quatre /26 : adresses et masques du routeur et des PC, passerelles ; pings entre les trois parts | [`01-four-equal-subnets-solution.pkt`](subnetting/01-four-equal-subnets-solution.pkt) · [`01-four-equal-subnets-solution.md`](subnetting/01-four-equal-subnets-solution.md) |
+| [`02-vlsm.pka`](subnetting/02-vlsm.pka) | **CCNA** 1.6 · guidé | niveau intermédiaire : deux routeurs, trois LAN de tailles très différentes, RIPv2 en place, aucune adresse | un /24 découpé en /25, /26, /27 et /30 : adresses et masques des routeurs et des PC, passerelles ; pings entre les trois LAN | [`02-vlsm-solution.pkt`](subnetting/02-vlsm-solution.pkt) · [`02-vlsm-solution.md`](subnetting/02-vlsm-solution.md) |
+| [`03-address-plan-challenge.pka`](subnetting/03-address-plan-challenge.pka) | **CCNA** 1.6 · défi | niveau défi : trois sites, six réseaux à tailler dans un /22, RIPv2 en place, aucune adresse | le plan complet, du /23 au /30 : adresses et masques de trois routeurs et quatre PC, passerelles ; pings entre les sites | [`03-address-plan-challenge-solution.pkt`](subnetting/03-address-plan-challenge-solution.pkt) · [`03-address-plan-challenge-solution.md`](subnetting/03-address-plan-challenge-solution.md) |
 <!-- /tp:subnetting:fr -->
 
 <!-- tp:pppoe:fr -->
@@ -371,9 +386,9 @@ Trois TP, du guidé au défi, sur le calcul que redoutent les débutants : coupe
 
 Un TP : ouvrir une session PPPoE vers un fournisseur d'accès, comme derrière un modem ADSL ou fibre, et en recevoir son adresse. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-pppoe-client.pka`](pppoe/01-pppoe-client.pka) | un client et son fournisseur d'accès, déjà configuré ; R1 n'a que son réseau local | interface `Dialer1` (PPP, adresse négociée, MTU, identifiants CHAP), `pppoe-client` sur le port physique, route par défaut ; pings vers Internet, dans les deux sens | [`01-pppoe-client-solution.pkt`](pppoe/01-pppoe-client-solution.pkt) · [`01-pppoe-client-solution.md`](pppoe/01-pppoe-client-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-pppoe-client.pka`](pppoe/01-pppoe-client.pka) | **Ancien CCNA** · guidé | un client et son fournisseur d'accès, déjà configuré ; R1 n'a que son réseau local | interface `Dialer1` (PPP, adresse négociée, MTU, identifiants CHAP), `pppoe-client` sur le port physique, route par défaut ; pings vers Internet, dans les deux sens | [`01-pppoe-client-solution.pkt`](pppoe/01-pppoe-client-solution.pkt) · [`01-pppoe-client-solution.md`](pppoe/01-pppoe-client-solution.md) |
 <!-- /tp:pppoe:fr -->
 
 <!-- tp:tftp-backup:fr -->
@@ -381,9 +396,9 @@ Un TP : ouvrir une session PPPoE vers un fournisseur d'accès, comme derrière u
 
 Un TP sur la vie d'un routeur : sauvegarder sa configuration sur un serveur TFTP, restaurer celle d'un routeur remplacé, et installer une nouvelle version d'IOS. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-backup-restore-upgrade.pka`](tftp-backup/01-backup-restore-upgrade.pka) | un routeur en service jamais sauvegardé, un routeur neuf à la place d'un autre, et un serveur TFTP qui a la configuration de l'ancien | sauvegarde sur le serveur, configuration restaurée, interface rallumée, image d'IOS copiée et choisie au démarrage ; pings vers le réseau rétabli | [`01-backup-restore-upgrade-solution.pkt`](tftp-backup/01-backup-restore-upgrade-solution.pkt) · [`01-backup-restore-upgrade-solution.md`](tftp-backup/01-backup-restore-upgrade-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-backup-restore-upgrade.pka`](tftp-backup/01-backup-restore-upgrade.pka) | **CCNA** 4.9 · guidé | un routeur en service jamais sauvegardé, un routeur neuf à la place d'un autre, et un serveur TFTP qui a la configuration de l'ancien | sauvegarde sur le serveur, configuration restaurée, interface rallumée, image d'IOS copiée et choisie au démarrage ; pings vers le réseau rétabli | [`01-backup-restore-upgrade-solution.pkt`](tftp-backup/01-backup-restore-upgrade-solution.pkt) · [`01-backup-restore-upgrade-solution.md`](tftp-backup/01-backup-restore-upgrade-solution.md) |
 <!-- /tp:tftp-backup:fr -->
 
 <!-- tp:asa-firewall:fr -->
@@ -391,9 +406,9 @@ Un TP sur la vie d'un routeur : sauvegarder sa configuration sur un serveur TFTP
 
 Un TP sur l'appareil dont c'est le métier : un Cisco ASA 5506-X sépare un réseau interne, une DMZ et Internet, et ne laisse entrer que la visite du site Web. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Tout s'y fait en ligne de commande, l'onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-inside-dmz-outside.pka`](asa-firewall/01-inside-dmz-outside.pka) | un ASA 5506-X vierge entre un poste interne, un serveur Web et Internet | trois zones et leurs niveaux, route par défaut, NAT dynamique et statique par objets, liste d'accès, inspection ; pings permis et refusés selon la zone | [`01-inside-dmz-outside-solution.pkt`](asa-firewall/01-inside-dmz-outside-solution.pkt) · [`01-inside-dmz-outside-solution.md`](asa-firewall/01-inside-dmz-outside-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-inside-dmz-outside.pka`](asa-firewall/01-inside-dmz-outside.pka) | **Ancien CCNA Security** · guidé | un ASA 5506-X vierge entre un poste interne, un serveur Web et Internet | trois zones et leurs niveaux, route par défaut, NAT dynamique et statique par objets, liste d'accès, inspection ; pings permis et refusés selon la zone | [`01-inside-dmz-outside-solution.pkt`](asa-firewall/01-inside-dmz-outside-solution.pkt) · [`01-inside-dmz-outside-solution.md`](asa-firewall/01-inside-dmz-outside-solution.md) |
 <!-- /tp:asa-firewall:fr -->
 
 <!-- tp:wifi:fr -->
@@ -401,10 +416,10 @@ Un TP sur l'appareil dont c'est le métier : un Cisco ASA 5506-X sépare un rés
 
 Deux TP : protéger une borne ouverte à tous par WPA2, pas à pas ; puis donner aux invités leur propre réseau sans fil, séparé de celui du personnel par un VLAN et un filtre. Pas d'article sur le site pour ce sujet : les consignes de chaque activité et sa page de solution se suffisent. Bornes et portables se règlent dans leurs fenêtres ; routeur et commutateur, en ligne de commande, leur onglet *Config* étant verrouillé.
 
-| Fichier | Au départ | Vérifié par *Check Results* | Corrigé |
-| :--- | :--- | :--- | :--- |
-| [`01-wpa2-access-point.pka`](wifi/01-wpa2-access-point.pka) | niveau guidé : une borne sans mot de passe, deux portables de l'entreprise et celui d'un inconnu, tous connectés | SSID, WPA2-PSK et clé sur la borne et les deux portables ; pings réussis avec la clé, en échec sans elle | [`01-wpa2-access-point-solution.pkt`](wifi/01-wpa2-access-point-solution.pkt) · [`01-wpa2-access-point-solution.md`](wifi/01-wpa2-access-point-solution.md) |
-| [`02-staff-and-guest-networks.pka`](wifi/02-staff-and-guest-networks.pka) | niveau intermédiaire : deux bornes ouvertes et deux portables ; VLAN, sous-interfaces et DHCP prêts, mais rien ne sépare encore les invités | un VLAN, un SSID et une clé WPA2 par réseau, liste d'accès qui limite les invités à Internet ; pings permis et refusés selon le réseau | [`02-staff-and-guest-networks-solution.pkt`](wifi/02-staff-and-guest-networks-solution.pkt) · [`02-staff-and-guest-networks-solution.md`](wifi/02-staff-and-guest-networks-solution.md) |
+| Fichier | Niveau | Au départ | Vérifié par *Check Results* | Corrigé |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-wpa2-access-point.pka`](wifi/01-wpa2-access-point.pka) | **CCNA** 5.9, 5.10 · guidé | niveau guidé : une borne sans mot de passe, deux portables de l'entreprise et celui d'un inconnu, tous connectés | SSID, WPA2-PSK et clé sur la borne et les deux portables ; pings réussis avec la clé, en échec sans elle | [`01-wpa2-access-point-solution.pkt`](wifi/01-wpa2-access-point-solution.pkt) · [`01-wpa2-access-point-solution.md`](wifi/01-wpa2-access-point-solution.md) |
+| [`02-staff-and-guest-networks.pka`](wifi/02-staff-and-guest-networks.pka) | **CCNA** 2.1, 5.10 · guidé | niveau intermédiaire : deux bornes ouvertes et deux portables ; VLAN, sous-interfaces et DHCP prêts, mais rien ne sépare encore les invités | un VLAN, un SSID et une clé WPA2 par réseau, liste d'accès qui limite les invités à Internet ; pings permis et refusés selon le réseau | [`02-staff-and-guest-networks-solution.pkt`](wifi/02-staff-and-guest-networks-solution.pkt) · [`02-staff-and-guest-networks-solution.md`](wifi/02-staff-and-guest-networks-solution.md) |
 <!-- /tp:wifi:fr -->
 
 ## English
@@ -424,6 +439,21 @@ to type, device by device (`…-solution.md`).
 The files are saved with Packet Tracer 9.0.1 or, for the most recent ones, 9.2.0. A version older than a file's refuses to open
 it: use **Packet Tracer 9.2.0**, which opens them all.
 
+<!-- niveaux:en -->
+### By level
+
+Each lab carries a tag: the Cisco certification it covers a topic of, followed by the number of that topic in the official list ([CCNA 200-301 v1.1](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf), [CCNP ENCOR 350-401 v1.2](https://learningcontent.cisco.com/documents/marketing/exam-topics/350-401-ENCORE-v1.2.pdf), [CCNP ENARSI 300-410 v1.1](https://learningnetwork.cisco.com/s/enarsi-exam-topics)). “Former” marks a protocol that left the current exams but is still in use: CCNA 200-125, CCNA Security 210-260, CCNA Collaboration 210-060. The form follows: *guided* (the commands are given), *challenge* (only the result to achieve), *troubleshooting* (a broken network), *capstone* (a complete network). The classification is the author's and does not commit Cisco.
+
+| Level | Labs |
+| :--- | :--- |
+| **CCNA** (43) | acl [01](acl/01-standard-acl.pka), [02](acl/02-extended-acl.pka), [03](acl/03-named-acls-and-vty.pka) · basic-router-configuration [TP](basic-router-configuration/basic-router-configuration.pka) · dhcp [01](dhcp/01-dhcp-server-on-a-router.pka), [02](dhcp/02-dhcp-relay.pka), [03](dhcp/03-dhcp-for-two-vlans.pka) · dhcp-snooping [01](dhcp-snooping/01-rogue-dhcp-server.pka) · etherchannel [01](etherchannel/01-lacp-etherchannel-trunk.pka), [02](etherchannel/02-layer3-etherchannel.pka) · floating-static-route [01](floating-static-route/01-backup-link.pka) · ipv6 [01](ipv6/01-ipv6-router-two-lans.pka), [03](ipv6/03-static-and-floating-routes.pka) · nat [01](nat/01-pat-overload.pka), [02](nat/02-static-nat-and-pat.pka), [03](nat/03-dynamic-nat-pool.pka) · ntp-syslog [01](ntp-syslog/01-ntp-and-syslog.pka) · ospf [01](ospf/01-single-area-ospf.pka), [02](ospf/02-ospf-default-route.pka) · port-security [01](port-security/01-port-security-sticky.pka) · small-business [01](small-business/01-small-business-network.pka) *capstone* · static-routing [01](static-routing/01-two-routers.pka), [02](static-routing/02-three-routers-in-a-line.pka), [03](static-routing/03-two-sites-backup-link-internet.pka), [04](static-routing/04-four-router-ring-exercise.pka) *challenge* · stp [01](stp/01-root-bridge-and-portfast.pka), [02](stp/02-rapid-pvst-load-sharing.pka), [03](stp/03-bpdu-guard-rogue-switch.pka) · subnetting [01](subnetting/01-four-equal-subnets.pka), [02](subnetting/02-vlsm.pka), [03](subnetting/03-address-plan-challenge.pka) *challenge* · switch-management [01](switch-management/01-management-svi-and-ssh.pka) · tftp-backup [01](tftp-backup/01-backup-restore-upgrade.pka) · troubleshooting [01](troubleshooting/01-vlans-and-trunks.pka) *troubleshooting*, [02](troubleshooting/02-ospf.pka) *troubleshooting*, [03](troubleshooting/03-dhcp-acl-and-nat.pka) *troubleshooting*, [04](troubleshooting/04-stp-and-etherchannel.pka) *troubleshooting* · vlans [01](vlans/01-vlans-on-one-switch.pka), [02](vlans/02-trunk-between-two-switches.pka), [03](vlans/03-inter-vlan-routing.pka), [04](vlans/04-layer3-switch-routing.pka) · wifi [01](wifi/01-wpa2-access-point.pka), [02](wifi/02-staff-and-guest-networks.pka) |
+| **CCNP ENCOR** (10) | aaa [01](aaa/01-radius-login-with-local-fallback.pka) · bgp [01](bgp/01-ebgp-three-as.pka) · gre [01](gre/01-gre-tunnel.pka) · hsrp [01](hsrp/01-hsrp-two-routers.pka), [02](hsrp/02-load-sharing-and-tracking.pka) · ipsec-vpn [01](ipsec-vpn/01-site-to-site-vpn.pka), [02](ipsec-vpn/02-gre-over-ipsec-challenge.pka) *challenge* · ipv6 [02](ipv6/02-ospfv3-three-routers.pka) · ospf [03](ospf/03-multi-area-ospf.pka), [05](ospf/05-multi-area-challenge.pka) *challenge* |
+| **CCNP ENARSI** (12) | bgp [02](bgp/02-dual-homed-company.pka) · dhcpv6 [01](dhcpv6/01-stateless-and-stateful-dhcpv6.pka) · eigrp [01](eigrp/01-eigrp-triangle.pka), [02](eigrp/02-authentication-and-summary.pka) · ipv6 [04](ipv6/04-ripng-and-eigrp.pka), [05](ipv6/05-ipv6-routing-challenge.pka) *challenge* · ospf [04](ospf/04-ospf-authentication.pka), [06](ospf/06-virtual-link-and-stub-area.pka) · route-redistribution [01](route-redistribution/01-rip-and-ospf.pka), [02](route-redistribution/02-eigrp-ospf-and-static.pka), [03](route-redistribution/03-three-domains-challenge.pka) *challenge* · troubleshooting [05](troubleshooting/05-hsrp-and-eigrp.pka) *troubleshooting* |
+| **Former CCNA** (4) | ppp [01](ppp/01-ppp-with-chap.pka) · pppoe [01](pppoe/01-pppoe-client.pka) · rip [01](rip/01-ripv2.pka) · vtp [01](vtp/01-vtp-server-and-clients.pka) |
+| **Former CCNA Security** (2) | asa-firewall [01](asa-firewall/01-inside-dmz-outside.pka) · zone-based-firewall [01](zone-based-firewall/01-zone-based-firewall.pka) |
+| **Former CCNA Collaboration** (1) | ip-telephony [01](ip-telephony/01-voice-vlan-and-ip-phones.pka) |
+<!-- /niveaux:en -->
+
 ### Static routing
 
 Lesson, in French: [Comprendre le routage statique](https://sudo.servebeer.com/blog/reseaux/routage-statique/).
@@ -431,16 +461,16 @@ Cisco 2911 routers, connected with crossover cables, in four diagrams of increas
 the command line: the devices' *Config* tab is locked; the routers are configured in their *CLI* tab, and the PCs keep
 their command prompt for testing.
 
-| File | Diagram | Starting point | Checked by *Check Results* | Solution |
-| :--- | :------ | :------------- | :------------------------- | :------- |
-| [`01-two-routers.pka`](static-routing/01-two-routers.pka) | 1 · two routers | devices cabled, PCs addressed, routers blank | names, interface addresses and routes of R1 and R2; ping from PC1 to PC2 | [`01-two-routers-solution.pkt`](static-routing/01-two-routers-solution.pkt) · [`01-two-routers-solution.md`](static-routing/01-two-routers-solution.md) |
-| [`02-three-routers-in-a-line.pka`](static-routing/02-three-routers-in-a-line.pka) | 2 · three routers in a line | diagram 1 completed, R3 and PC3 connected, PC3 addressed | R1's default route, R2's third interface and route, R3's configuration; pings between the three PCs | [`02-three-routers-in-a-line-solution.pkt`](static-routing/02-three-routers-in-a-line-solution.pkt) · [`02-three-routers-in-a-line-solution.md`](static-routing/02-three-routers-in-a-line-solution.md) |
-| [`03-two-sites-backup-link-internet.pka`](static-routing/03-two-sites-backup-link-internet.pka) | 3 · two sites, a backup link and the Internet | devices cabled, PCs addressed, routers blank | names, addresses and routes of the four routers, including the summary route, the route to Null0 and the floating routes; pings between the PCs and to the ISP (FAI) | [`03-two-sites-backup-link-internet-solution.pkt`](static-routing/03-two-sites-backup-link-internet-solution.pkt) · [`03-two-sites-backup-link-internet-solution.md`](static-routing/03-two-sites-backup-link-internet-solution.md) |
-| [`04-four-router-ring-exercise.pka`](static-routing/04-four-router-ring-exercise.pka) | 4 · exercise, four routers in a ring | topology built, interfaces configured | the routes that have a single right answer; six pings, between the PCs and to the ISP (FAI) | [`04-four-router-ring-exercise-solution.pkt`](static-routing/04-four-router-ring-exercise-solution.pkt) · [`04-four-router-ring-exercise-solution.md`](static-routing/04-four-router-ring-exercise-solution.md) |
+| File | Level | Diagram | Starting point | Checked by *Check Results* | Solution |
+| :--- | :---- | :------ | :------------- | :------------------------- | :------- |
+| [`01-two-routers.pka`](static-routing/01-two-routers.pka) | **CCNA** 3.3 · guided | 1 · two routers | devices cabled, PCs addressed, routers blank | names, interface addresses and routes of R1 and R2; ping from PC1 to PC2 | [`01-two-routers-solution.pkt`](static-routing/01-two-routers-solution.pkt) · [`01-two-routers-solution.md`](static-routing/01-two-routers-solution.md) |
+| [`02-three-routers-in-a-line.pka`](static-routing/02-three-routers-in-a-line.pka) | **CCNA** 3.3 · guided | 2 · three routers in a line | diagram 1 completed, R3 and PC3 connected, PC3 addressed | R1's default route, R2's third interface and route, R3's configuration; pings between the three PCs | [`02-three-routers-in-a-line-solution.pkt`](static-routing/02-three-routers-in-a-line-solution.pkt) · [`02-three-routers-in-a-line-solution.md`](static-routing/02-three-routers-in-a-line-solution.md) |
+| [`03-two-sites-backup-link-internet.pka`](static-routing/03-two-sites-backup-link-internet.pka) | **CCNA** 3.3 · guided | 3 · two sites, a backup link and the Internet | devices cabled, PCs addressed, routers blank | names, addresses and routes of the four routers, including the summary route, the route to Null0 and the floating routes; pings between the PCs and to the ISP (FAI) | [`03-two-sites-backup-link-internet-solution.pkt`](static-routing/03-two-sites-backup-link-internet-solution.pkt) · [`03-two-sites-backup-link-internet-solution.md`](static-routing/03-two-sites-backup-link-internet-solution.md) |
+| [`04-four-router-ring-exercise.pka`](static-routing/04-four-router-ring-exercise.pka) | **CCNA** 3.3 · challenge | 4 · exercise, four routers in a ring | topology built, interfaces configured | the routes that have a single right answer; six pings, between the PCs and to the ISP (FAI) | [`04-four-router-ring-exercise-solution.pkt`](static-routing/04-four-router-ring-exercise-solution.pkt) · [`04-four-router-ring-exercise-solution.md`](static-routing/04-four-router-ring-exercise-solution.md) |
 
 ### Basic router configuration
 
-Lesson, in French: [Configurer un routeur Cisco](https://sudo.servebeer.com/blog/reseaux/configuration-de-base-routeur/).
+Lesson, in French: [Configurer un routeur Cisco](https://sudo.servebeer.com/blog/reseaux/configuration-de-base-routeur/). Level: **CCNA** 1.6, 4.8, 5.3 · guided.
 
 | File | Content |
 | :--- | :------ |
@@ -453,12 +483,12 @@ Lesson, in French: [Configurer un routeur Cisco](https://sudo.servebeer.com/blog
 
 Four labs of increasing difficulty: split hosts into VLANs on one switch, extend the VLANs from one switch to another over a trunk, route between the VLANs with a router (router-on-a-stick), then with a layer 3 switch and its SVIs. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-vlans-on-one-switch.pka`](vlans/01-vlans-on-one-switch.pka) | a blank switch, four PCs in the same network | name, VLANs 10 and 20 with their names, access ports; pings: successful within a VLAN, failing between VLANs | [`01-vlans-on-one-switch-solution.pkt`](vlans/01-vlans-on-one-switch-solution.pkt) · [`01-vlans-on-one-switch-solution.md`](vlans/01-vlans-on-one-switch-solution.md) |
-| [`02-trunk-between-two-switches.pka`](vlans/02-trunk-between-two-switches.pka) | two blank switches, two PCs on each | VLANs, access ports and trunk (native VLAN 99, allowed VLANs) on both switches; pings from one switch to the other in each VLAN | [`02-trunk-between-two-switches-solution.pkt`](vlans/02-trunk-between-two-switches-solution.pkt) · [`02-trunk-between-two-switches-solution.md`](vlans/02-trunk-between-two-switches-solution.md) |
-| [`03-inter-vlan-routing.pka`](vlans/03-inter-vlan-routing.pka) | VLANs in place on the switch, blank router | the switch's trunk, the router's 802.1Q subinterfaces; ping from one VLAN to the other | [`03-inter-vlan-routing-solution.pkt`](vlans/03-inter-vlan-routing-solution.pkt) · [`03-inter-vlan-routing-solution.md`](vlans/03-inter-vlan-routing-solution.md) |
-| [`04-layer3-switch-routing.pka`](vlans/04-layer3-switch-routing.pka) | a layer 3 switch, VLANs in place, no routing | `ip routing`, one addressed SVI per VLAN; pings between the three VLANs | [`04-layer3-switch-routing-solution.pkt`](vlans/04-layer3-switch-routing-solution.pkt) · [`04-layer3-switch-routing-solution.md`](vlans/04-layer3-switch-routing-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-vlans-on-one-switch.pka`](vlans/01-vlans-on-one-switch.pka) | **CCNA** 2.1 · guided | a blank switch, four PCs in the same network | name, VLANs 10 and 20 with their names, access ports; pings: successful within a VLAN, failing between VLANs | [`01-vlans-on-one-switch-solution.pkt`](vlans/01-vlans-on-one-switch-solution.pkt) · [`01-vlans-on-one-switch-solution.md`](vlans/01-vlans-on-one-switch-solution.md) |
+| [`02-trunk-between-two-switches.pka`](vlans/02-trunk-between-two-switches.pka) | **CCNA** 2.1, 2.2 · guided | two blank switches, two PCs on each | VLANs, access ports and trunk (native VLAN 99, allowed VLANs) on both switches; pings from one switch to the other in each VLAN | [`02-trunk-between-two-switches-solution.pkt`](vlans/02-trunk-between-two-switches-solution.pkt) · [`02-trunk-between-two-switches-solution.md`](vlans/02-trunk-between-two-switches-solution.md) |
+| [`03-inter-vlan-routing.pka`](vlans/03-inter-vlan-routing.pka) | **CCNA** 2.1 · guided | VLANs in place on the switch, blank router | the switch's trunk, the router's 802.1Q subinterfaces; ping from one VLAN to the other | [`03-inter-vlan-routing-solution.pkt`](vlans/03-inter-vlan-routing-solution.pkt) · [`03-inter-vlan-routing-solution.md`](vlans/03-inter-vlan-routing-solution.md) |
+| [`04-layer3-switch-routing.pka`](vlans/04-layer3-switch-routing.pka) | **CCNA** 2.1 · guided | a layer 3 switch, VLANs in place, no routing | `ip routing`, one addressed SVI per VLAN; pings between the three VLANs | [`04-layer3-switch-routing-solution.pkt`](vlans/04-layer3-switch-routing-solution.pkt) · [`04-layer3-switch-routing-solution.md`](vlans/04-layer3-switch-routing-solution.md) |
 <!-- /tp:vlans:en -->
 
 <!-- tp:ospf:en -->
@@ -466,14 +496,14 @@ Four labs of increasing difficulty: split hosts into VLANs on one switch, extend
 
 Six labs: make a three-router network learn its routes with single-area OSPF, use OSPF to advertise the default route of an edge router to the Internet, split the network into two areas joined by an area border router, then use MD5 authentication to shut out a rogue router that hijacks traffic; a challenge: areas, summary and path selection, from a list of requirements; finally, attach an isolated area with a virtual link and leave it a single route. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-single-area-ospf.pka`](ospf/01-single-area-ospf.pka) | three routers in a line, interfaces addressed, no routing | router IDs, `network` commands (wildcard mask, area 0), passive interfaces; pings between the three LANs | [`01-single-area-ospf-solution.pkt`](ospf/01-single-area-ospf-solution.pkt) · [`01-single-area-ospf-solution.md`](ospf/01-single-area-ospf-solution.md) |
-| [`02-ospf-default-route.pka`](ospf/02-ospf-default-route.pka) | two company routers and a service provider router, interfaces addressed | OSPF on both routers, default static route, `default-information originate`; pings between the LANs and to the server | [`02-ospf-default-route-solution.pkt`](ospf/02-ospf-default-route-solution.pkt) · [`02-ospf-default-route-solution.md`](ospf/02-ospf-default-route-solution.md) |
-| [`03-multi-area-ospf.pka`](ospf/03-multi-area-ospf.pka) | the three routers of lab 1, interfaces addressed, no routing | router IDs, `network` commands in area 1 or 0, passive interfaces; pings between the areas | [`03-multi-area-ospf-solution.pkt`](ospf/03-multi-area-ospf-solution.pkt) · [`03-multi-area-ospf-solution.md`](ospf/03-multi-area-ospf-solution.md) |
-| [`04-ospf-authentication.pka`](ospf/04-ospf-authentication.pka) | three OSPF neighbors on the same switch, and a fourth, rogue router that hijacks a server's traffic with a false route | MD5 key and authentication on the three legitimate routers' interface; pings to the server, impossible as long as the rogue router is accepted | [`04-ospf-authentication-solution.pkt`](ospf/04-ospf-authentication-solution.pkt) · [`04-ospf-authentication-solution.md`](ospf/04-ospf-authentication-solution.md) |
-| [`05-multi-area-challenge.pka`](ospf/05-multi-area-challenge.pka) | challenge level: three routers in a triangle, addresses in place, no routing | three areas, area summary, reference bandwidth, cost of a link and passive interfaces; pings between the PCs, over the chosen path | [`05-multi-area-challenge-solution.pkt`](ospf/05-multi-area-challenge-solution.pkt) · [`05-multi-area-challenge-solution.md`](ospf/05-multi-area-challenge-solution.md) |
-| [`06-virtual-link-and-stub-area.pka`](ospf/06-virtual-link-and-stub-area.pka) | advanced level: four OSPF routers, three areas and a partner; the last area does not touch area 0 and has no route | virtual link on both sides, totally stubby area; pings to the isolated area and from it to the partner | [`06-virtual-link-and-stub-area-solution.pkt`](ospf/06-virtual-link-and-stub-area-solution.pkt) · [`06-virtual-link-and-stub-area-solution.md`](ospf/06-virtual-link-and-stub-area-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-single-area-ospf.pka`](ospf/01-single-area-ospf.pka) | **CCNA** 3.4 · guided | three routers in a line, interfaces addressed, no routing | router IDs, `network` commands (wildcard mask, area 0), passive interfaces; pings between the three LANs | [`01-single-area-ospf-solution.pkt`](ospf/01-single-area-ospf-solution.pkt) · [`01-single-area-ospf-solution.md`](ospf/01-single-area-ospf-solution.md) |
+| [`02-ospf-default-route.pka`](ospf/02-ospf-default-route.pka) | **CCNA** 3.3, 3.4 · guided | two company routers and a service provider router, interfaces addressed | OSPF on both routers, default static route, `default-information originate`; pings between the LANs and to the server | [`02-ospf-default-route-solution.pkt`](ospf/02-ospf-default-route-solution.pkt) · [`02-ospf-default-route-solution.md`](ospf/02-ospf-default-route-solution.md) |
+| [`03-multi-area-ospf.pka`](ospf/03-multi-area-ospf.pka) | **CCNP ENCOR** 3.2 · guided | the three routers of lab 1, interfaces addressed, no routing | router IDs, `network` commands in area 1 or 0, passive interfaces; pings between the areas | [`03-multi-area-ospf-solution.pkt`](ospf/03-multi-area-ospf-solution.pkt) · [`03-multi-area-ospf-solution.md`](ospf/03-multi-area-ospf-solution.md) |
+| [`04-ospf-authentication.pka`](ospf/04-ospf-authentication.pka) | **CCNP ENARSI** 1.10 · guided | three OSPF neighbors on the same switch, and a fourth, rogue router that hijacks a server's traffic with a false route | MD5 key and authentication on the three legitimate routers' interface; pings to the server, impossible as long as the rogue router is accepted | [`04-ospf-authentication-solution.pkt`](ospf/04-ospf-authentication-solution.pkt) · [`04-ospf-authentication-solution.md`](ospf/04-ospf-authentication-solution.md) |
+| [`05-multi-area-challenge.pka`](ospf/05-multi-area-challenge.pka) | **CCNP ENCOR** 3.2 · challenge | challenge level: three routers in a triangle, addresses in place, no routing | three areas, area summary, reference bandwidth, cost of a link and passive interfaces; pings between the PCs, over the chosen path | [`05-multi-area-challenge-solution.pkt`](ospf/05-multi-area-challenge-solution.pkt) · [`05-multi-area-challenge-solution.md`](ospf/05-multi-area-challenge-solution.md) |
+| [`06-virtual-link-and-stub-area.pka`](ospf/06-virtual-link-and-stub-area.pka) | **CCNP ENARSI** 1.10 · guided | advanced level: four OSPF routers, three areas and a partner; the last area does not touch area 0 and has no route | virtual link on both sides, totally stubby area; pings to the isolated area and from it to the partner | [`06-virtual-link-and-stub-area-solution.pkt`](ospf/06-virtual-link-and-stub-area-solution.pkt) · [`06-virtual-link-and-stub-area-solution.md`](ospf/06-virtual-link-and-stub-area-solution.md) |
 <!-- /tp:ospf:en -->
 
 <!-- tp:dhcp:en -->
@@ -481,11 +511,11 @@ Six labs: make a three-router network learn its routes with single-area OSPF, us
 
 Three labs: make a router the DHCP server of its local network, have a router relay DHCP requests to a server located in another network, then serve two VLANs from the same router, with one pool per VLAN. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-dhcp-server-on-a-router.pka`](dhcp/01-dhcp-server-on-a-router.pka) | an addressed router, two PCs set to DHCP, a server | excluded addresses, pool (network, default gateway, DNS server); pings from the PCs, addressed by DHCP, to the server | [`01-dhcp-server-on-a-router-solution.pkt`](dhcp/01-dhcp-server-on-a-router-solution.pkt) · [`01-dhcp-server-on-a-router-solution.md`](dhcp/01-dhcp-server-on-a-router-solution.md) |
-| [`02-dhcp-relay.pka`](dhcp/02-dhcp-relay.pka) | two addressed and routed routers, two PCs set to DHCP behind R1 | pool on R2, `ip helper-address` on R1; pings from the PCs, addressed through the relay, to the server | [`02-dhcp-relay-solution.pkt`](dhcp/02-dhcp-relay-solution.pkt) · [`02-dhcp-relay-solution.md`](dhcp/02-dhcp-relay-solution.md) |
-| [`03-dhcp-for-two-vlans.pka`](dhcp/03-dhcp-for-two-vlans.pka) | two VLANs routed by a single router (router-on-a-stick), four PCs set to DHCP, two per VLAN | excluded addresses and pool (network, default gateway, DNS server) of each VLAN; pings between the PCs, addressed by DHCP, from one VLAN to the other and within one VLAN | [`03-dhcp-for-two-vlans-solution.pkt`](dhcp/03-dhcp-for-two-vlans-solution.pkt) · [`03-dhcp-for-two-vlans-solution.md`](dhcp/03-dhcp-for-two-vlans-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-dhcp-server-on-a-router.pka`](dhcp/01-dhcp-server-on-a-router.pka) | **CCNA** 4.3 · guided | an addressed router, two PCs set to DHCP, a server | excluded addresses, pool (network, default gateway, DNS server); pings from the PCs, addressed by DHCP, to the server | [`01-dhcp-server-on-a-router-solution.pkt`](dhcp/01-dhcp-server-on-a-router-solution.pkt) · [`01-dhcp-server-on-a-router-solution.md`](dhcp/01-dhcp-server-on-a-router-solution.md) |
+| [`02-dhcp-relay.pka`](dhcp/02-dhcp-relay.pka) | **CCNA** 4.6 · guided | two addressed and routed routers, two PCs set to DHCP behind R1 | pool on R2, `ip helper-address` on R1; pings from the PCs, addressed through the relay, to the server | [`02-dhcp-relay-solution.pkt`](dhcp/02-dhcp-relay-solution.pkt) · [`02-dhcp-relay-solution.md`](dhcp/02-dhcp-relay-solution.md) |
+| [`03-dhcp-for-two-vlans.pka`](dhcp/03-dhcp-for-two-vlans.pka) | **CCNA** 2.1, 4.3 · guided | two VLANs routed by a single router (router-on-a-stick), four PCs set to DHCP, two per VLAN | excluded addresses and pool (network, default gateway, DNS server) of each VLAN; pings between the PCs, addressed by DHCP, from one VLAN to the other and within one VLAN | [`03-dhcp-for-two-vlans-solution.pkt`](dhcp/03-dhcp-for-two-vlans-solution.pkt) · [`03-dhcp-for-two-vlans-solution.md`](dhcp/03-dhcp-for-two-vlans-solution.md) |
 <!-- /tp:dhcp:en -->
 
 <!-- tp:nat:en -->
@@ -493,11 +523,11 @@ Three labs: make a router the DHCP server of its local network, have a router re
 
 Three network address translation labs on an edge router to the Internet: a whole LAN behind a single public address (PAT); a server published at a fixed public address (static NAT), alongside PAT for the other hosts; hosts that each borrow an address from a pool of public addresses (dynamic NAT). No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-pat-overload.pka`](nat/01-pat-overload.pka) | a company router and a service provider router, interfaces addressed, default route | access list, `ip nat inside` / `outside`, `overload` rule; pings from the LAN to the Internet (successful) and from the Internet to the LAN (failing) | [`01-pat-overload-solution.pkt`](nat/01-pat-overload-solution.pkt) · [`01-pat-overload-solution.md`](nat/01-pat-overload-solution.md) |
-| [`02-static-nat-and-pat.pka`](nat/02-static-nat-and-pat.pka) | a web server and a host in private addresses, a client on the Internet; interfaces addressed | the server's static translation, PAT for the LAN; pings to the Internet (successful) and to a private address (failing) | [`02-static-nat-and-pat-solution.pkt`](nat/02-static-nat-and-pat-solution.pkt) · [`02-static-nat-and-pat-solution.md`](nat/02-static-nat-and-pat-solution.md) |
-| [`03-dynamic-nat-pool.pka`](nat/03-dynamic-nat-pool.pka) | the first lab's topology; the service provider routes a 16-address public block (/28) to R1 | public address pool (`ip nat pool`), access list, `ip nat inside` / `outside`, `pool` rule; pings from the LAN to the Internet (successful) and from the Internet to the LAN (failing) | [`03-dynamic-nat-pool-solution.pkt`](nat/03-dynamic-nat-pool-solution.pkt) · [`03-dynamic-nat-pool-solution.md`](nat/03-dynamic-nat-pool-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-pat-overload.pka`](nat/01-pat-overload.pka) | **CCNA** 4.1, CCNP ENCOR 3.3 · guided | a company router and a service provider router, interfaces addressed, default route | access list, `ip nat inside` / `outside`, `overload` rule; pings from the LAN to the Internet (successful) and from the Internet to the LAN (failing) | [`01-pat-overload-solution.pkt`](nat/01-pat-overload-solution.pkt) · [`01-pat-overload-solution.md`](nat/01-pat-overload-solution.md) |
+| [`02-static-nat-and-pat.pka`](nat/02-static-nat-and-pat.pka) | **CCNA** 4.1 · guided | a web server and a host in private addresses, a client on the Internet; interfaces addressed | the server's static translation, PAT for the LAN; pings to the Internet (successful) and to a private address (failing) | [`02-static-nat-and-pat-solution.pkt`](nat/02-static-nat-and-pat-solution.pkt) · [`02-static-nat-and-pat-solution.md`](nat/02-static-nat-and-pat-solution.md) |
+| [`03-dynamic-nat-pool.pka`](nat/03-dynamic-nat-pool.pka) | **CCNA** 4.1 · guided | the first lab's topology; the service provider routes a 16-address public block (/28) to R1 | public address pool (`ip nat pool`), access list, `ip nat inside` / `outside`, `pool` rule; pings from the LAN to the Internet (successful) and from the Internet to the LAN (failing) | [`03-dynamic-nat-pool-solution.pkt`](nat/03-dynamic-nat-pool-solution.pkt) · [`03-dynamic-nat-pool-solution.md`](nat/03-dynamic-nat-pool-solution.md) |
 <!-- /tp:nat:en -->
 
 <!-- tp:acl:en -->
@@ -505,11 +535,11 @@ Three network address translation labs on an edge router to the Internet: a whol
 
 Three access control list labs on a router connecting administrators, guests and servers: a standard list, which filters on the source, placed near the destination; an extended list, which filters on protocol, source, destination and port, placed near the source; and finally named lists, one of which reserves remote access to the router for the administrators. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-standard-acl.pka`](acl/01-standard-acl.pka) | a router, three addressed networks (administrators, guests, servers) | standard list 10 (deny, then `permit any`), applied outbound towards the servers; permitted and denied pings | [`01-standard-acl-solution.pkt`](acl/01-standard-acl-solution.pkt) · [`01-standard-acl-solution.md`](acl/01-standard-acl-solution.md) |
-| [`02-extended-acl.pka`](acl/02-extended-acl.pka) | the same topology, two servers on the server network | extended list 100 (web and ping to one server, the rest of the network denied, `permit ip any any`), inbound on the guest side; permitted and denied pings | [`02-extended-acl-solution.pkt`](acl/02-extended-acl-solution.pkt) · [`02-extended-acl-solution.md`](acl/02-extended-acl-solution.md) |
-| [`03-named-acls-and-vty.pka`](acl/03-named-acls-and-vty.pka) | the same topology; Telnet already open on R1 (vty line password, `enable secret`) | named extended list GUEST-FILTER (one server denied, `permit ip any any`), inbound on the guest side; named standard list VTY-ADMIN on the vty lines (`access-class`); permitted and denied pings | [`03-named-acls-and-vty-solution.pkt`](acl/03-named-acls-and-vty-solution.pkt) · [`03-named-acls-and-vty-solution.md`](acl/03-named-acls-and-vty-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-standard-acl.pka`](acl/01-standard-acl.pka) | **CCNA** 5.6 · guided | a router, three addressed networks (administrators, guests, servers) | standard list 10 (deny, then `permit any`), applied outbound towards the servers; permitted and denied pings | [`01-standard-acl-solution.pkt`](acl/01-standard-acl-solution.pkt) · [`01-standard-acl-solution.md`](acl/01-standard-acl-solution.md) |
+| [`02-extended-acl.pka`](acl/02-extended-acl.pka) | **CCNA** 5.6 · guided | the same topology, two servers on the server network | extended list 100 (web and ping to one server, the rest of the network denied, `permit ip any any`), inbound on the guest side; permitted and denied pings | [`02-extended-acl-solution.pkt`](acl/02-extended-acl-solution.pkt) · [`02-extended-acl-solution.md`](acl/02-extended-acl-solution.md) |
+| [`03-named-acls-and-vty.pka`](acl/03-named-acls-and-vty.pka) | **CCNA** 5.6 · guided | the same topology; Telnet already open on R1 (vty line password, `enable secret`) | named extended list GUEST-FILTER (one server denied, `permit ip any any`), inbound on the guest side; named standard list VTY-ADMIN on the vty lines (`access-class`); permitted and denied pings | [`03-named-acls-and-vty-solution.pkt`](acl/03-named-acls-and-vty-solution.pkt) · [`03-named-acls-and-vty-solution.md`](acl/03-named-acls-and-vty-solution.md) |
 <!-- /tp:acl:en -->
 
 <!-- tp:rip:en -->
@@ -517,9 +547,9 @@ Three access control list labs on a router connecting administrators, guests and
 
 One lab: make a three-router network learn its routes with RIP version 2, the simplest distance-vector routing protocol. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-ripv2.pka`](rip/01-ripv2.pka) | three routers in a line, interfaces addressed, no routing | `version 2`, `no auto-summary`, classful `network` commands, passive interfaces; pings between the three LANs | [`01-ripv2-solution.pkt`](rip/01-ripv2-solution.pkt) · [`01-ripv2-solution.md`](rip/01-ripv2-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-ripv2.pka`](rip/01-ripv2.pka) | **Former CCNA** · guided | three routers in a line, interfaces addressed, no routing | `version 2`, `no auto-summary`, classful `network` commands, passive interfaces; pings between the three LANs | [`01-ripv2-solution.pkt`](rip/01-ripv2-solution.pkt) · [`01-ripv2-solution.md`](rip/01-ripv2-solution.md) |
 <!-- /tp:rip:en -->
 
 <!-- tp:eigrp:en -->
@@ -527,10 +557,10 @@ One lab: make a three-router network learn its routes with RIP version 2, the si
 
 Two labs: make three routers connected in a triangle, where each network can be reached over two paths, learn their routes with EIGRP; then authenticate neighbors with MD5 and summarize four routes into one. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-eigrp-triangle.pka`](eigrp/01-eigrp-triangle.pka) | three routers in a triangle, interfaces addressed, no routing | autonomous system 10, router IDs, `network` commands with wildcard masks, passive interfaces; pings between the three LANs | [`01-eigrp-triangle-solution.pkt`](eigrp/01-eigrp-triangle-solution.pkt) · [`01-eigrp-triangle-solution.md`](eigrp/01-eigrp-triangle-solution.md) |
-| [`02-authentication-and-summary.pka`](eigrp/02-authentication-and-summary.pka) | three routers in a line, EIGRP in place: no authentication, and four routes where one would do | key chain and MD5 authentication on both sides of a link, /22 summary route; pings from end to end | [`02-authentication-and-summary-solution.pkt`](eigrp/02-authentication-and-summary-solution.pkt) · [`02-authentication-and-summary-solution.md`](eigrp/02-authentication-and-summary-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-eigrp-triangle.pka`](eigrp/01-eigrp-triangle.pka) | **CCNP ENARSI** 1.9 · guided | three routers in a triangle, interfaces addressed, no routing | autonomous system 10, router IDs, `network` commands with wildcard masks, passive interfaces; pings between the three LANs | [`01-eigrp-triangle-solution.pkt`](eigrp/01-eigrp-triangle-solution.pkt) · [`01-eigrp-triangle-solution.md`](eigrp/01-eigrp-triangle-solution.md) |
+| [`02-authentication-and-summary.pka`](eigrp/02-authentication-and-summary.pka) | **CCNP ENARSI** 1.5, 1.9 · guided | three routers in a line, EIGRP in place: no authentication, and four routes where one would do | key chain and MD5 authentication on both sides of a link, /22 summary route; pings from end to end | [`02-authentication-and-summary-solution.pkt`](eigrp/02-authentication-and-summary-solution.pkt) · [`02-authentication-and-summary-solution.md`](eigrp/02-authentication-and-summary-solution.md) |
 <!-- /tp:eigrp:en -->
 
 <!-- tp:hsrp:en -->
@@ -538,10 +568,10 @@ Two labs: make three routers connected in a triangle, where each network can be 
 
 Two first-hop redundancy labs: with HSRP, two routers share the PCs' gateway address, one active, the other on standby, ready to take over; then both work at once, with two groups, and each one gives way if its way out fails. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-hsrp-two-routers.pka`](hsrp/01-hsrp-two-routers.pka) | two routers on the LAN, a third one towards a server; interfaces addressed, static routes, the PCs' gateway not assigned yet | HSRP group 1: virtual address on R1 and R2, priority 110 and `preempt` on R1; pings from the PCs to the server | [`01-hsrp-two-routers-solution.pkt`](hsrp/01-hsrp-two-routers-solution.pkt) · [`01-hsrp-two-routers-solution.md`](hsrp/01-hsrp-two-routers-solution.md) |
-| [`02-load-sharing-and-tracking.pka`](hsrp/02-load-sharing-and-tracking.pka) | two routers to a server, OSPF routing in place; the PCs' virtual gateways are still to be created | two crossed HSRP groups, priorities, preemption and tracking of the outgoing interface; pings from both PCs to the server | [`02-load-sharing-and-tracking-solution.pkt`](hsrp/02-load-sharing-and-tracking-solution.pkt) · [`02-load-sharing-and-tracking-solution.md`](hsrp/02-load-sharing-and-tracking-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-hsrp-two-routers.pka`](hsrp/01-hsrp-two-routers.pka) | **CCNP ENCOR** 3.3, CCNA 3.5 · guided | two routers on the LAN, a third one towards a server; interfaces addressed, static routes, the PCs' gateway not assigned yet | HSRP group 1: virtual address on R1 and R2, priority 110 and `preempt` on R1; pings from the PCs to the server | [`01-hsrp-two-routers-solution.pkt`](hsrp/01-hsrp-two-routers-solution.pkt) · [`01-hsrp-two-routers-solution.md`](hsrp/01-hsrp-two-routers-solution.md) |
+| [`02-load-sharing-and-tracking.pka`](hsrp/02-load-sharing-and-tracking.pka) | **CCNP ENCOR** 3.3 · guided | two routers to a server, OSPF routing in place; the PCs' virtual gateways are still to be created | two crossed HSRP groups, priorities, preemption and tracking of the outgoing interface; pings from both PCs to the server | [`02-load-sharing-and-tracking-solution.pkt`](hsrp/02-load-sharing-and-tracking-solution.pkt) · [`02-load-sharing-and-tracking-solution.md`](hsrp/02-load-sharing-and-tracking-solution.md) |
 <!-- /tp:hsrp:en -->
 
 <!-- tp:etherchannel:en -->
@@ -549,10 +579,10 @@ Two first-hop redundancy labs: with HSRP, two routers share the PCs' gateway add
 
 Two labs: bundle the two cables between two switches into a single logical link with LACP, configured as a trunk, which STP no longer blocks and which has the bandwidth of both; then, between two Layer 3 switches, turn this link into a routed link that holds an IP address. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-lacp-etherchannel-trunk.pka`](etherchannel/01-lacp-etherchannel-trunk.pka) | two switches connected by two cables, VLANs 10 and 20 and access ports in place, links between the switches not configured | group 1 with LACP (`channel-group 1 mode active`) on both links, trunk on `Port-channel1`, on both switches; pings from one switch to the other in each VLAN | [`01-lacp-etherchannel-trunk-solution.pkt`](etherchannel/01-lacp-etherchannel-trunk-solution.pkt) · [`01-lacp-etherchannel-trunk-solution.md`](etherchannel/01-lacp-etherchannel-trunk-solution.md) |
-| [`02-layer3-etherchannel.pka`](etherchannel/02-layer3-etherchannel.pka) | two Layer 3 switches (3560) connected by two cables, one VLAN and its default gateway on each, no routing between them | routed ports (`no switchport`) bundled with LACP, `Port-channel1`'s IP address and static route, on both switches; pings from one network to the other, both ways | [`02-layer3-etherchannel-solution.pkt`](etherchannel/02-layer3-etherchannel-solution.pkt) · [`02-layer3-etherchannel-solution.md`](etherchannel/02-layer3-etherchannel-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-lacp-etherchannel-trunk.pka`](etherchannel/01-lacp-etherchannel-trunk.pka) | **CCNA** 2.4 · guided | two switches connected by two cables, VLANs 10 and 20 and access ports in place, links between the switches not configured | group 1 with LACP (`channel-group 1 mode active`) on both links, trunk on `Port-channel1`, on both switches; pings from one switch to the other in each VLAN | [`01-lacp-etherchannel-trunk-solution.pkt`](etherchannel/01-lacp-etherchannel-trunk-solution.pkt) · [`01-lacp-etherchannel-trunk-solution.md`](etherchannel/01-lacp-etherchannel-trunk-solution.md) |
+| [`02-layer3-etherchannel.pka`](etherchannel/02-layer3-etherchannel.pka) | **CCNA** 2.4 · guided | two Layer 3 switches (3560) connected by two cables, one VLAN and its default gateway on each, no routing between them | routed ports (`no switchport`) bundled with LACP, `Port-channel1`'s IP address and static route, on both switches; pings from one network to the other, both ways | [`02-layer3-etherchannel-solution.pkt`](etherchannel/02-layer3-etherchannel-solution.pkt) · [`02-layer3-etherchannel-solution.md`](etherchannel/02-layer3-etherchannel-solution.md) |
 <!-- /tp:etherchannel:en -->
 
 <!-- tp:stp:en -->
@@ -560,11 +590,11 @@ Two labs: bundle the two cables between two switches into a single logical link 
 
 Three labs. On three switches connected in a triangle: choose the spanning tree root bridge and its backup root rather than letting the MAC addresses decide, and protect the host ports with PortFast and BPDU guard; then, with Rapid PVST+, which converges in a few seconds, give each VLAN its own root bridge, so that every link carries traffic. Finally, a switch plugged in without permission has become the root bridge: BPDU guard, turned on for every access port, shuts it out. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-root-bridge-and-portfast.pka`](stp/01-root-bridge-and-portfast.pka) | three named switches in a triangle, a PC on each of the two access switches; default STP priorities, root left to chance | VLAN 1 priorities (root 4096, backup 8192), `spanning-tree portfast` and `bpduguard enable` on the PC ports; ping between the PCs | [`01-root-bridge-and-portfast-solution.pkt`](stp/01-root-bridge-and-portfast-solution.pkt) · [`01-root-bridge-and-portfast-solution.md`](stp/01-root-bridge-and-portfast-solution.md) |
-| [`02-rapid-pvst-load-sharing.pka`](stp/02-rapid-pvst-load-sharing.pka) | three switches in a triangle, already running Rapid PVST+, VLANs 10 and 20, trunks between the switches, two PCs per VLAN; default priorities, the same root, left to chance, for every VLAN | VLAN 10 priorities (root SW1 4096, backup SW2 8192) and VLAN 20 priorities (root SW2 4096, backup SW1 8192); a ping within each VLAN | [`02-rapid-pvst-load-sharing-solution.pkt`](stp/02-rapid-pvst-load-sharing-solution.pkt) · [`02-rapid-pvst-load-sharing-solution.md`](stp/02-rapid-pvst-load-sharing-solution.md) |
-| [`03-bpdu-guard-rogue-switch.pka`](stp/03-bpdu-guard-rogue-switch.pka) | two configured switches, connected by a trunk, and a third, rogue one plugged into an access port: its priority 0 made it the root bridge | `spanning-tree portfast default` and `portfast bpduguard default` on both switches; ping between the legitimate PCs, and failed ping to the host behind the rogue switch | [`03-bpdu-guard-rogue-switch-solution.pkt`](stp/03-bpdu-guard-rogue-switch-solution.pkt) · [`03-bpdu-guard-rogue-switch-solution.md`](stp/03-bpdu-guard-rogue-switch-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-root-bridge-and-portfast.pka`](stp/01-root-bridge-and-portfast.pka) | **CCNA** 2.5 · guided | three named switches in a triangle, a PC on each of the two access switches; default STP priorities, root left to chance | VLAN 1 priorities (root 4096, backup 8192), `spanning-tree portfast` and `bpduguard enable` on the PC ports; ping between the PCs | [`01-root-bridge-and-portfast-solution.pkt`](stp/01-root-bridge-and-portfast-solution.pkt) · [`01-root-bridge-and-portfast-solution.md`](stp/01-root-bridge-and-portfast-solution.md) |
+| [`02-rapid-pvst-load-sharing.pka`](stp/02-rapid-pvst-load-sharing.pka) | **CCNA** 2.5 · guided | three switches in a triangle, already running Rapid PVST+, VLANs 10 and 20, trunks between the switches, two PCs per VLAN; default priorities, the same root, left to chance, for every VLAN | VLAN 10 priorities (root SW1 4096, backup SW2 8192) and VLAN 20 priorities (root SW2 4096, backup SW1 8192); a ping within each VLAN | [`02-rapid-pvst-load-sharing-solution.pkt`](stp/02-rapid-pvst-load-sharing-solution.pkt) · [`02-rapid-pvst-load-sharing-solution.md`](stp/02-rapid-pvst-load-sharing-solution.md) |
+| [`03-bpdu-guard-rogue-switch.pka`](stp/03-bpdu-guard-rogue-switch.pka) | **CCNA** 2.5 · guided | two configured switches, connected by a trunk, and a third, rogue one plugged into an access port: its priority 0 made it the root bridge | `spanning-tree portfast default` and `portfast bpduguard default` on both switches; ping between the legitimate PCs, and failed ping to the host behind the rogue switch | [`03-bpdu-guard-rogue-switch-solution.pkt`](stp/03-bpdu-guard-rogue-switch-solution.pkt) · [`03-bpdu-guard-rogue-switch-solution.md`](stp/03-bpdu-guard-rogue-switch-solution.md) |
 <!-- /tp:stp:en -->
 
 <!-- tp:port-security:en -->
@@ -572,9 +602,9 @@ Three labs. On three switches connected in a triangle: choose the spanning tree 
 
 One lab: protect a switch's user ports with port security, which then allows only two MAC addresses on each, kept in the configuration (sticky), and drops and reports the frames from extra addresses (restrict). No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-port-security-sticky.pka`](port-security/01-port-security-sticky.pka) | a switch, two PCs and a server on one network, addressed; the switch's ports left at their defaults | on both PC ports: `switchport mode access`, `switchport port-security`, `maximum 2`, `mac-address sticky`, `violation restrict`; pings to the server | [`01-port-security-sticky-solution.pkt`](port-security/01-port-security-sticky-solution.pkt) · [`01-port-security-sticky-solution.md`](port-security/01-port-security-sticky-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-port-security-sticky.pka`](port-security/01-port-security-sticky.pka) | **CCNA** 5.7 · guided | a switch, two PCs and a server on one network, addressed; the switch's ports left at their defaults | on both PC ports: `switchport mode access`, `switchport port-security`, `maximum 2`, `mac-address sticky`, `violation restrict`; pings to the server | [`01-port-security-sticky-solution.pkt`](port-security/01-port-security-sticky-solution.pkt) · [`01-port-security-sticky-solution.md`](port-security/01-port-security-sticky-solution.md) |
 <!-- /tp:port-security:en -->
 
 <!-- tp:ipv6:en -->
@@ -582,13 +612,13 @@ One lab: protect a switch's user ports with port security, which then allows onl
 
 Five IPv6-only labs: address a router (global and link-local addresses) and turn on IPv6 routing between two LANs, make three routers learn their routes with OSPFv3, write static and backup routes, configure RIPng and EIGRP for IPv6, then, as a challenge, make them communicate with a way out to the Internet. As Packet Tracer cannot assess an IPv6 ping in an activity, Check Results only checks the configuration there; the instructions have the pings tested by hand. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-ipv6-router-two-lans.pka`](ipv6/01-ipv6-router-two-lans.pka) | a blank router, two PCs with IPv6 addresses only | `ipv6 unicast-routing`, global and link-local addresses, enabled interfaces; no ping (Packet Tracer cannot assess IPv6): test by hand | [`01-ipv6-router-two-lans-solution.pkt`](ipv6/01-ipv6-router-two-lans-solution.pkt) · [`01-ipv6-router-two-lans-solution.md`](ipv6/01-ipv6-router-two-lans-solution.md) |
-| [`02-ospfv3-three-routers.pka`](ipv6/02-ospfv3-three-routers.pka) | three routers in a line, addressed in IPv6, no dynamic routing | OSPFv3 process and router ID, passive interfaces, `ipv6 ospf 1 area 0` on each interface; no ping (Packet Tracer cannot assess IPv6): test by hand | [`02-ospfv3-three-routers-solution.pkt`](ipv6/02-ospfv3-three-routers-solution.pkt) · [`02-ospfv3-three-routers-solution.md`](ipv6/02-ospfv3-three-routers-solution.md) |
-| [`03-static-and-floating-routes.pka`](ipv6/03-static-and-floating-routes.pka) | a branch connected to the head office by two links, the head office to the Internet, everything addressed in IPv6, with no route | default and network routes, link-local or global next hop, backup routes; pings to test by hand | [`03-static-and-floating-routes-solution.pkt`](ipv6/03-static-and-floating-routes-solution.pkt) · [`03-static-and-floating-routes-solution.md`](ipv6/03-static-and-floating-routes-solution.md) |
-| [`04-ripng-and-eigrp.pka`](ipv6/04-ripng-and-eigrp.pka) | three routers in a line and three PCs, addressed in IPv6, no dynamic routing | RIPng on the interfaces of one side, EIGRP for IPv6 on the other (ID, `no shutdown`, passive interface); pings to test by hand | [`04-ripng-and-eigrp-solution.pkt`](ipv6/04-ripng-and-eigrp-solution.pkt) · [`04-ripng-and-eigrp-solution.md`](ipv6/04-ripng-and-eigrp-solution.md) |
-| [`05-ipv6-routing-challenge.pka`](ipv6/05-ipv6-routing-challenge.pka) | challenge level: a RIPng network in service, a middle router and a way out to the Internet that only have their IPv6 addresses | RIPng, EIGRP for IPv6, redistribution both ways, advertised default route; pings to test by hand | [`05-ipv6-routing-challenge-solution.pkt`](ipv6/05-ipv6-routing-challenge-solution.pkt) · [`05-ipv6-routing-challenge-solution.md`](ipv6/05-ipv6-routing-challenge-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-ipv6-router-two-lans.pka`](ipv6/01-ipv6-router-two-lans.pka) | **CCNA** 1.8, 1.9 · guided | a blank router, two PCs with IPv6 addresses only | `ipv6 unicast-routing`, global and link-local addresses, enabled interfaces; no ping (Packet Tracer cannot assess IPv6): test by hand | [`01-ipv6-router-two-lans-solution.pkt`](ipv6/01-ipv6-router-two-lans-solution.pkt) · [`01-ipv6-router-two-lans-solution.md`](ipv6/01-ipv6-router-two-lans-solution.md) |
+| [`02-ospfv3-three-routers.pka`](ipv6/02-ospfv3-three-routers.pka) | **CCNP ENCOR** 3.2 · guided | three routers in a line, addressed in IPv6, no dynamic routing | OSPFv3 process and router ID, passive interfaces, `ipv6 ospf 1 area 0` on each interface; no ping (Packet Tracer cannot assess IPv6): test by hand | [`02-ospfv3-three-routers-solution.pkt`](ipv6/02-ospfv3-three-routers-solution.pkt) · [`02-ospfv3-three-routers-solution.md`](ipv6/02-ospfv3-three-routers-solution.md) |
+| [`03-static-and-floating-routes.pka`](ipv6/03-static-and-floating-routes.pka) | **CCNA** 3.3 · guided | a branch connected to the head office by two links, the head office to the Internet, everything addressed in IPv6, with no route | default and network routes, link-local or global next hop, backup routes; pings to test by hand | [`03-static-and-floating-routes-solution.pkt`](ipv6/03-static-and-floating-routes-solution.pkt) · [`03-static-and-floating-routes-solution.md`](ipv6/03-static-and-floating-routes-solution.md) |
+| [`04-ripng-and-eigrp.pka`](ipv6/04-ripng-and-eigrp.pka) | **CCNP ENARSI** 1.9 · guided | three routers in a line and three PCs, addressed in IPv6, no dynamic routing | RIPng on the interfaces of one side, EIGRP for IPv6 on the other (ID, `no shutdown`, passive interface); pings to test by hand | [`04-ripng-and-eigrp-solution.pkt`](ipv6/04-ripng-and-eigrp-solution.pkt) · [`04-ripng-and-eigrp-solution.md`](ipv6/04-ripng-and-eigrp-solution.md) |
+| [`05-ipv6-routing-challenge.pka`](ipv6/05-ipv6-routing-challenge.pka) | **CCNP ENARSI** 1.4, 1.9 · challenge | challenge level: a RIPng network in service, a middle router and a way out to the Internet that only have their IPv6 addresses | RIPng, EIGRP for IPv6, redistribution both ways, advertised default route; pings to test by hand | [`05-ipv6-routing-challenge-solution.pkt`](ipv6/05-ipv6-routing-challenge-solution.pkt) · [`05-ipv6-routing-challenge-solution.md`](ipv6/05-ipv6-routing-challenge-solution.md) |
 <!-- /tp:ipv6:en -->
 
 <!-- tp:gre:en -->
@@ -596,9 +626,9 @@ Five IPv6-only labs: address a router (global and link-local addresses) and turn
 
 One lab: connect the private networks of two sites with a GRE tunnel, across a service provider that only knows their public addresses. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-gre-tunnel.pka`](gre/01-gre-tunnel.pka) | two site routers and a service provider router that does not know the private networks; interfaces addressed, default routes | `Tunnel0` interface on both routers (address, `tunnel source`, `tunnel destination`), static route to the remote LAN through the tunnel; pings between the two LANs | [`01-gre-tunnel-solution.pkt`](gre/01-gre-tunnel-solution.pkt) · [`01-gre-tunnel-solution.md`](gre/01-gre-tunnel-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-gre-tunnel.pka`](gre/01-gre-tunnel.pka) | **CCNP ENCOR** 2.2 · guided | two site routers and a service provider router that does not know the private networks; interfaces addressed, default routes | `Tunnel0` interface on both routers (address, `tunnel source`, `tunnel destination`), static route to the remote LAN through the tunnel; pings between the two LANs | [`01-gre-tunnel-solution.pkt`](gre/01-gre-tunnel-solution.pkt) · [`01-gre-tunnel-solution.md`](gre/01-gre-tunnel-solution.md) |
 <!-- /tp:gre:en -->
 
 <!-- tp:vtp:en -->
@@ -606,9 +636,9 @@ One lab: connect the private networks of two sites with a GRE tunnel, across a s
 
 One lab: create the VLANs only once, on a VTP server switch, and have them propagated to two client switches over the trunks. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-vtp-server-and-clients.pka`](vtp/01-vtp-server-and-clients.pka) | three switches in a star, trunks and PC ports in place, VLANs missing from the central switch | VTP domain, password and mode, VLANs created on the server and received by the clients; pings within each VLAN, across the server | [`01-vtp-server-and-clients-solution.pkt`](vtp/01-vtp-server-and-clients-solution.pkt) · [`01-vtp-server-and-clients-solution.md`](vtp/01-vtp-server-and-clients-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-vtp-server-and-clients.pka`](vtp/01-vtp-server-and-clients.pka) | **Former CCNA** · guided | three switches in a star, trunks and PC ports in place, VLANs missing from the central switch | VTP domain, password and mode, VLANs created on the server and received by the clients; pings within each VLAN, across the server | [`01-vtp-server-and-clients-solution.pkt`](vtp/01-vtp-server-and-clients-solution.pkt) · [`01-vtp-server-and-clients-solution.md`](vtp/01-vtp-server-and-clients-solution.md) |
 <!-- /tp:vtp:en -->
 
 <!-- tp:ntp-syslog:en -->
@@ -616,9 +646,9 @@ One lab: create the VLANs only once, on a VTP server switch, and have them propa
 
 One network services lab: set a router and a switch to the time of an NTP server, timestamp their messages and gather them on a syslog server. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-ntp-and-syslog.pka`](ntp-syslog/01-ntp-and-syslog.pka) | a router, an addressed switch, an NTP and syslog server | NTP server, time zone, timestamps, syslog server, on the router and the switch; pings to the server and the switch | [`01-ntp-and-syslog-solution.pkt`](ntp-syslog/01-ntp-and-syslog-solution.pkt) · [`01-ntp-and-syslog-solution.md`](ntp-syslog/01-ntp-and-syslog-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-ntp-and-syslog.pka`](ntp-syslog/01-ntp-and-syslog.pka) | **CCNA** 4.2, 4.5 · guided | a router, an addressed switch, an NTP and syslog server | NTP server, time zone, timestamps, syslog server, on the router and the switch; pings to the server and the switch | [`01-ntp-and-syslog-solution.pkt`](ntp-syslog/01-ntp-and-syslog-solution.pkt) · [`01-ntp-and-syslog-solution.md`](ntp-syslog/01-ntp-and-syslog-solution.md) |
 <!-- /tp:ntp-syslog:en -->
 
 <!-- tp:bgp:en -->
@@ -626,10 +656,10 @@ One network services lab: set a router and a switch to the time of an NTP server
 
 Two labs: connect three autonomous systems in a line with eBGP, as Internet operators do, the middle one carrying the routes of the other two; then connect a company to two providers, so that it stays reachable if one of them fails. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-ebgp-three-as.pka`](bgp/01-ebgp-three-as.pka) | three routers in a line, each in its own autonomous system, interfaces addressed, no routing | each AS's BGP process (`router bgp`), router IDs, eBGP neighbors (`neighbor … remote-as`), LAN advertisement (`network … mask`); pings between the three LANs | [`01-ebgp-three-as-solution.pkt`](bgp/01-ebgp-three-as-solution.pkt) · [`01-ebgp-three-as-solution.md`](bgp/01-ebgp-three-as-solution.md) |
-| [`02-dual-homed-company.pka`](bgp/02-dual-homed-company.pka) | a company and its two providers, BGP in place on their side, OSPF inside; the edge router advertises nothing | two eBGP sessions, advertisement of the company network, default route and floating route advertised into OSPF; pings between the company and the Internet | [`02-dual-homed-company-solution.pkt`](bgp/02-dual-homed-company-solution.pkt) · [`02-dual-homed-company-solution.md`](bgp/02-dual-homed-company-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-ebgp-three-as.pka`](bgp/01-ebgp-three-as.pka) | **CCNP ENCOR** 3.2 · guided | three routers in a line, each in its own autonomous system, interfaces addressed, no routing | each AS's BGP process (`router bgp`), router IDs, eBGP neighbors (`neighbor … remote-as`), LAN advertisement (`network … mask`); pings between the three LANs | [`01-ebgp-three-as-solution.pkt`](bgp/01-ebgp-three-as-solution.pkt) · [`01-ebgp-three-as-solution.md`](bgp/01-ebgp-three-as-solution.md) |
+| [`02-dual-homed-company.pka`](bgp/02-dual-homed-company.pka) | **CCNP ENARSI** 1.11 · guided | a company and its two providers, BGP in place on their side, OSPF inside; the edge router advertises nothing | two eBGP sessions, advertisement of the company network, default route and floating route advertised into OSPF; pings between the company and the Internet | [`02-dual-homed-company-solution.pkt`](bgp/02-dual-homed-company-solution.pkt) · [`02-dual-homed-company-solution.md`](bgp/02-dual-homed-company-solution.md) |
 <!-- /tp:bgp:en -->
 
 <!-- tp:switch-management:en -->
@@ -637,9 +667,9 @@ Two labs: connect three autonomous systems in a line with eBGP, as Internet oper
 
 One lab: give a switch a management address, reachable from another network, then open it to remote administration over SSH only, with a local account. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-management-svi-and-ssh.pka`](switch-management/01-management-svi-and-ssh.pka) | a switch with no address, an addressed router and two addressed PCs, the administrator's in another network | the switch's management address (VLAN 1 SVI) and default gateway, encrypted passwords, local account, RSA key, SSH version 2, vty lines in SSH only; pings to the switch, from the same network and from another | [`01-management-svi-and-ssh-solution.pkt`](switch-management/01-management-svi-and-ssh-solution.pkt) · [`01-management-svi-and-ssh-solution.md`](switch-management/01-management-svi-and-ssh-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-management-svi-and-ssh.pka`](switch-management/01-management-svi-and-ssh.pka) | **CCNA** 4.8, 5.3 · guided | a switch with no address, an addressed router and two addressed PCs, the administrator's in another network | the switch's management address (VLAN 1 SVI) and default gateway, encrypted passwords, local account, RSA key, SSH version 2, vty lines in SSH only; pings to the switch, from the same network and from another | [`01-management-svi-and-ssh-solution.pkt`](switch-management/01-management-svi-and-ssh-solution.pkt) · [`01-management-svi-and-ssh-solution.md`](switch-management/01-management-svi-and-ssh-solution.md) |
 <!-- /tp:switch-management:en -->
 
 <!-- tp:dhcpv6:en -->
@@ -647,9 +677,9 @@ One lab: give a switch a management address, reachable from another network, the
 
 One IPv6 lab: complement a router's advertisements with DHCPv6, stateless on one LAN (DNS server and domain name only), stateful on the other (addresses included). As Packet Tracer cannot assess an IPv6 ping in an activity, Check Results checks the router's configuration and the DNS server received by each PC; the instructions have the pings tested by hand. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-stateless-and-stateful-dhcpv6.pka`](dhcpv6/01-stateless-and-stateful-dhcpv6.pka) | a router routing IPv6 between two LANs, four PCs set to automatic configuration, with no DNS server | stateless and stateful DHCPv6 pools (prefix, DNS server, domain name), O and M flags and DHCPv6 service on the interfaces, DNS server received by each PC; no ping (Packet Tracer cannot assess IPv6): test by hand | [`01-stateless-and-stateful-dhcpv6-solution.pkt`](dhcpv6/01-stateless-and-stateful-dhcpv6-solution.pkt) · [`01-stateless-and-stateful-dhcpv6-solution.md`](dhcpv6/01-stateless-and-stateful-dhcpv6-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-stateless-and-stateful-dhcpv6.pka`](dhcpv6/01-stateless-and-stateful-dhcpv6.pka) | **CCNP ENARSI** 4.4 · guided | a router routing IPv6 between two LANs, four PCs set to automatic configuration, with no DNS server | stateless and stateful DHCPv6 pools (prefix, DNS server, domain name), O and M flags and DHCPv6 service on the interfaces, DNS server received by each PC; no ping (Packet Tracer cannot assess IPv6): test by hand | [`01-stateless-and-stateful-dhcpv6-solution.pkt`](dhcpv6/01-stateless-and-stateful-dhcpv6-solution.pkt) · [`01-stateless-and-stateful-dhcpv6-solution.md`](dhcpv6/01-stateless-and-stateful-dhcpv6-solution.md) |
 <!-- /tp:dhcpv6:en -->
 
 <!-- tp:dhcp-snooping:en -->
@@ -657,9 +687,9 @@ One IPv6 lab: complement a router's advertisements with DHCPv6, stateless on one
 
 One lab: a rogue DHCP server hands out a false default gateway; the switch learns to accept DHCP replies only from the port of the real server. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-rogue-dhcp-server.pka`](dhcp-snooping/01-rogue-dhcp-server.pka) | a router acting as DHCP server, two DHCP PCs, and a rogue DHCP server plugged into the same switch, announcing a false default gateway | DHCP snooping on VLAN 1, trusted port towards the router, option 82 removed, rate limit on the PC ports; pings from the PCs to a server in another network, which require the right default gateway | [`01-rogue-dhcp-server-solution.pkt`](dhcp-snooping/01-rogue-dhcp-server-solution.pkt) · [`01-rogue-dhcp-server-solution.md`](dhcp-snooping/01-rogue-dhcp-server-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-rogue-dhcp-server.pka`](dhcp-snooping/01-rogue-dhcp-server.pka) | **CCNA** 5.7 · guided | a router acting as DHCP server, two DHCP PCs, and a rogue DHCP server plugged into the same switch, announcing a false default gateway | DHCP snooping on VLAN 1, trusted port towards the router, option 82 removed, rate limit on the PC ports; pings from the PCs to a server in another network, which require the right default gateway | [`01-rogue-dhcp-server-solution.pkt`](dhcp-snooping/01-rogue-dhcp-server-solution.pkt) · [`01-rogue-dhcp-server-solution.md`](dhcp-snooping/01-rogue-dhcp-server-solution.md) |
 <!-- /tp:dhcp-snooping:en -->
 
 <!-- tp:floating-static-route:en -->
@@ -667,9 +697,9 @@ One lab: a rogue DHCP server hands out a false default gateway; the switch learn
 
 One lab: connect two sites over a main link and a backup link, with static routes of different administrative distances, then cut the main link and watch the backup take over. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-backup-link.pka`](floating-static-route/01-backup-link.pka) | two routers connected by two links, interfaces and PCs configured, no route | each router's main route and floating route (distance 10); pings between the PCs, both ways | [`01-backup-link-solution.pkt`](floating-static-route/01-backup-link-solution.pkt) · [`01-backup-link-solution.md`](floating-static-route/01-backup-link-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-backup-link.pka`](floating-static-route/01-backup-link.pka) | **CCNA** 3.3 · guided | two routers connected by two links, interfaces and PCs configured, no route | each router's main route and floating route (distance 10); pings between the PCs, both ways | [`01-backup-link-solution.pkt`](floating-static-route/01-backup-link-solution.pkt) · [`01-backup-link-solution.md`](floating-static-route/01-backup-link-solution.md) |
 <!-- /tp:floating-static-route:en -->
 
 <!-- tp:ppp:en -->
@@ -677,9 +707,9 @@ One lab: connect two sites over a main link and a backup link, with static route
 
 One lab: open a serial link between two routers, encapsulated in PPP, where each end proves its identity to the other with CHAP. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-ppp-with-chap.pka`](ppp/01-ppp-with-chap.pka) | two routers connected by a serial cable, local networks, PCs and static routes configured, blank serial link | address, clock rate, PPP encapsulation, CHAP authentication and neighbor's account on each side of the link; ping from one site to the other | [`01-ppp-with-chap-solution.pkt`](ppp/01-ppp-with-chap-solution.pkt) · [`01-ppp-with-chap-solution.md`](ppp/01-ppp-with-chap-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-ppp-with-chap.pka`](ppp/01-ppp-with-chap.pka) | **Former CCNA** · guided | two routers connected by a serial cable, local networks, PCs and static routes configured, blank serial link | address, clock rate, PPP encapsulation, CHAP authentication and neighbor's account on each side of the link; ping from one site to the other | [`01-ppp-with-chap-solution.pkt`](ppp/01-ppp-with-chap-solution.pkt) · [`01-ppp-with-chap-solution.md`](ppp/01-ppp-with-chap-solution.md) |
 <!-- /tp:ppp:en -->
 
 <!-- tp:ipsec-vpn:en -->
@@ -687,10 +717,10 @@ One lab: open a serial link between two routers, encapsulated in PPP, where each
 
 Two labs: connect the private networks of two sites with an encrypted tunnel, across a provider that does not know them; then, as a challenge, run OSPF between the sites inside a GRE tunnel encrypted by IPsec. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-site-to-site-vpn.pka`](ipsec-vpn/01-site-to-site-vpn.pka) | two sites behind a provider, addresses and default routes configured, security license active; the private networks cannot reach each other | IKE policy, pre-shared key, transform set, ACL and crypto map of both routers; pings between the sites, both ways, impossible without the tunnel | [`01-site-to-site-vpn-solution.pkt`](ipsec-vpn/01-site-to-site-vpn-solution.pkt) · [`01-site-to-site-vpn-solution.md`](ipsec-vpn/01-site-to-site-vpn-solution.md) |
-| [`02-gre-over-ipsec-challenge.pka`](ipsec-vpn/02-gre-over-ipsec-challenge.pka) | challenge level: the same two sites, addresses and license in place, with no tunnel, no routing and no encryption | GRE tunnel, OSPF across the tunnel, IPsec encrypting GRE, on both sides; pings between the sites | [`02-gre-over-ipsec-challenge-solution.pkt`](ipsec-vpn/02-gre-over-ipsec-challenge-solution.pkt) · [`02-gre-over-ipsec-challenge-solution.md`](ipsec-vpn/02-gre-over-ipsec-challenge-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-site-to-site-vpn.pka`](ipsec-vpn/01-site-to-site-vpn.pka) | **CCNP ENCOR** 2.2, CCNA 5.5 · guided | two sites behind a provider, addresses and default routes configured, security license active; the private networks cannot reach each other | IKE policy, pre-shared key, transform set, ACL and crypto map of both routers; pings between the sites, both ways, impossible without the tunnel | [`01-site-to-site-vpn-solution.pkt`](ipsec-vpn/01-site-to-site-vpn-solution.pkt) · [`01-site-to-site-vpn-solution.md`](ipsec-vpn/01-site-to-site-vpn-solution.md) |
+| [`02-gre-over-ipsec-challenge.pka`](ipsec-vpn/02-gre-over-ipsec-challenge.pka) | **CCNP ENCOR** 2.2 · challenge | challenge level: the same two sites, addresses and license in place, with no tunnel, no routing and no encryption | GRE tunnel, OSPF across the tunnel, IPsec encrypting GRE, on both sides; pings between the sites | [`02-gre-over-ipsec-challenge-solution.pkt`](ipsec-vpn/02-gre-over-ipsec-challenge-solution.pkt) · [`02-gre-over-ipsec-challenge-solution.md`](ipsec-vpn/02-gre-over-ipsec-challenge-solution.md) |
 <!-- /tp:ipsec-vpn:en -->
 
 <!-- tp:aaa:en -->
@@ -698,9 +728,9 @@ Two labs: connect the private networks of two sites with an encrypted tunnel, ac
 
 One lab: have logins to a router checked by a central RADIUS server, with a local fallback account for the day this server stops answering. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-radius-login-with-local-fallback.pka`](aaa/01-radius-login-with-local-fallback.pka) | a router manageable over SSH but with no account, the administrator's PC and a RADIUS server already set up | local fallback account, `aaa new-model`, RADIUS server (address, port, key), `group radius local` method list; pings to the router and the server | [`01-radius-login-with-local-fallback-solution.pkt`](aaa/01-radius-login-with-local-fallback-solution.pkt) · [`01-radius-login-with-local-fallback-solution.md`](aaa/01-radius-login-with-local-fallback-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-radius-login-with-local-fallback.pka`](aaa/01-radius-login-with-local-fallback.pka) | **CCNP ENCOR** 5.1 · guided | a router manageable over SSH but with no account, the administrator's PC and a RADIUS server already set up | local fallback account, `aaa new-model`, RADIUS server (address, port, key), `group radius local` method list; pings to the router and the server | [`01-radius-login-with-local-fallback-solution.pkt`](aaa/01-radius-login-with-local-fallback-solution.pkt) · [`01-radius-login-with-local-fallback-solution.md`](aaa/01-radius-login-with-local-fallback-solution.md) |
 <!-- /tp:aaa:en -->
 
 <!-- tp:troubleshooting:en -->
@@ -708,13 +738,13 @@ One lab: have logins to a router checked by a central RADIUS server, with a loca
 
 Five labs of a different kind: a network already configured, but broken, and the description of its expected state. Find four errors and fix them, first in VLANs and their trunks, then in OSPF, in a router's services (DHCP, ACLs and NAT), in STP and EtherChannel, where redundancy hides the faults, and finally in HSRP and EIGRP; the hints tell where to look, not what to type. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-vlans-and-trunks.pka`](troubleshooting/01-vlans-and-trunks.pka) | two switches, a router and four PCs, configured with four errors, one per device | the four faulty points (a port's VLAN, a trunk's VLANs, a subinterface's tag, a PC's default gateway), with diagnostic hints; pings within a VLAN and from one VLAN to the other | [`01-vlans-and-trunks-solution.pkt`](troubleshooting/01-vlans-and-trunks-solution.pkt) · [`01-vlans-and-trunks-solution.md`](troubleshooting/01-vlans-and-trunks-solution.md) |
-| [`02-ospf.pka`](troubleshooting/02-ospf.pka) | three routers in a line, one PC per router, OSPF configured with four errors: no neighbor, no ping | the faulty points (interface shut down, area, hello and dead intervals, network not advertised), with diagnostic hints; one ping per pair of PCs | [`02-ospf-solution.pkt`](troubleshooting/02-ospf-solution.pkt) · [`02-ospf-solution.md`](troubleshooting/02-ospf-solution.md) |
-| [`03-dhcp-acl-and-nat.pka`](troubleshooting/03-dhcp-acl-and-nat.pka) | a router providing three services (DHCP, filtering, NAT) to two PCs and a server, configured with four errors: the PCs reach nothing | the four faulty points (the DHCP pool's default gateway, an ACL's wildcard mask, the network to translate, the outside NAT interface), with diagnostic hints; pings to the internal server and to the Internet | [`03-dhcp-acl-and-nat-solution.pkt`](troubleshooting/03-dhcp-acl-and-nat-solution.pkt) · [`03-dhcp-acl-and-nat-solution.md`](troubleshooting/03-dhcp-acl-and-nat-solution.md) |
-| [`04-stp-and-etherchannel.pka`](troubleshooting/04-stp-and-etherchannel.pka) | three switches in a triangle, configured with four errors, only one of which shows | the faulty points (bundling protocol, a trunk's VLANs, a link left in access mode, the root bridge), with diagnostic hints; one ping per VLAN | [`04-stp-and-etherchannel-solution.pkt`](troubleshooting/04-stp-and-etherchannel-solution.pkt) · [`04-stp-and-etherchannel-solution.md`](troubleshooting/04-stp-and-etherchannel-solution.md) |
-| [`05-hsrp-and-eigrp.pka`](troubleshooting/05-hsrp-and-eigrp.pka) | two routers as a redundant gateway and a core router, configured with four errors: no PC reaches the server | the four faulty points (HSRP version, untracked interface, passive interface, network missing from EIGRP), with diagnostic hints; pings to the server | [`05-hsrp-and-eigrp-solution.pkt`](troubleshooting/05-hsrp-and-eigrp-solution.pkt) · [`05-hsrp-and-eigrp-solution.md`](troubleshooting/05-hsrp-and-eigrp-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-vlans-and-trunks.pka`](troubleshooting/01-vlans-and-trunks.pka) | **CCNA** 2.1, 2.2 · troubleshooting | two switches, a router and four PCs, configured with four errors, one per device | the four faulty points (a port's VLAN, a trunk's VLANs, a subinterface's tag, a PC's default gateway), with diagnostic hints; pings within a VLAN and from one VLAN to the other | [`01-vlans-and-trunks-solution.pkt`](troubleshooting/01-vlans-and-trunks-solution.pkt) · [`01-vlans-and-trunks-solution.md`](troubleshooting/01-vlans-and-trunks-solution.md) |
+| [`02-ospf.pka`](troubleshooting/02-ospf.pka) | **CCNA** 3.4 · troubleshooting | three routers in a line, one PC per router, OSPF configured with four errors: no neighbor, no ping | the faulty points (interface shut down, area, hello and dead intervals, network not advertised), with diagnostic hints; one ping per pair of PCs | [`02-ospf-solution.pkt`](troubleshooting/02-ospf-solution.pkt) · [`02-ospf-solution.md`](troubleshooting/02-ospf-solution.md) |
+| [`03-dhcp-acl-and-nat.pka`](troubleshooting/03-dhcp-acl-and-nat.pka) | **CCNA** 4.1, 4.3, 5.6 · troubleshooting | a router providing three services (DHCP, filtering, NAT) to two PCs and a server, configured with four errors: the PCs reach nothing | the four faulty points (the DHCP pool's default gateway, an ACL's wildcard mask, the network to translate, the outside NAT interface), with diagnostic hints; pings to the internal server and to the Internet | [`03-dhcp-acl-and-nat-solution.pkt`](troubleshooting/03-dhcp-acl-and-nat-solution.pkt) · [`03-dhcp-acl-and-nat-solution.md`](troubleshooting/03-dhcp-acl-and-nat-solution.md) |
+| [`04-stp-and-etherchannel.pka`](troubleshooting/04-stp-and-etherchannel.pka) | **CCNA** 2.4, 2.5, CCNP ENCOR 3.1 · troubleshooting | three switches in a triangle, configured with four errors, only one of which shows | the faulty points (bundling protocol, a trunk's VLANs, a link left in access mode, the root bridge), with diagnostic hints; one ping per VLAN | [`04-stp-and-etherchannel-solution.pkt`](troubleshooting/04-stp-and-etherchannel-solution.pkt) · [`04-stp-and-etherchannel-solution.md`](troubleshooting/04-stp-and-etherchannel-solution.md) |
+| [`05-hsrp-and-eigrp.pka`](troubleshooting/05-hsrp-and-eigrp.pka) | **CCNP ENARSI** 1.9, CCNP ENCOR 3.3 · troubleshooting | two routers as a redundant gateway and a core router, configured with four errors: no PC reaches the server | the four faulty points (HSRP version, untracked interface, passive interface, network missing from EIGRP), with diagnostic hints; pings to the server | [`05-hsrp-and-eigrp-solution.pkt`](troubleshooting/05-hsrp-and-eigrp-solution.pkt) · [`05-hsrp-and-eigrp-solution.md`](troubleshooting/05-hsrp-and-eigrp-solution.md) |
 <!-- /tp:troubleshooting:en -->
 
 <!-- tp:small-business:en -->
@@ -722,9 +752,9 @@ Five labs of a different kind: a network already configured, but broken, and the
 
 One lab that brings the others together: configure the network of a small business end to end, from requirements rather than step-by-step instructions. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-small-business-network.pka`](small-business/01-small-business-network.pka) | devices cabled and named, with no configuration; provider and servers up and running, DHCP PCs | VLANs, trunk, subinterfaces, two DHCP pools, OSPF and advertised default route, PAT, extended ACL; pings to the Internet and to the internal server, the latter denied to the guests | [`01-small-business-network-solution.pkt`](small-business/01-small-business-network-solution.pkt) · [`01-small-business-network-solution.md`](small-business/01-small-business-network-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-small-business-network.pka`](small-business/01-small-business-network.pka) | **CCNA** 2.1, 3.4, 4.1, 5.6 · capstone | devices cabled and named, with no configuration; provider and servers up and running, DHCP PCs | VLANs, trunk, subinterfaces, two DHCP pools, OSPF and advertised default route, PAT, extended ACL; pings to the Internet and to the internal server, the latter denied to the guests | [`01-small-business-network-solution.pkt`](small-business/01-small-business-network-solution.pkt) · [`01-small-business-network-solution.md`](small-business/01-small-business-network-solution.md) |
 <!-- /tp:small-business:en -->
 
 <!-- tp:zone-based-firewall:en -->
@@ -732,9 +762,9 @@ One lab that brings the others together: configure the network of a small busine
 
 One lab: turn a router into a firewall that follows connections. The inside network reaches the outside, which can only reply. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-zone-based-firewall.pka`](zone-based-firewall/01-zone-based-firewall.pka) | a 2911 router, security license active, between an inside network and the outside; everything passes both ways | zones, traffic class, `inspect` policy, zone pair and interfaces; pings that succeed from the inside to the outside and fail the other way | [`01-zone-based-firewall-solution.pkt`](zone-based-firewall/01-zone-based-firewall-solution.pkt) · [`01-zone-based-firewall-solution.md`](zone-based-firewall/01-zone-based-firewall-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-zone-based-firewall.pka`](zone-based-firewall/01-zone-based-firewall.pka) | **Former CCNA Security** · guided | a 2911 router, security license active, between an inside network and the outside; everything passes both ways | zones, traffic class, `inspect` policy, zone pair and interfaces; pings that succeed from the inside to the outside and fail the other way | [`01-zone-based-firewall-solution.pkt`](zone-based-firewall/01-zone-based-firewall-solution.pkt) · [`01-zone-based-firewall-solution.md`](zone-based-firewall/01-zone-based-firewall-solution.md) |
 <!-- /tp:zone-based-firewall:en -->
 
 <!-- tp:ip-telephony:en -->
@@ -742,9 +772,9 @@ One lab: turn a router into a firewall that follows connections. The inside netw
 
 One lab: bring two IP phones into service, in their own VLAN, with a router as the call manager; the PCs, plugged in behind them, stay in the data VLAN. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-voice-vlan-and-ip-phones.pka`](ip-telephony/01-voice-vlan-and-ip-phones.pka) | a 2811 router, a switch and two IP phones, a PC plugged in behind each of them; VLANs, trunk and default gateways in place, phones with no address and no number | voice VLAN of both ports, DHCP pool and option 150, call manager (`telephony-service`) and two numbers; pings from the PCs through the phones | [`01-voice-vlan-and-ip-phones-solution.pkt`](ip-telephony/01-voice-vlan-and-ip-phones-solution.pkt) · [`01-voice-vlan-and-ip-phones-solution.md`](ip-telephony/01-voice-vlan-and-ip-phones-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-voice-vlan-and-ip-phones.pka`](ip-telephony/01-voice-vlan-and-ip-phones.pka) | **Former CCNA Collaboration**, CCNA 2.1 · guided | a 2811 router, a switch and two IP phones, a PC plugged in behind each of them; VLANs, trunk and default gateways in place, phones with no address and no number | voice VLAN of both ports, DHCP pool and option 150, call manager (`telephony-service`) and two numbers; pings from the PCs through the phones | [`01-voice-vlan-and-ip-phones-solution.pkt`](ip-telephony/01-voice-vlan-and-ip-phones-solution.pkt) · [`01-voice-vlan-and-ip-phones-solution.md`](ip-telephony/01-voice-vlan-and-ip-phones-solution.md) |
 <!-- /tp:ip-telephony:en -->
 
 <!-- tp:route-redistribution:en -->
@@ -752,11 +782,11 @@ One lab: bring two IP phones into service, in their own VLAN, with a router as t
 
 Three labs, from guided to challenge: make networks that do not use the same routing protocol communicate. RIP and OSPF, step by step; EIGRP, OSPF and a static route, with their metrics; then three domains and a way out to the Internet, where the instructions set the goal without giving the commands. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-rip-and-ospf.pka`](route-redistribution/01-rip-and-ospf.pka) | guided level: a RIP network and an OSPF network, both configured, joined by a router that speaks neither of them yet | RIP and OSPF on the middle router, `redistribute` both ways (`subnets`, metric); pings from one network to the other | [`01-rip-and-ospf-solution.pkt`](route-redistribution/01-rip-and-ospf-solution.pkt) · [`01-rip-and-ospf-solution.md`](route-redistribution/01-rip-and-ospf-solution.md) |
-| [`02-eigrp-ospf-and-static.pka`](route-redistribution/02-eigrp-ospf-and-static.pka) | intermediate level: an EIGRP network, an OSPF network and a router with no protocol, around a router that redistributes nothing | static route, `redistribute` into EIGRP (five metric values) and into OSPF (E1 and E2 types); pings between the three networks | [`02-eigrp-ospf-and-static-solution.pkt`](route-redistribution/02-eigrp-ospf-and-static-solution.pkt) · [`02-eigrp-ospf-and-static-solution.md`](route-redistribution/02-eigrp-ospf-and-static-solution.md) |
-| [`03-three-domains-challenge.pka`](route-redistribution/03-three-domains-challenge.pka) | challenge level: three domains (EIGRP, OSPF, RIP) and a way out to the Internet; the two middle routers only have their addresses | both routers' protocols and redistributions, the default route advertised everywhere; pings from end to end and to the Internet | [`03-three-domains-challenge-solution.pkt`](route-redistribution/03-three-domains-challenge-solution.pkt) · [`03-three-domains-challenge-solution.md`](route-redistribution/03-three-domains-challenge-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-rip-and-ospf.pka`](route-redistribution/01-rip-and-ospf.pka) | **CCNP ENARSI** 1.4 · guided | guided level: a RIP network and an OSPF network, both configured, joined by a router that speaks neither of them yet | RIP and OSPF on the middle router, `redistribute` both ways (`subnets`, metric); pings from one network to the other | [`01-rip-and-ospf-solution.pkt`](route-redistribution/01-rip-and-ospf-solution.pkt) · [`01-rip-and-ospf-solution.md`](route-redistribution/01-rip-and-ospf-solution.md) |
+| [`02-eigrp-ospf-and-static.pka`](route-redistribution/02-eigrp-ospf-and-static.pka) | **CCNP ENARSI** 1.4 · guided | intermediate level: an EIGRP network, an OSPF network and a router with no protocol, around a router that redistributes nothing | static route, `redistribute` into EIGRP (five metric values) and into OSPF (E1 and E2 types); pings between the three networks | [`02-eigrp-ospf-and-static-solution.pkt`](route-redistribution/02-eigrp-ospf-and-static-solution.pkt) · [`02-eigrp-ospf-and-static-solution.md`](route-redistribution/02-eigrp-ospf-and-static-solution.md) |
+| [`03-three-domains-challenge.pka`](route-redistribution/03-three-domains-challenge.pka) | **CCNP ENARSI** 1.4 · challenge | challenge level: three domains (EIGRP, OSPF, RIP) and a way out to the Internet; the two middle routers only have their addresses | both routers' protocols and redistributions, the default route advertised everywhere; pings from end to end and to the Internet | [`03-three-domains-challenge-solution.pkt`](route-redistribution/03-three-domains-challenge-solution.pkt) · [`03-three-domains-challenge-solution.md`](route-redistribution/03-three-domains-challenge-solution.md) |
 <!-- /tp:route-redistribution:en -->
 
 <!-- tp:subnetting:en -->
@@ -764,11 +794,11 @@ Three labs, from guided to challenge: make networks that do not use the same rou
 
 Three labs, from guided to challenge, on the calculation beginners dread: cut a network into four equal parts, step by step; give each network a mask of its own size (VLSM); then work out the address plan of three sites on your own. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-four-equal-subnets.pka`](subnetting/01-four-equal-subnets.pka) | guided level: a router and three PCs, cabled, with no address at all | a /24 cut into four /26s: addresses and masks of the router and the PCs, default gateways; pings between the three parts | [`01-four-equal-subnets-solution.pkt`](subnetting/01-four-equal-subnets-solution.pkt) · [`01-four-equal-subnets-solution.md`](subnetting/01-four-equal-subnets-solution.md) |
-| [`02-vlsm.pka`](subnetting/02-vlsm.pka) | intermediate level: two routers, three LANs of very different sizes, RIPv2 in place, no address | a /24 cut into a /25, a /26, a /27 and a /30: addresses and masks of the routers and the PCs, default gateways; pings between the three LANs | [`02-vlsm-solution.pkt`](subnetting/02-vlsm-solution.pkt) · [`02-vlsm-solution.md`](subnetting/02-vlsm-solution.md) |
-| [`03-address-plan-challenge.pka`](subnetting/03-address-plan-challenge.pka) | challenge level: three sites, six networks to carve out of a /22, RIPv2 in place, no address | the whole plan, from /23 to /30: addresses and masks of three routers and four PCs, default gateways; pings between the sites | [`03-address-plan-challenge-solution.pkt`](subnetting/03-address-plan-challenge-solution.pkt) · [`03-address-plan-challenge-solution.md`](subnetting/03-address-plan-challenge-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-four-equal-subnets.pka`](subnetting/01-four-equal-subnets.pka) | **CCNA** 1.6 · guided | guided level: a router and three PCs, cabled, with no address at all | a /24 cut into four /26s: addresses and masks of the router and the PCs, default gateways; pings between the three parts | [`01-four-equal-subnets-solution.pkt`](subnetting/01-four-equal-subnets-solution.pkt) · [`01-four-equal-subnets-solution.md`](subnetting/01-four-equal-subnets-solution.md) |
+| [`02-vlsm.pka`](subnetting/02-vlsm.pka) | **CCNA** 1.6 · guided | intermediate level: two routers, three LANs of very different sizes, RIPv2 in place, no address | a /24 cut into a /25, a /26, a /27 and a /30: addresses and masks of the routers and the PCs, default gateways; pings between the three LANs | [`02-vlsm-solution.pkt`](subnetting/02-vlsm-solution.pkt) · [`02-vlsm-solution.md`](subnetting/02-vlsm-solution.md) |
+| [`03-address-plan-challenge.pka`](subnetting/03-address-plan-challenge.pka) | **CCNA** 1.6 · challenge | challenge level: three sites, six networks to carve out of a /22, RIPv2 in place, no address | the whole plan, from /23 to /30: addresses and masks of three routers and four PCs, default gateways; pings between the sites | [`03-address-plan-challenge-solution.pkt`](subnetting/03-address-plan-challenge-solution.pkt) · [`03-address-plan-challenge-solution.md`](subnetting/03-address-plan-challenge-solution.md) |
 <!-- /tp:subnetting:en -->
 
 <!-- tp:pppoe:en -->
@@ -776,9 +806,9 @@ Three labs, from guided to challenge, on the calculation beginners dread: cut a 
 
 One lab: open a PPPoE session to a service provider, as behind an ADSL or fiber modem, and receive an address from it. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-pppoe-client.pka`](pppoe/01-pppoe-client.pka) | a customer and its service provider, already configured; R1 only has its local network | `Dialer1` interface (PPP, negotiated address, MTU, CHAP credentials), `pppoe-client` on the physical port, default route; pings to the Internet, both ways | [`01-pppoe-client-solution.pkt`](pppoe/01-pppoe-client-solution.pkt) · [`01-pppoe-client-solution.md`](pppoe/01-pppoe-client-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-pppoe-client.pka`](pppoe/01-pppoe-client.pka) | **Former CCNA** · guided | a customer and its service provider, already configured; R1 only has its local network | `Dialer1` interface (PPP, negotiated address, MTU, CHAP credentials), `pppoe-client` on the physical port, default route; pings to the Internet, both ways | [`01-pppoe-client-solution.pkt`](pppoe/01-pppoe-client-solution.pkt) · [`01-pppoe-client-solution.md`](pppoe/01-pppoe-client-solution.md) |
 <!-- /tp:pppoe:en -->
 
 <!-- tp:tftp-backup:en -->
@@ -786,9 +816,9 @@ One lab: open a PPPoE session to a service provider, as behind an ADSL or fiber 
 
 One lab about a router's life: back up its configuration on a TFTP server, restore that of a replaced router, and install a new version of IOS. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-backup-restore-upgrade.pka`](tftp-backup/01-backup-restore-upgrade.pka) | a router in service that was never backed up, a new router replacing another one, and a TFTP server holding the former one's configuration | backup on the server, restored configuration, interface turned back on, IOS image copied and selected at startup; pings to the restored network | [`01-backup-restore-upgrade-solution.pkt`](tftp-backup/01-backup-restore-upgrade-solution.pkt) · [`01-backup-restore-upgrade-solution.md`](tftp-backup/01-backup-restore-upgrade-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-backup-restore-upgrade.pka`](tftp-backup/01-backup-restore-upgrade.pka) | **CCNA** 4.9 · guided | a router in service that was never backed up, a new router replacing another one, and a TFTP server holding the former one's configuration | backup on the server, restored configuration, interface turned back on, IOS image copied and selected at startup; pings to the restored network | [`01-backup-restore-upgrade-solution.pkt`](tftp-backup/01-backup-restore-upgrade-solution.pkt) · [`01-backup-restore-upgrade-solution.md`](tftp-backup/01-backup-restore-upgrade-solution.md) |
 <!-- /tp:tftp-backup:en -->
 
 <!-- tp:asa-firewall:en -->
@@ -796,9 +826,9 @@ One lab about a router's life: back up its configuration on a TFTP server, resto
 
 One lab on the device made for the job: a Cisco ASA 5506-X separates an inside network, a DMZ and the Internet, and only lets visits to the Web site in. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Everything is done from the command line, the *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-inside-dmz-outside.pka`](asa-firewall/01-inside-dmz-outside.pka) | a blank ASA 5506-X between an inside workstation, a Web server and the Internet | three zones and their levels, default route, dynamic and static object NAT, access list, inspection; pings allowed or refused depending on the zone | [`01-inside-dmz-outside-solution.pkt`](asa-firewall/01-inside-dmz-outside-solution.pkt) · [`01-inside-dmz-outside-solution.md`](asa-firewall/01-inside-dmz-outside-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-inside-dmz-outside.pka`](asa-firewall/01-inside-dmz-outside.pka) | **Former CCNA Security** · guided | a blank ASA 5506-X between an inside workstation, a Web server and the Internet | three zones and their levels, default route, dynamic and static object NAT, access list, inspection; pings allowed or refused depending on the zone | [`01-inside-dmz-outside-solution.pkt`](asa-firewall/01-inside-dmz-outside-solution.pkt) · [`01-inside-dmz-outside-solution.md`](asa-firewall/01-inside-dmz-outside-solution.md) |
 <!-- /tp:asa-firewall:en -->
 
 <!-- tp:wifi:en -->
@@ -806,8 +836,8 @@ One lab on the device made for the job: a Cisco ASA 5506-X separates an inside n
 
 Two labs: secure an access point open to everyone with WPA2, step by step; then give guests a wireless network of their own, separated from the staff's by a VLAN and a filter. No article on the site for this topic: each activity's instructions and its solution page are self-contained. Access points and laptops are set up in their windows; the router and the switch, from the command line, their *Config* tab being locked.
 
-| File | Starting point | Checked by *Check Results* | Solution |
-| :--- | :--- | :--- | :--- |
-| [`01-wpa2-access-point.pka`](wifi/01-wpa2-access-point.pka) | guided level: an access point with no password, two company laptops and a stranger's, all connected | SSID, WPA2-PSK and key on the access point and both laptops; pings that succeed with the key and fail without it | [`01-wpa2-access-point-solution.pkt`](wifi/01-wpa2-access-point-solution.pkt) · [`01-wpa2-access-point-solution.md`](wifi/01-wpa2-access-point-solution.md) |
-| [`02-staff-and-guest-networks.pka`](wifi/02-staff-and-guest-networks.pka) | intermediate level: two open access points and two laptops; VLANs, subinterfaces and DHCP are ready, but nothing separates the guests yet | one VLAN, one SSID and one WPA2 key per network, access list limiting guests to the Internet; pings allowed or refused depending on the network | [`02-staff-and-guest-networks-solution.pkt`](wifi/02-staff-and-guest-networks-solution.pkt) · [`02-staff-and-guest-networks-solution.md`](wifi/02-staff-and-guest-networks-solution.md) |
+| File | Level | Starting point | Checked by *Check Results* | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| [`01-wpa2-access-point.pka`](wifi/01-wpa2-access-point.pka) | **CCNA** 5.9, 5.10 · guided | guided level: an access point with no password, two company laptops and a stranger's, all connected | SSID, WPA2-PSK and key on the access point and both laptops; pings that succeed with the key and fail without it | [`01-wpa2-access-point-solution.pkt`](wifi/01-wpa2-access-point-solution.pkt) · [`01-wpa2-access-point-solution.md`](wifi/01-wpa2-access-point-solution.md) |
+| [`02-staff-and-guest-networks.pka`](wifi/02-staff-and-guest-networks.pka) | **CCNA** 2.1, 5.10 · guided | intermediate level: two open access points and two laptops; VLANs, subinterfaces and DHCP are ready, but nothing separates the guests yet | one VLAN, one SSID and one WPA2 key per network, access list limiting guests to the Internet; pings allowed or refused depending on the network | [`02-staff-and-guest-networks-solution.pkt`](wifi/02-staff-and-guest-networks-solution.pkt) · [`02-staff-and-guest-networks-solution.md`](wifi/02-staff-and-guest-networks-solution.md) |
 <!-- /tp:wifi:en -->

@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`01-ntp-and-syslog.pka`](01-ntp-and-syslog.pka)
 - Corrigé · Solution file : [`01-ntp-and-syslog-solution.pkt`](01-ntp-and-syslog-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNA (200-301 v1.1) 4.2, 4.5 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

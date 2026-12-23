@@ -4,6 +4,7 @@
 
 - Activité · Activity : [`01-site-to-site-vpn.pka`](01-site-to-site-vpn.pka)
 - Corrigé · Solution file : [`01-site-to-site-vpn-solution.pkt`](01-site-to-site-vpn-solution.pkt), la maquette configurée · the configured topology
+- Niveau · Level : CCNP ENCOR (350-401 v1.2) 2.2, CCNA (200-301 v1.1) 5.5 · guidé · guided
 
 Les commandes à taper sur chaque appareil, depuis la maquette de départ de l'activité ; chaque bloc se colle tel quel dans
 l'onglet *CLI* de l'appareil. · The commands to type on each device, from the activity's starting topology; each block

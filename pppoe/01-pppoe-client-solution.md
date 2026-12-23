@@ -44,7 +44,7 @@ copy running-config startup-config
 
 ## Vérifier · Check
 
-Sur R1 · On R1: `show ip interface brief` (Dialer1 : 203.0.113.2, `IPCP`), `show pppoe session` (une session · one session),
+Sur R1 · On R1: `show ip interface brief` (Dialer1 : 203.0.113.2 ou · or 203.0.113.3, `IPCP`), `show pppoe session` (une session · one session),
 `show ip route` ; sur PC1 · on PC1: `ping 198.51.100.10`
 
 Dialer1 `unassigned` : identifiants à revoir, puis `shutdown` et `no shutdown` sur G0/1. · Dialer1 `unassigned`: check the credentials,

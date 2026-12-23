@@ -16,8 +16,8 @@ vérification. Les articles du site, en français, en donnent les explications e
 Chaque exercice a aussi son corrigé, à ouvrir après avoir cherché : la maquette configurée (`…-solution.pkt`) et les
 commandes à taper, appareil par appareil (`…-solution.md`).
 
-Les fichiers sont enregistrés avec Packet Tracer 9.0.1 ou, pour les plus récents, 9.2.0. Une version plus ancienne que celle
-d'un fichier refuse de l'ouvrir : prendre **Packet Tracer 9.2.0**, qui les ouvre tous.
+Les activités (`.pka`) sont enregistrées avec Packet Tracer 9.2.0, et une version plus ancienne refuse de les ouvrir : prendre
+**Packet Tracer 9.2.0** ou une version plus récente. Le niveau de chaque TP est rappelé en tête de ses consignes.
 
 <!-- niveaux:fr -->
 ### Par niveau
@@ -479,8 +479,8 @@ articles, in French, give the explanations and the commands.
 Each exercise also has its solution, to open after trying: the configured topology (`…-solution.pkt`) and the commands
 to type, device by device (`…-solution.md`).
 
-The files are saved with Packet Tracer 9.0.1 or, for the most recent ones, 9.2.0. A version older than a file's refuses to open
-it: use **Packet Tracer 9.2.0**, which opens them all.
+The activities (`.pka`) are saved with Packet Tracer 9.2.0, and an older version refuses to open them: use
+**Packet Tracer 9.2.0** or a more recent version. Each lab's level is shown at the top of its instructions.
 
 <!-- niveaux:en -->
 ### By level

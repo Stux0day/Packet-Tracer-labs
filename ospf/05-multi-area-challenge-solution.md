@@ -15,8 +15,10 @@ can be pasted as is into the device's *CLI* tab.
 
 ## R1
 
-`area 1 range` se tape sur le routeur de bordure, le seul à voir les deux zones. · `area 1 range` is typed on the area border router,
-the only one that sees both areas.
+`area 1 range` se tape sur le routeur de bordure, le seul à voir les deux zones, et en dernier, une fois les routes échangées : tapé
+d'un bloc avec le reste, et dans le corrigé rouvert, Packet Tracer affiche le résumé en /24. · `area 1 range` is typed on the area
+border router, the only one that sees both areas, and last, once the routes have been exchanged: typed in one go with the rest, and in
+the reopened solution file, Packet Tracer shows the summary as a /24.
 
 ```
 enable
